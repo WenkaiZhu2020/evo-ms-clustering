@@ -1,0 +1,40 @@
+experiment_name: 01_stage1_ssa_random_baseline
+description: >-
+  Descriptive Stage 1 input-level validation of the observed overlap between
+  all distinct undirected SSA-supported class pairs and the frozen raw
+  structural graph. This does not run Leiden or modify any formal profile.
+subjects:
+  - name: jpetstore
+    expected_class_count: 24
+    expected_raw_edge_count: 53
+    expected_ssa_pair_count: 20
+    expected_overlap_count: 13
+    expected_unique_ssa_pair_count: 7
+  - name: daytrader
+    expected_class_count: 53
+    expected_raw_edge_count: 161
+    expected_ssa_pair_count: 61
+    expected_overlap_count: 53
+    expected_unique_ssa_pair_count: 8
+  - name: xerces-j
+    expected_class_count: 814
+    expected_raw_edge_count: 3780
+    expected_ssa_pair_count: 1456
+    expected_overlap_count: 1088
+    expected_unique_ssa_pair_count: 368
+random_baseline:
+  samples_per_subject: 1000
+  master_seed: 20260811
+  subject_seed_policy: master_seed_plus_subject_position_in_subjects_list
+  generator: numpy.random.default_rng
+  sampling: uniform_without_replacement_from_all_unordered_distinct_class_pairs
+  graph_model: simple_undirected_gnm
+  preserve:
+    - exact_retained_class_universe
+    - exact_ssa_pair_count
+  do_not_preserve:
+    - raw_graph_degree_distribution
+    - raw_graph_connectivity
+    - SSA_channel_composition
+    - SSA_edge_weights
+output_root: results/cross_subject/01_stage1_ssa_random_baseline
