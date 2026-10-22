@@ -1,0 +1,17 @@
+  subject             metric  n_pairs  NSGA2_mean  NSGA3_mean  delta_mean  better  worse  tie
+jpetstore           coupling       10    0.262222    0.274074    0.011852     0.0    7.0    3
+jpetstore           cohesion       10    5.068929    4.900000   -0.168929     3.0    6.0    1
+jpetstore          imbalance       10    0.136829    0.000000   -0.136829     9.0    0.0    1
+jpetstore         f_semantic       10    0.520447    0.522515    0.002068     6.0    4.0    0
+jpetstore semantic_retention       10    0.479553    0.477485   -0.002068     6.0    4.0    0
+jpetstore         modularity       10    0.434489    0.429652   -0.004837     1.0    9.0    0
+jpetstore                  k       10    4.000000    4.000000    0.000000     NaN    NaN   10
+jpetstore    runtime_seconds       10    7.758935    8.381959    0.623024     0.0   10.0    0
+daytrader           coupling       10    0.450231    0.453183    0.002952     7.0    3.0    0
+daytrader           cohesion       10    7.466334   11.541552    4.075218     5.0    5.0    0
+daytrader          imbalance       10    0.674182    0.586654   -0.087528     6.0    4.0    0
+daytrader         f_semantic       10    0.613318    0.606085   -0.007233     4.0    6.0    0
+daytrader semantic_retention       10    0.386682    0.393915    0.007233     4.0    6.0    0
+daytrader         modularity       10    0.270394    0.176773   -0.093620     2.0    8.0    0
+daytrader                  k       10    8.900000    7.000000   -1.900000     NaN    NaN    2
+daytrader    runtime_seconds       10   10.608678   10.394790   -0.213888     7.0    3.0    0

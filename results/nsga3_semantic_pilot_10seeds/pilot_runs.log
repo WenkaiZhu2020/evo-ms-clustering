@@ -1,0 +1,59 @@
+validated existing jpetstore 0
+jpetstore seed=1 completed runtime=8.447s search=8.052s evaluations=10000
+
+jpetstore seed=2 completed runtime=8.237s search=8.036s evaluations=10000
+
+jpetstore seed=3 completed runtime=8.271s search=8.075s evaluations=10000
+
+jpetstore seed=4 completed runtime=8.256s search=8.060s evaluations=10000
+
+jpetstore seed=5 completed runtime=8.559s search=8.365s evaluations=10000
+
+jpetstore seed=6 completed runtime=8.210s search=8.013s evaluations=10000
+
+jpetstore seed=7 completed runtime=8.228s search=8.033s evaluations=10000
+
+jpetstore seed=8 completed runtime=8.708s search=8.503s evaluations=10000
+
+jpetstore seed=9 completed runtime=8.210s search=8.007s evaluations=10000
+
+daytrader seed=0 completed runtime=10.346s search=10.089s evaluations=10000
+
+daytrader seed=1 completed runtime=10.333s search=10.081s evaluations=10000
+
+daytrader seed=2 completed runtime=10.062s search=9.806s evaluations=10000
+
+daytrader seed=3 completed runtime=10.201s search=9.948s evaluations=10000
+
+daytrader seed=4 completed runtime=10.085s search=9.836s evaluations=10000
+
+daytrader seed=5 completed runtime=10.239s search=9.984s evaluations=10000
+
+daytrader seed=6 completed runtime=10.737s search=10.466s evaluations=10000
+
+daytrader seed=7 completed runtime=10.508s search=10.252s evaluations=10000
+
+daytrader seed=8 completed runtime=10.495s search=10.232s evaluations=10000
+
+daytrader seed=9 completed runtime=10.942s search=10.646s evaluations=10000
+
+xerces seed=0 completed runtime=80.225s search=75.976s evaluations=10000
+
+xerces seed=1 completed runtime=78.989s search=74.760s evaluations=10000
+
+xerces seed=2 completed runtime=77.943s search=73.693s evaluations=10000
+
+xerces seed=3 completed runtime=76.686s search=72.677s evaluations=10000
+
+xerces seed=4 completed runtime=86.949s search=81.089s evaluations=10000
+
+xerces seed=5 completed runtime=110.468s search=104.465s evaluations=10000
+
+xerces seed=6 completed runtime=106.007s search=100.322s evaluations=10000
+
+xerces seed=7 completed runtime=100.783s search=95.025s evaluations=10000
+
+xerces seed=8 completed runtime=100.867s search=95.254s evaluations=10000
+
+xerces seed=9 completed runtime=100.450s search=94.833s evaluations=10000
+

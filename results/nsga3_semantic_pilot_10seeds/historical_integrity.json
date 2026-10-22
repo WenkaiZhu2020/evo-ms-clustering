@@ -1,0 +1,34 @@
+{
+  "reference_commit": "48d4272",
+  "protected_paths": [
+    "data",
+    "results/stage1",
+    "results/stage2",
+    "results/stage3",
+    "experiments/02_stage2_nsga_structure_only",
+    "experiments/05_stage3_declaration_method_body"
+  ],
+  "modified_historical_files": [],
+  "authority_output_hash_checks": {
+    "results/stage3/cross_subject/operating_preference_analysis/01_selector_definitions.json": true,
+    "results/stage3/cross_subject/operating_preference_analysis/02_source_provenance.csv": true,
+    "results/stage3/cross_subject/operating_preference_analysis/03_stage2_front_fsemantic.csv": true,
+    "results/stage3/cross_subject/operating_preference_analysis/04_selected_profiles_per_seed.csv": true,
+    "results/stage3/cross_subject/operating_preference_analysis/05_profile_summary.csv": true,
+    "results/stage3/cross_subject/operating_preference_analysis/06_preference_partition_similarity.csv": true,
+    "results/stage3/cross_subject/operating_preference_analysis/07_preference_metric_deltas.csv": true,
+    "results/stage3/cross_subject/operating_preference_analysis/08_stage2_stage3_same_preference.csv": true,
+    "results/stage3/cross_subject/operating_preference_analysis/09_balance_floating_tie_audit.csv": true,
+    "results/stage3/cross_subject/operating_preference_analysis/09_balance_primary_statistics.csv": true,
+    "results/stage3/cross_subject/operating_preference_analysis/10_maxq_reference_comparison.csv": true,
+    "results/stage3/cross_subject/operating_preference_analysis/11_xerces_profile_diagnostic.csv": true,
+    "results/stage3/cross_subject/operating_preference_analysis/12_existing_hv_ssa_references.csv": true,
+    "results/stage3/cross_subject/operating_preference_analysis/13_stale_reporting_inventory.csv": true,
+    "results/stage3/cross_subject/operating_preference_analysis/14_validation_report.md": true,
+    "results/stage3/cross_subject/operating_preference_analysis/15_figure_candidates_5pct.csv": true,
+    "results/stage3/cross_subject/operating_preference_analysis/16_figure_balance_cross_stage.csv": true,
+    "results/stage3/cross_subject/operating_preference_analysis/17_figure_profile_trajectories.csv": true
+  },
+  "all_authority_outputs_unchanged": true,
+  "balance_90_of_90_regression_test": "tests_balance.xml"
+}
