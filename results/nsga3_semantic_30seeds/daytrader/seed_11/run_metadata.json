@@ -1,0 +1,41 @@
+{
+  "experiment_id": "nsga3_semantic_30seeds",
+  "representation_id": "declaration_method_body_v1",
+  "subject": "daytrader",
+  "seed": 11,
+  "algorithm": "NSGA3",
+  "completion_status": "completed",
+  "implementation_commit": "3a5ac9b0a978023ff6ea4eb6d7a2a4e51611677c",
+  "config_hash": "25a773d3fc82e04f828f0eb04f880083e5df4257bc08c7af866ef0514ac31c22",
+  "input_hash": "da53d434b820e3c25bc69df63ced807cd0113d412fa36acc9694d1a97631d655",
+  "g_sem_graph_hash": "c7761509fe91acb398ee5bc3a0c71e3a368a34aae316b04c5907d34bced1714d",
+  "g_raw_hash": "7a93a133db3dc573532ec90a68674d8b8b939c8adc106c64fbd5449db697faef",
+  "population_size": 100,
+  "generations": 100,
+  "evaluations": 10000,
+  "runtime_seconds": 9.480511999921873,
+  "search_seconds": 9.058670292026363,
+  "validation": {
+    "front_size": 100,
+    "f_semantic_min": 0.45338265914691966,
+    "f_semantic_mean": 0.6454467585669442,
+    "f_semantic_max": 0.8266600722944017,
+    "f_semantic_std": 0.09416491445319983,
+    "projected_front_size": 71,
+    "projected_hv": 0.186143855414175,
+    "recomputed_projected_hv": 0.186143855414175,
+    "hv_abs_difference": 0.0,
+    "selected_solution_id": "seed11_solution037",
+    "selected_f_semantic": 0.5809222860477061,
+    "validation_pass": true
+  },
+  "front_diagnostics": {
+    "final_population_size": 100,
+    "feasible_population_size": 100,
+    "constraint_violating_population_size": 0,
+    "recomputed_nondominated_size": 100,
+    "front_source": "recomputed_nondominated_front",
+    "front_validation_passed": true
+  },
+  "end_utc": "2026-10-23T02:30:53Z"
+}

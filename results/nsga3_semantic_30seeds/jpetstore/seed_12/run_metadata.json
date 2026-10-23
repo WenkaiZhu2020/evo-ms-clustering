@@ -1,0 +1,41 @@
+{
+  "experiment_id": "nsga3_semantic_30seeds",
+  "representation_id": "declaration_method_body_v1",
+  "subject": "jpetstore",
+  "seed": 12,
+  "algorithm": "NSGA3",
+  "completion_status": "completed",
+  "implementation_commit": "ee227996e2b8ae07e62d4a1fdec33e835ef9be9e",
+  "config_hash": "25a773d3fc82e04f828f0eb04f880083e5df4257bc08c7af866ef0514ac31c22",
+  "input_hash": "2d9007f75a14f4a4ed6152563241b898837b6c12b66a98a2464b4cc3f969a921",
+  "g_sem_graph_hash": "2dcf34b9e931cfdb0eec205f7da5bd0f24f6956be98d838369e12573026a9214",
+  "g_raw_hash": "10327cabac7cc7bd0225b25e8cfd29163a9cc0ba67e11180e04bc88d59c36d80",
+  "population_size": 100,
+  "generations": 100,
+  "evaluations": 10000,
+  "runtime_seconds": 9.394452125066891,
+  "search_seconds": 8.958522083004937,
+  "validation": {
+    "front_size": 100,
+    "f_semantic_min": 0.2634257245540632,
+    "f_semantic_mean": 0.4561494952870531,
+    "f_semantic_max": 0.6868845967487991,
+    "f_semantic_std": 0.08853514869220434,
+    "projected_front_size": 41,
+    "projected_hv": 0.3605019132721793,
+    "recomputed_projected_hv": 0.3605019132721793,
+    "hv_abs_difference": 0.0,
+    "selected_solution_id": "seed12_solution007",
+    "selected_f_semantic": 0.557317310631879,
+    "validation_pass": true
+  },
+  "front_diagnostics": {
+    "final_population_size": 100,
+    "feasible_population_size": 100,
+    "constraint_violating_population_size": 0,
+    "recomputed_nondominated_size": 100,
+    "front_source": "recomputed_nondominated_front",
+    "front_validation_passed": true
+  },
+  "end_utc": "2026-10-23T02:29:22Z"
+}

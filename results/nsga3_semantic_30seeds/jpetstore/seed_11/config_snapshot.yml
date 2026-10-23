@@ -1,0 +1,73 @@
+experiment_id: nsga3_semantic_30seeds
+baseline_config: configs/experiments/05_stage3_declaration_method_body.yml
+search_config: configs/experiments/02_stage2_nsga_structure_only.yml
+subjects:
+- jpetstore
+- daytrader
+- xerces
+seeds:
+- 0
+- 1
+- 2
+- 3
+- 4
+- 5
+- 6
+- 7
+- 8
+- 9
+- 10
+- 11
+- 12
+- 13
+- 14
+- 15
+- 16
+- 17
+- 18
+- 19
+- 20
+- 21
+- 22
+- 23
+- 24
+- 25
+- 26
+- 27
+- 28
+- 29
+algorithm: NSGA3
+population_size: 100
+generations: 100
+expected_evaluations: 10000
+reference_directions:
+  method: energy
+  n_dim: 4
+  n_points: 100
+  seed: 1
+output_root: results/nsga3_semantic_30seeds
+concurrency: 2
+selection_rule: dissertation_section_3_9_2_BALANCE
+baseline_balance_source: results/stage3/cross_subject/operating_preference_analysis/04_selected_profiles_per_seed.csv
+reuse_pilot_root: results/nsga3_semantic_pilot_10seeds
+new_seeds:
+- 10
+- 11
+- 12
+- 13
+- 14
+- 15
+- 16
+- 17
+- 18
+- 19
+- 20
+- 21
+- 22
+- 23
+- 24
+- 25
+- 26
+- 27
+- 28
+- 29
