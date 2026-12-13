@@ -34,7 +34,6 @@
   "repository_layout_correction": {
     "scope": "path relocation, supported environment consolidation, current-path documentation, and provenance only",
     "starting_head": "74dca15aa79e5c643f78c8b8c1152962a0a38e8e",
-    "migration_manifest": "provenance/repository/layout_migration_manifest.json",
     "supported_environment_contract": "configs/reproducibility/environments.json",
     "scientific_artifacts_regenerated": false,
     "optimizer_rerun": false,

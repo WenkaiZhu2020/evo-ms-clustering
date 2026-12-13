@@ -89,16 +89,14 @@ that tagged evidence with the final primary-subject working tree.
 | `scripts/` | User-facing extraction, experiment, verification, and visualisation launchers. |
 | `tools/` | The Java 17 Soot/Shimple extractor used to produce structural and SSA evidence. |
 | `docs/` | Method, findings, and reproducibility documentation. |
-| `provenance/` | Repository-level lineage and integrity records. |
 
 The main experiment implementations are under
 `experiments/01_stage1_leiden_baseline/`,
 `experiments/02_stage2_nsga_structure_only/`, and
 `experiments/05_stage3_declaration_method_body/`.
 
-`main` contains the shared project and the C1–C4 synthesis in
-`results/journal_unified_analysis/`. The dissertation submission is preserved
-at `msc-dissertation`. The experimental branches are:
+The dissertation submission is preserved at `msc-dissertation`. The
+experimental branches are:
 
 - `stage1-baseline` (including pre-experiments, calibration, and retained design
   diagnostics), `stage2-nsga`, and `stage3-Declaration+Method-Body`.
@@ -242,8 +240,7 @@ PYTHONPATH=src python experiments/05_stage3_declaration_method_body/run_robustne
 
 Accepted formal result directories are protected evidence. Any intentional
 rerun must use a separate output location and must not overwrite the retained
-results. Read `docs/stage3/reproducibility.md` before regenerating semantic or
-optimiser artefacts.
+results.
 
 ## Repository
 

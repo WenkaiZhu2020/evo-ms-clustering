@@ -14,10 +14,9 @@ Run from the repository root of this worktree:
 .venv/bin/python experiments/06_nsga3_semantic_pilot/run.py --prepare
 .venv/bin/python experiments/06_nsga3_semantic_pilot/run.py --subject jpetstore --seed 0
 .venv/bin/python experiments/06_nsga3_semantic_pilot/run.py --all
-.venv/bin/python experiments/06_nsga3_semantic_pilot/analyze.py
 ```
 
-The first command validates and records provenance. The second is the validated smoke-test entry point; it uses the full configuration and counts toward JPetStore's 10 runs. The third runs seeds 0–9 serially by subject/seed, independently validates and skips completed runs, and refuses to overwrite incomplete directories. The fourth regenerates summary CSVs and `report.md`; only validated, completed pairs enter the analysis.
+The first command validates and records provenance. The second is the validated smoke-test entry point; it uses the full configuration and counts toward JPetStore's 10 runs. The third runs seeds 0–9 serially by subject/seed, independently validates and skips completed runs, and refuses to overwrite incomplete directories.
 
 ```sh
 .venv/bin/python -m pytest tests/test_nsga3_pilot.py tests/test_stage2_robustness.py tests/test_stage3_objective.py tests/test_stage3_semantic_objective.py tests/test_stage3_reproducibility.py -q
@@ -28,13 +27,10 @@ Experiment artifacts:
 - `pilot_manifest.json`, `pilot_config_snapshot.yml`, `subject_seed_manifest.csv`: the current common BALANCE contract. `manifest.json`/`config_snapshot.yml` retain the earlier read-only audit contract as historical evidence, not current experiment parameters.
 - `baseline_balance/{subject}/seed_XX/selected_solution.json`: independent selections recalculated from historical 4D fronts/partitions and checked field by field against the final dissertation BALANCE authority; no optimization is rerun.
 - `{subject}/seed_XX/`: complete 4D front, partition labels, projected 3D front, post-hoc metrics, selection, final population, configuration, metadata, Spearman correlations, status, progress/run/error logs.
-- `selected_per_seed.csv` / `selected_summary.csv` / `paired_deltas.csv`: means, medians, sample standard deviations, III−II differences and direction-aware Better/Worse/Tie counts (k has no preferred direction).
-- `selected_pair_comparison.csv`: partition equality, ARI/NMI and structural deterioration accompanying semantic improvement.
-- `pareto_per_seed.csv` / `pareto_summary.csv` / `pareto_pair_comparison.csv`: non-dominated counts, unique objective counts, ranges, HV, Spearman correlations and partition Jaccard.
 - `smoke_validation.json`, `tests_balance.xml`, `tests_balance.log`: smoke-test evidence and 42 test results.
 
 HV reuses existing tools. The 4D calculation combines the original theoretical 3D bounds with semantic [0,1] and the common reference point (1.1,1.1,1.1,1.1); it does not normalize by individual runs' empirical ranges. Runtime includes initialization, search and export, but excludes the final independent validation; `search_seconds` is also retained. Historical runtime is not a controlled speed benchmark from the same environment.
 
 Historically, seed 0 is a validation run and seeds 1–9 are formal runs. Seed 0 lacks a per-run configuration snapshot; the same subject's historical seed 1 snapshot is used only when its SHA256 exactly matches the hash recorded for seed 0. The final dissertation's 5% BALANCE rule already existed; original MAX-Q results serve only as selection-sensitivity references. These selection profiles must not be mixed.
 
-During initial preparation, unavailable post-hoc reference metrics were NaN; they are now exported as JSON null. All four objectives still require finite values. The preflight error remains in `smoke.log`; no failed search is counted as successful. This is an exploratory 10-seed analysis without significance claims or automatic extension to 30 seeds.
+During initial preparation, unavailable post-hoc reference metrics were NaN; they are now exported as JSON null. All four objectives still require finite values. The preflight error remains in `smoke.log`; no failed search is counted as successful.

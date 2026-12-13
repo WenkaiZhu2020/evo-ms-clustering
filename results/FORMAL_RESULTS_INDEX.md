@@ -19,7 +19,6 @@ These are the only Stage 2 result trees to use for formal thesis numbers.
 
 - Convergence diagnostics: `results/stage2/subjects/<subject>/nsga/convergence_diagnostic/`
 - Method and constraint diagnostics: `results/stage2/subjects/<subject>/nsga/diagnostics/`
-- Stage 2 audit: `docs/stage2/reproducibility.md`
 - Unified provenance verifier: `scripts/reproducibility/verify.py`
 - Historical/failed-output cleanup inventory:
   `results/stage2/cross_subject/formal_statistics/historical_output_cleanup_inventory.csv`

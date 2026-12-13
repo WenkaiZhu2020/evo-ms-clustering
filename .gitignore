@@ -45,6 +45,3 @@ data/raw_projects/**/.project
 
 # Keep placeholder files tracked
 !.gitkeep
-
-# Journal replay, smoke and staged extension runs
-.journal/
