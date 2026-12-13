@@ -1,0 +1,41 @@
+{
+  "experiment_id": "nsga3_semantic_30seeds",
+  "representation_id": "declaration_method_body_v1",
+  "subject": "xerces",
+  "seed": 16,
+  "algorithm": "NSGA3",
+  "completion_status": "completed",
+  "implementation_commit": "3a5ac9b0a978023ff6ea4eb6d7a2a4e51611677c",
+  "config_hash": "25a773d3fc82e04f828f0eb04f880083e5df4257bc08c7af866ef0514ac31c22",
+  "input_hash": "65488944220cc3a503994d6f2289e0f7bdc06c619351a2e8243bca243538c8a3",
+  "g_sem_graph_hash": "7d5d45f6e7cc46cdb57c57688bc89b5e90e0ecea7390833a7acb2e8887d935a5",
+  "g_raw_hash": "3795b4ab2c33a48f521f6242b791bf29f5a1c67364a3938d504594bae9c6a12e",
+  "population_size": 100,
+  "generations": 100,
+  "evaluations": 10000,
+  "runtime_seconds": 68.13078283297364,
+  "search_seconds": 64.25229491700884,
+  "validation": {
+    "front_size": 100,
+    "f_semantic_min": 0.3946605350487197,
+    "f_semantic_mean": 0.6046328506992252,
+    "f_semantic_max": 0.949544188122719,
+    "f_semantic_std": 0.13487568794264024,
+    "projected_front_size": 72,
+    "projected_hv": 0.12917928011366234,
+    "recomputed_projected_hv": 0.12917928011366234,
+    "hv_abs_difference": 0.0,
+    "selected_solution_id": "seed16_solution015",
+    "selected_f_semantic": 0.4286799288276041,
+    "validation_pass": true
+  },
+  "front_diagnostics": {
+    "final_population_size": 100,
+    "feasible_population_size": 100,
+    "constraint_violating_population_size": 0,
+    "recomputed_nondominated_size": 100,
+    "front_source": "recomputed_nondominated_front",
+    "front_validation_passed": true
+  },
+  "end_utc": "2026-10-23T02:37:08Z"
+}

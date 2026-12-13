@@ -1,0 +1,25 @@
+  subject             metric  n_pairs  NSGA2_mean  NSGA3_mean  delta_mean  better  worse  tie
+jpetstore           coupling       30    0.261646    0.272593    0.010947     3.0   20.0    7
+jpetstore           cohesion       30    5.011905    4.892778   -0.119127     9.0   17.0    4
+jpetstore          imbalance       30    0.123978    0.011785   -0.112193    24.0    1.0    5
+jpetstore         f_semantic       30    0.515868    0.525903    0.010034    14.0   16.0    0
+jpetstore semantic_retention       30    0.484132    0.474097   -0.010034    14.0   16.0    0
+jpetstore         modularity       30    0.435131    0.430415   -0.004717     6.0   24.0    0
+jpetstore                  k       30    4.000000    4.000000    0.000000     NaN    NaN   30
+jpetstore    runtime_seconds       30    8.073272    8.686497    0.613225     5.0   25.0    0
+daytrader           coupling       30    0.458564    0.469004    0.010440    13.0   17.0    0
+daytrader           cohesion       30    6.867618   12.765102    5.897484    19.0   11.0    0
+daytrader          imbalance       30    0.658889    0.596715   -0.062174    17.0   13.0    0
+daytrader         f_semantic       30    0.619840    0.611286   -0.008554    12.0   18.0    0
+daytrader semantic_retention       30    0.380160    0.388714    0.008554    12.0   18.0    0
+daytrader         modularity       30    0.274245    0.200462   -0.073783     5.0   25.0    0
+daytrader                  k       30    9.066667    7.066667   -2.000000     NaN    NaN    5
+daytrader    runtime_seconds       30   10.490725    9.732474   -0.758251    27.0    3.0    0
+   xerces           coupling       30    0.235397    0.234962   -0.000435    16.0   14.0    0
+   xerces           cohesion       30    3.780359    4.094672    0.314313    17.0   13.0    0
+   xerces          imbalance       30    1.205578    1.182329   -0.023248    20.0   10.0    0
+   xerces         f_semantic       30    0.414628    0.417719    0.003091    12.0   18.0    0
+   xerces semantic_retention       30    0.585372    0.582281   -0.003091    12.0   18.0    0
+   xerces         modularity       30    0.637306    0.637541    0.000235    15.0   15.0    0
+   xerces                  k       30   28.466667   27.933333   -0.533333     NaN    NaN    8
+   xerces    runtime_seconds       30   75.178415   76.613738    1.435323    20.0   10.0    0

@@ -1,0 +1,11 @@
+{
+  "method": "spearman",
+  "semantic_objective": "f_semantic",
+  "structural_objective": "coupling",
+  "structural_objective_index": 0,
+  "pareto_solution_count": 96,
+  "constant_input": false,
+  "rho": 0.7105755797284772,
+  "p_value": 5.106463538543654e-16,
+  "undefined_reason": null
+}

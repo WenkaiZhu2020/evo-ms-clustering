@@ -47,6 +47,7 @@ def select_solution(
             float(row["imbalance"]),
             -float(posthoc_by_id[row["solution_id"]]["weighted_modularity"]),
             float(row["coupling"]),
+            -float(row["cohesion"]),
             row["solution_id"],
             label_tuple_from_row(row),
         ),
