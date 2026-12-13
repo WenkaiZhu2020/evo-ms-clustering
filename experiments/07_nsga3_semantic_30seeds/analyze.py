@@ -14,12 +14,12 @@ def main():
     analysis=importlib.util.module_from_spec(spec);spec.loader.exec_module(analysis)
     analysis.analyze()
     report=OUT/'report.md'
-    text=report.read_text().replace('四目标 pilot 分析','四目标 30-seed 扩展分析').replace('/30；每系统最多 10 seeds（0–9）','/90；每系统 30 seeds（0–29）')
-    text=text.replace('seed 0 的历史角色为 validation，其余为 formal','seed 0 的历史角色为 validation，其余为 formal')
-    text=text.replace('建议会议先审查效应大小、方向与结构代价，再决定是否有必要扩展到每系统30 seeds；本次不自动扩展。','本次按用户授权补齐至每系统30 seeds，没有扩大subject、目标或调参。')
-    text=text.replace('10 seeds 不能证明算法普遍优越或重写原结论；是否扩展应结合各系统效应大小和一致性，而非仅比较 HV。','30 seeds 仍限于三个固定系统与同一组参数，不能证明算法普遍优越或直接重写原结论。')
-    text=text.replace('本次不报告显著性检验，也不自动扩展 seeds。若后续扩大，应固定此配置并结合系统间方向差异决定，保留 10-seed pilot 的探索性性质。','本次30-seed扩展报告描述性指标，不新增统计检验，也不改变原论文结论。原10-seed作为先导结果单独保留。')
-    text=text.replace('不将此子集伪称为随机抽样','seeds 0–9为原pilot，10–29为本次新增')
+    text=report.read_text().replace('Four-Objective Pilot Analysis','Four-Objective 30-Seed Extension Analysis').replace('/30; up to 10 seeds per subject (0–9)','/90; 30 seeds per subject (0–29)')
+    text=text.replace('Historically, seed 0 is a validation run and the remaining seeds are formal runs','Historically, seed 0 is a validation run and the remaining seeds are formal runs')
+    text=text.replace('Review effect sizes, directions and structural costs at the meeting before deciding whether to extend to 30 seeds per subject; this pilot does not extend automatically.','This extension completes 30 seeds per subject as authorized, without adding subjects, objectives or parameter tuning.')
+    text=text.replace('Ten seeds cannot establish universal algorithm superiority or overturn the original conclusions. An extension decision should consider effect sizes and consistency within each subject, rather than HV alone.','The 30 seeds still cover only three fixed subjects and one parameter configuration; they cannot establish universal algorithm superiority or directly overturn the original conclusions.')
+    text=text.replace('No significance tests or automatic seed extension are included. Any later extension should retain this configuration and account for differences in direction across subjects, preserving the exploratory status of the 10-seed pilot.','This 30-seed extension reports descriptive metrics without adding significance tests or changing the dissertation conclusions. The original pilot cohort is recorded in the completion manifest.')
+    text=text.replace('this subset is not presented as a random sample','seeds 0–9 are from the original pilot and seeds 10–29 are newly added')
     selected=pd.read_csv(OUT/'selected_per_seed.csv')
     paired=pd.read_csv(OUT/'selected_pair_comparison.csv')
     metrics={'coupling':-1,'cohesion':1,'imbalance':-1,'f_semantic':-1,'modularity':1,'k':0}
@@ -38,9 +38,9 @@ def main():
                     'better':int((delta*direction>1e-12).sum()) if direction else None,
                     'worse':int((delta*direction< -1e-12).sum()) if direction else None,'tie':int((abs(delta)<=1e-12).sum())})
     blocks=pd.DataFrame(blocks);blocks.to_csv(OUT/'seed_block_sensitivity.csv',index=False)
-    text+='\n## 原pilot与新增seeds的方向稳定性\n\n|系统|seed block|n|semantic loss Δ mean|Δ median|Better/Worse/Tie|\n|---|---|---:|---:|---:|---|\n'
+    text+='\n## Direction Stability Across the Pilot and Additional Seeds\n\n|Subject|Seed block|n|semantic loss Δ mean|Δ median|Better/Worse/Tie|\n|---|---|---:|---:|---:|---|\n'
     for row in blocks[blocks.metric=='f_semantic'].to_dict('records'):
         text+=f'|{row["subject"]}|{row["seed_block"]}|{row["n_pairs"]}|{row["delta_mean"]:+.6g}|{row["delta_median"]:+.6g}|{int(row["better"])}/{int(row["worse"])}/{int(row["tie"])}|\n'
-    text+='\n原10-seed pilot目录保持不变；本目录seeds 0–9为相对符号链接，只复用而未重跑。新增60 runs最多2进程并发，原pilot串行，因此runtime只作描述。配置、目标、算子、预算及reference direction数组均与pilot一致。\n'
+    text+='\nSeeds 0–9 are the original pilot runs and reside in the canonical results tree. The 60 additional runs used at most two concurrent processes, whereas the pilot ran serially, so runtime is descriptive only. Configuration, objectives, operators, budget and the reference-direction array match the pilot.\n'
     report.write_text(text)
 if __name__=='__main__':main()

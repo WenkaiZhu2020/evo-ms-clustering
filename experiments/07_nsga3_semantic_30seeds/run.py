@@ -5,7 +5,6 @@ import argparse
 from concurrent.futures import ThreadPoolExecutor, as_completed
 import importlib.util
 import json
-import os
 from pathlib import Path
 import subprocess
 import sys
@@ -17,7 +16,6 @@ pilot=importlib.util.module_from_spec(spec)
 spec.loader.exec_module(pilot)
 CONFIG=ROOT/'configs/experiments/07_nsga3_semantic_30seeds.yml'
 CFG=yaml.safe_load(CONFIG.read_text())
-ORIGINAL=ROOT/CFG['reuse_pilot_root']
 original_cfg=pilot.CFG
 for key in ['baseline_config','search_config','subjects','algorithm','population_size','generations','expected_evaluations','reference_directions','selection_rule','baseline_balance_source']:
     if CFG[key]!=original_cfg[key]: raise ValueError(f'pilot scientific setting changed: {key}')
@@ -28,45 +26,28 @@ OUT=pilot.OUT
 
 
 def verify_pilot():
-    evidence=json.loads((ORIGINAL/'completion_manifest.json').read_text())
-    if evidence['completed_runs']!=30: raise ValueError('pilot is incomplete')
+    source = OUT / 'pilot_completion_manifest.json'
+    extension = json.loads((OUT / 'extension_manifest.json').read_text())
+    if pilot.base.sha256_file(source) != extension['pilot_completion_manifest_sha256']:
+        raise ValueError('pilot completion manifest changed')
+    evidence = json.loads(source.read_text())
+    expected = {(subject, seed) for subject in CFG['subjects'] for seed in range(10)}
+    keys = [(record['subject'], record['seed']) for record in evidence['runs']]
+    if len(keys) != evidence['completed_runs'] or len(keys) != len(expected) or set(keys) != expected:
+        raise ValueError('pilot is incomplete')
     for record in evidence['runs']:
-        for filename,digest in record['files'].items():
-            path=ORIGINAL/record['subject']/f'seed_{record["seed"]:02d}'/filename
-            if pilot.base.sha256_file(path)!=digest: raise ValueError(f'pilot changed: {path}')
+        directory = OUT / record['subject'] / f"seed_{record['seed']:02d}"
+        if directory.is_symlink() or not directory.is_dir():
+            raise ValueError(f'not a canonical seed directory: {directory}')
+        for filename, digest in record['files'].items():
+            if pilot.base.sha256_file(directory / filename) != digest:
+                raise ValueError(f'pilot changed: {directory / filename}')
     return evidence
 
 
 def prepare():
     verify_pilot()
-    manifest=pilot.prepare()
-    limitations=[value.replace('1-9 formal','1-29 formal') for value in manifest['limitations']]
-    if limitations!=manifest['limitations']:
-        manifest['limitations']=limitations
-        pilot.save(OUT/'pilot_manifest.json',manifest)
-    refs=ORIGINAL/'reference_directions.npy'
-    if pilot.base.sha256_file(refs)!=manifest['reference_directions_sha256']:
-        raise ValueError('reference directions differ from frozen pilot')
-    for subject in CFG['subjects']:
-        context=pilot.base.load_context(subject)
-        for seed in range(10):
-            source=ORIGINAL/subject/f'seed_{seed:02d}'
-            pilot.base.validate_run_output(source,context)
-            target=OUT/subject/f'seed_{seed:02d}'
-            target.parent.mkdir(parents=True,exist_ok=True)
-            if target.is_symlink():
-                if target.resolve()!=source.resolve(): raise ValueError(f'incorrect imported link: {target}')
-            elif target.exists(): raise FileExistsError(f'refusing to replace imported target: {target}')
-            else: target.symlink_to(os.path.relpath(source,target.parent),target_is_directory=True)
-    info={'reuse_root':CFG['reuse_pilot_root'],'reused_seeds':list(range(10)),
-          'new_seeds':CFG['new_seeds'],'concurrency':CFG['concurrency'],
-          'reference_directions_identical':True,'scientific_parameters_identical':True,
-          'pilot_completion_manifest_sha256':pilot.base.sha256_file(ORIGINAL/'completion_manifest.json'),
-          'implementation_commit':pilot.base.git_head(),
-          'runtime_limitation':'seeds 0-9 ran serially, new seeds use up to two independent processes; runtime is not a controlled benchmark'}
-    target=OUT/'extension_manifest.json'
-    if not target.exists(): pilot.save(target,info)
-    return manifest
+    return pilot.prepare()
 
 
 def run_all():
