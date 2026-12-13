@@ -1,0 +1,30 @@
+{
+  "subject": "xerces-j",
+  "class_count": 814,
+  "population_size": 100,
+  "generations": 100,
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "preheat_steps": [
+    50,
+    100,
+    200
+  ],
+  "acceptance_rule": "strict Pareto dominance on [coupling, -cohesion, imbalance] only",
+  "hillclimb_repair_and_evolution_repair": "local canonicalization and 2 <= k <= N-1 only; no ratio repair",
+  "hillclimb_constraints": "only 2 - cluster_count <= 0",
+  "diagnostic_only": "singleton_ratio and max_cluster_ratio are calculated but neither repaired nor constrained",
+  "forbidden_information": "no Leiden, external clustering, or Leiden-derived labels/perturbations/k are used in hillclimb arms",
+  "random_lower_reference": "results/xerces-j/03_stage2_nsga/diagnostics/random_budget_chase/hypervolume_budget_comparison.csv",
+  "random_lower_reference_sha256": "a70b84187d7a4bf461c21fdbb05906c054cf6ef1bb15cb97f3f422a6c57beb7e"
+}

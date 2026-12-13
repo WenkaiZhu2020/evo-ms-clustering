@@ -9,9 +9,18 @@ Stage 1 compares two class-level graph representations:
 
 Both graphs are clustered with Leiden. The goal is to check whether SSA-derived evidence changes the graph and the resulting class partitions.
 
-Stage 1 is the frozen Leiden baseline. The repository also contains a Stage 2
-structure-only NSGA-II scaffold for design review; it does not yet implement
-the algorithm or write results. Semantic embedding stages are not included.
+This branch owns the frozen Leiden baseline, pre-Leiden graph comparisons,
+DayTrader calibration, Xerces-J parameter sensitivity and the SSA random-graph
+control. The design checks cited in Dissertation Appendix B are retained under
+`experiments/diagnostics/` with their table sources in
+`results/stage2_constraint_ablation/` and
+`results/xerces-j/03_stage2_nsga/diagnostics/`. The retained Stage 2 runner
+and bounds support those historical diagnostic generators. Use `stage2-nsga`
+for the formal three-objective experiment.
+
+Use the Python environment in the main local checkout. The retained pre-stage
+and Stage 1 entry points are under `experiments/00_pre_experiment/` and
+`experiments/01_stage1_leiden_baseline/`.
 
 ## 1. Stage 1 Flow
 

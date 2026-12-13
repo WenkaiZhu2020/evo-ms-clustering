@@ -1,0 +1,7 @@
+subject,arm,front_solution_count,seed_count,pathological_fraction,pathological_count,singleton_gt_0_5_fraction,max_cluster_gt_0_5_fraction
+daytrader,A_current,1000,10,0.0,0,0.0,0.0
+daytrader,B_no_singleton,994,10,0.0,0,0.0,0.0
+daytrader,C_no_empirical_thresholds,1000,10,0.452,452,0.0,0.452
+xerces-j,A_current,1000,10,0.0,0,0.0,0.0
+xerces-j,B_no_singleton,1000,10,0.0,0,0.0,0.0
+xerces-j,C_no_empirical_thresholds,997,10,0.45135406218655966,450,0.0,0.45135406218655966

@@ -1,0 +1,6 @@
+subject,question,answer,evidence
+daytrader,a_B_vs_A_singleton_constraint_redundancy,reported,"HV B-A=-0.000779984; selected weighted_modularity B-A=0.011274346; pathology B=0.000000, A=0.000000"
+daytrader,b_C_vs_B_max_cluster_net_effect,reported,"HV C-B=0.034639435; pathology C=0.452000, B=0.000000; selected weighted_modularity C-B=-0.044783387"
+xerces-j,a_B_vs_A_singleton_constraint_redundancy,reported,"HV B-A=-0.000319207; selected weighted_modularity B-A=0.000033407; pathology B=0.000000, A=0.000000"
+xerces-j,b_C_vs_B_max_cluster_net_effect,reported,"HV C-B=0.032157072; pathology C=0.451354, B=0.000000; selected weighted_modularity C-B=-0.000463566"
+daytrader,c_C_tradeoff_vs_Leiden,imbalance_lower_modularity_lower,"C selected mean imbalance=0.696253611, Leiden=0.892993175; C selected mean weighted_modularity=0.269907317, Leiden=0.324596764"
