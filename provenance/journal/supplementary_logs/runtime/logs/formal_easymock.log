@@ -1,0 +1,2 @@
+start_utc=2026-08-07T20:33:33Z subject=easymock seed=1 pid=7648 command=/Users/zhuwenkai/Desktop/evo-ms-clustering-stage2-formal/.venv/bin/python /Users/zhuwenkai/Desktop/validation-worktrees/stage3-validation/experiments/05_stage3_declaration_method_body/run_robustness.py --subject easymock --seeds 1
+failure_utc=2026-08-07T20:33:44Z subject=easymock seed=1 error=ValueError: easymock seed 1: artifact set mismatch: ['posthoc_metrics.csv', 'run_metrics.json']

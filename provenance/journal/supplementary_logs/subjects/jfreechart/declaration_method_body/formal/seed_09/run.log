@@ -1,0 +1,5 @@
+start subject=jfreechart seed=9 run_type=formal
+implementation_commit=df04395e2c6a0555eaf6651efd25698fb7eaa280
+completed runtime_seconds=57.796515
+four_objective_front_size=100
+projected_front_size=88
