@@ -5,12 +5,10 @@ from __future__ import annotations
 from collections.abc import Callable
 import csv
 from dataclasses import dataclass
-import importlib.util
 import json
 import math
 import os
 from pathlib import Path
-import sys
 import tempfile
 
 import pandas as pd
@@ -19,6 +17,7 @@ from evo_ms.evaluation.partition_metrics import partition_similarity
 from evo_ms.optimization.selection import select_solution
 from evo_ms.visualization.dot import dot_quote, stable_attributes, write_dot
 from evo_ms.visualization.layout import render_graphviz
+from evo_ms.visualization.partition_alignment import canonical_clusters, maximum_overlap_matching
 from evo_ms.visualization.model import GraphvizRenderRequest, GraphvizRenderResult, VisualizationConfig
 from evo_ms.visualization.provenance import (
     build_provenance,
@@ -89,17 +88,6 @@ def flow_penwidth(shared_count: int, maximum_shared_count: int, minimum: float, 
     return minimum + (maximum - minimum) * math.sqrt(shared_count / maximum_shared_count)
 
 
-def _historical_exporter(repository_root: Path):
-    path = repository_root / "scripts/visualization/export_partition_dot.py"
-    specification = importlib.util.spec_from_file_location("partition_dot_for_transition", path)
-    if specification is None or specification.loader is None:
-        raise ImportError(f"cannot load deterministic partition exporter: {path}")
-    module = importlib.util.module_from_spec(specification)
-    sys.modules[specification.name] = module
-    specification.loader.exec_module(module)
-    return module
-
-
 def _relative(path: Path, repository_root: Path, artifact_root: Path | None = None) -> str:
     resolved = path.resolve()
     if resolved.is_relative_to(repository_root):
@@ -157,17 +145,16 @@ def prepare_transition_data(config: VisualizationConfig) -> TransitionData:
         if class_ids.duplicated().any() or set(class_ids) != expected:
             raise ValueError(f"{name} partition does not cover each DayTrader class exactly once")
 
-    exporter = _historical_exporter(root)
     reference_raw = dict(zip(reference["class_id"].astype(str), reference["cluster_id"].astype(str), strict=True))
     target_raw = dict(zip(target["class_id"].astype(str), target["cluster_id"].astype(str), strict=True))
-    reference_display = exporter.canonical_clusters(reference_raw, "L")
-    target_display = exporter.canonical_clusters(target_raw, "S")
+    reference_display = canonical_clusters(reference_raw, "L")
+    target_display = canonical_clusters(target_raw, "S")
     reference_members = _cluster_members(reference_display)
     target_members = _cluster_members(target_display)
     if len(reference_members) != EXPECTED_REFERENCE_CLUSTERS or len(target_members) != EXPECTED_TARGET_CLUSTERS:
         raise ValueError("DayTrader transition cluster counts changed from the approved 11-to-9 scope")
 
-    matched_raw = exporter.maximum_overlap_matching(target_raw, reference_raw)
+    matched_raw = maximum_overlap_matching(target_raw, reference_raw)
     reference_display_by_raw = {
         raw_id: reference_display[next(class_id for class_id, value in reference_raw.items() if value == raw_id)]
         for raw_id in sorted(set(reference_raw.values()))

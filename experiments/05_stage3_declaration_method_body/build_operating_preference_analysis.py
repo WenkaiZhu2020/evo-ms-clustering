@@ -81,14 +81,10 @@ PROJECTED_HV_RELATIVE = Path(
     "results/stage3/cross_subject/stage2_comparison/paired_per_seed.csv"
 )
 SSA_COMMIT = "8592d0aa49dc31dd435f20296ced485ec7a41b41"
-SSA_SUMMARY_PATH = (
-    "results/cross_subject/01_stage1_ssa_random_baseline/"
-    "stage1_ssa_random_baseline_summary.csv"
-)
-SSA_MANIFEST_PATH = (
-    "results/cross_subject/01_stage1_ssa_random_baseline/"
-    "stage1_ssa_random_baseline_manifest.json"
-)
+# Original Git object paths for the preserved Stage 1 branch.
+SSA_ARCHIVE_ROOT = Path("results") / "cross_subject" / "01_stage1_ssa_random_baseline"
+SSA_SUMMARY_PATH = (SSA_ARCHIVE_ROOT / "stage1_ssa_random_baseline_summary.csv").as_posix()
+SSA_MANIFEST_PATH = (SSA_ARCHIVE_ROOT / "stage1_ssa_random_baseline_manifest.json").as_posix()
 TOL = 1e-12
 ANALYSIS_VERSION = "operating-preference-analysis-v1"
 

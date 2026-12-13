@@ -1,0 +1,3806 @@
+{
+  "source_commit": "7c863822ab0bedc25fb3fd8e1773fe3fa4b78695",
+  "input_evidence_commit": "60b655ca783ce0446595d55b3bae665f5ad06710",
+  "analysis_implementation_commit": "7c863822ab0bedc25fb3fd8e1773fe3fa4b78695",
+  "git_dirty_at_analysis": true,
+  "python": "3.13.7 (v3.13.7:bcee1c32211, Aug 14 2025, 19:10:51) [Clang 16.0.0 (clang-1600.0.26.6)]",
+  "inputs": {
+    "results/nsga3_semantic_30seeds/pilot_manifest.json": {
+      "sha256": "1f239255b7efd54ed8805af1a32109922249f3cd4dbc586158809bf05d568b8a",
+      "bytes": 670539
+    },
+    "results/nsga3_semantic_30seeds/completion_manifest.json": {
+      "sha256": "bcf6e4b64a538e01d15c57c628eaadfd87c511ce2c364f57434b4100b51e66af",
+      "bytes": 145541
+    },
+    "experiments/08_journal_unified_analysis/analysis_plan.json": {
+      "sha256": "15964273886b0217070867b9c8849b67ad7921e822e0ef113a81d96111931a84",
+      "bytes": 1824
+    },
+    "results/stage3/cross_subject/operating_preference_analysis/04_selected_profiles_per_seed.csv": {
+      "sha256": "af4e1213f13acca3893a483758cfc9ecae5b55e0c4b82d6935e5e17306ab4a3e",
+      "bytes": 455794
+    },
+    "results/nsga3_semantic_30seeds/pareto_per_seed.csv": {
+      "sha256": "392fcfef48819fe234714dad8710150ad4e205bd8651d151654625fe5c554d10",
+      "bytes": 68857
+    },
+    "configs/experiments/05_stage3_declaration_method_body.yml": {
+      "sha256": "bf5972693765779e1f2dd210f3818d7ba78d5afa2dbe444b6c78dab996308cfe",
+      "bytes": 12702
+    },
+    "configs/experiments/02_stage2_nsga_structure_only.yml": {
+      "sha256": "54784f719fdfe12eb2f178611c896bca5997df488448d9798b81ae6a8135dbf8",
+      "bytes": 1664
+    },
+    "configs/experiments/stage2_robustness_bounds.yml": {
+      "sha256": "49957bae212eb06f1e93947ceb82c83aa570f74d73a30a84ba1c1a1b6a8a4c73",
+      "bytes": 9657
+    },
+    "results/stage3/provenance/final_graph_compatibility_contract.json": {
+      "sha256": "b4199ac3be3e45ca9ed659d710147e3906f28c4fbc2d9a5212a0d0d56d9cc77c",
+      "bytes": 7773
+    },
+    "data/extracted/jpetstore/class_nodes.csv": {
+      "sha256": "69b59fef4e0cf7feb7402d14beac895b1790db0906b2b6dc11c54743f431e7e0",
+      "bytes": 4995
+    },
+    "data/extracted/jpetstore/structural_dependencies.csv": {
+      "sha256": "b3a22590d19437abaef838eb05f7e4801f2f243cea18f52ab3e592e1f3d765c0",
+      "bytes": 70867
+    },
+    "data/semantic_graphs/declaration_method_body/jpetstore/semantic_edges.csv": {
+      "sha256": "62ea6b951eb2933400595468eb3acc71569f0ea22cd1a37714a1a99ba3fc7f5c",
+      "bytes": 5163
+    },
+    "results/stage1/subjects/jpetstore/seed_robustness/ssa_effect_ari.csv": {
+      "sha256": "0776a95e285c68539d204b4d762b1379a938670b865480e55064cf9bdf779021",
+      "bytes": 670
+    },
+    "results/stage1/subjects/jpetstore/seed_robustness/seed_noise_ari.csv": {
+      "sha256": "589fc724c8e4e48d7ba2b1e4d58024cd6567b7c9eb8f40075de1e07008742244",
+      "bytes": 4093
+    },
+    "results/stage1/subjects/jpetstore/seed_robustness/robustness_summary.csv": {
+      "sha256": "fc02708f1556f5b6156287ca49d6f316ff8b40861b7085869107cc263236c048",
+      "bytes": 831
+    },
+    "results/stage1/subjects/jpetstore/seed_robustness/robustness_metadata.yml": {
+      "sha256": "fc33a03287f7f845fd4ed4e1ae122c18c524122c0271f386ff52ab4a421f236f",
+      "bytes": 795
+    },
+    "results/stage1/subjects/jpetstore/leiden_baseline/raw_reference_leiden/clustering/stage1_clusters.csv": {
+      "sha256": "7d48be144ba109eb9029441bc57fd5ab70917333ec9b61fc3063015f73f7b5d5",
+      "bytes": 2113
+    },
+    "results/stage1/subjects/jpetstore/leiden_baseline/raw_reference_leiden/metrics/stage1_metrics.csv": {
+      "sha256": "12acf50e8b25a06edecdecda4bda30c55fdb237f0227762a50aa34641607c81d",
+      "bytes": 311
+    },
+    "results/stage1/subjects/jpetstore/leiden_baseline/ssa_selected_leiden/clustering/stage1_clusters.csv": {
+      "sha256": "8c05a8be93beb0beab9ba9b9a2b4404ee2f41dc81add6c666aed2154d4939c50",
+      "bytes": 2113
+    },
+    "results/stage1/subjects/jpetstore/leiden_baseline/ssa_selected_leiden/metrics/stage1_metrics.csv": {
+      "sha256": "49cccf7921b29a5d4f1ec43552229c93efa37dcefc46bbdfb1fd0032264abc67",
+      "bytes": 310
+    },
+    "results/stage3/subjects/jpetstore/declaration_method_body/validation/seed_00/pareto_front_4d.csv": {
+      "sha256": "e977a03a8cf1095610757b8eadd820a35b97a0f36d39d5939961bffef588b916",
+      "bytes": 84506
+    },
+    "results/stage3/subjects/jpetstore/declaration_method_body/validation/seed_00/projected_front_3d.csv": {
+      "sha256": "36169fb7b09dc3f3f2fbb00aa8d36628901a0040bc7fc6debbd1f7c9853493dc",
+      "bytes": 51309
+    },
+    "results/stage3/subjects/jpetstore/declaration_method_body/validation/seed_00/posthoc_metrics.csv": {
+      "sha256": "338ed345abc90e0aef03b28180dfc79eb5b1030dfaf57429fd124d567d42b223",
+      "bytes": 73855
+    },
+    "results/stage3/subjects/jpetstore/declaration_method_body/validation/seed_00/run_metadata.json": {
+      "sha256": "b604c8206bec09d179895d28dede910996389d2702e1fa9180bc3f85d19c269b",
+      "bytes": 5961
+    },
+    "results/stage3/subjects/jpetstore/declaration_method_body/validation/seed_00/selected_solution.json": {
+      "sha256": "61b895b9a1800f601de0264f156d8ca323a6d7b19c6b6b54f41b272414efe420",
+      "bytes": 31084
+    },
+    "results/stage3/subjects/jpetstore/declaration_method_body/formal/seed_01/pareto_front_4d.csv": {
+      "sha256": "7ba55e9aedf6ef4d21178a0b5f7fc614fe6101509167fe1556ee128388621ba9",
+      "bytes": 84427
+    },
+    "results/stage3/subjects/jpetstore/declaration_method_body/formal/seed_01/projected_front_3d.csv": {
+      "sha256": "5d3b8b4139251f1a56c878bf6114456508fb31db82772ddafc920c673887c3f1",
+      "bytes": 42913
+    },
+    "results/stage3/subjects/jpetstore/declaration_method_body/formal/seed_01/posthoc_metrics.csv": {
+      "sha256": "2039c398172d7dc859f75423842750e8c91bf5c028ffb625e887369e973624ca",
+      "bytes": 73967
+    },
+    "results/stage3/subjects/jpetstore/declaration_method_body/formal/seed_01/run_metadata.json": {
+      "sha256": "7476ee883abebb9352a2ced3c00fcada68f5789b4f00d21ebffe3fead07fb949",
+      "bytes": 5955
+    },
+    "results/stage3/subjects/jpetstore/declaration_method_body/formal/seed_01/selected_solution.json": {
+      "sha256": "9a7374566a65063ecd435a87ffd3e7e581314c0afa592d334d87c0095baddbff",
+      "bytes": 31084
+    },
+    "results/stage3/subjects/jpetstore/declaration_method_body/formal/seed_02/pareto_front_4d.csv": {
+      "sha256": "715c9996f982593a841b656e7b1f82178fa4549f55546744682502a1b9472633",
+      "bytes": 84816
+    },
+    "results/stage3/subjects/jpetstore/declaration_method_body/formal/seed_02/projected_front_3d.csv": {
+      "sha256": "2fd5350b7006fc5161f0c790a859eff69dd960ec44a55f4d3847cccffed7cfa3",
+      "bytes": 34664
+    },
+    "results/stage3/subjects/jpetstore/declaration_method_body/formal/seed_02/posthoc_metrics.csv": {
+      "sha256": "02aeeaab78ac7a3c64e46bc9e82cbfc4a01b3a7eadf3bd3b1a78f5054402adca",
+      "bytes": 74329
+    },
+    "results/stage3/subjects/jpetstore/declaration_method_body/formal/seed_02/run_metadata.json": {
+      "sha256": "f7c8cc0adb94acdc386ac63716106b74f5c0b9b4d587f367ee3df193e669dfc6",
+      "bytes": 5954
+    },
+    "results/stage3/subjects/jpetstore/declaration_method_body/formal/seed_02/selected_solution.json": {
+      "sha256": "359c435089a2165776547a1979ecf05c920b5af936b8a1ebd70e8cdcc0a8cd75",
+      "bytes": 31084
+    },
+    "results/stage3/subjects/jpetstore/declaration_method_body/formal/seed_03/pareto_front_4d.csv": {
+      "sha256": "08747e333e48690b27110c8a00412a94d3ea64192971111f92122e7bf8dca6d7",
+      "bytes": 84505
+    },
+    "results/stage3/subjects/jpetstore/declaration_method_body/formal/seed_03/projected_front_3d.csv": {
+      "sha256": "c19a12bf43673c9b5953fa2b143733d613d6510c289d42aa532c1df5d79892e0",
+      "bytes": 57843
+    },
+    "results/stage3/subjects/jpetstore/declaration_method_body/formal/seed_03/posthoc_metrics.csv": {
+      "sha256": "7842865e1970635af490c5e8fc8a58ad420a04715c25b17b9c4602ccb19e3dfa",
+      "bytes": 73947
+    },
+    "results/stage3/subjects/jpetstore/declaration_method_body/formal/seed_03/run_metadata.json": {
+      "sha256": "0153a426168ede88b463e3c4982d5fd250bf1e29586c8c83628d74de901d462b",
+      "bytes": 5953
+    },
+    "results/stage3/subjects/jpetstore/declaration_method_body/formal/seed_03/selected_solution.json": {
+      "sha256": "346ce2efe35be481aab6418df98f633fbf2242eb780034640ed36cea4642ecd9",
+      "bytes": 31084
+    },
+    "results/stage3/subjects/jpetstore/declaration_method_body/formal/seed_04/pareto_front_4d.csv": {
+      "sha256": "a4c53ecd8a9bba74351b50310235ca75a9a141c05a9c296592af0437b4b73d06",
+      "bytes": 84685
+    },
+    "results/stage3/subjects/jpetstore/declaration_method_body/formal/seed_04/projected_front_3d.csv": {
+      "sha256": "166b4c0f533a902c15d070523605d0c57b5f69aee0119f3107ac297cf5ed080b",
+      "bytes": 42978
+    },
+    "results/stage3/subjects/jpetstore/declaration_method_body/formal/seed_04/posthoc_metrics.csv": {
+      "sha256": "8d00d85b98682161c481c18e0af1d52653447a5fd9bdefb2288b04c91bf24951",
+      "bytes": 74133
+    },
+    "results/stage3/subjects/jpetstore/declaration_method_body/formal/seed_04/run_metadata.json": {
+      "sha256": "ff3511adfcadcdf269745d363e7e67a04a5f9de1fffa08aa9ce0049c8c8fe53c",
+      "bytes": 5953
+    },
+    "results/stage3/subjects/jpetstore/declaration_method_body/formal/seed_04/selected_solution.json": {
+      "sha256": "76aeb3b66b5db2a8e3c473049cc5b703445fdd7d19767f6d0e1dc3042a185d93",
+      "bytes": 31084
+    },
+    "results/stage3/subjects/jpetstore/declaration_method_body/formal/seed_05/pareto_front_4d.csv": {
+      "sha256": "d21a16f2cca5de993afdf1b1376dc44455678497985b5e1dc54e0077216b9499",
+      "bytes": 84696
+    },
+    "results/stage3/subjects/jpetstore/declaration_method_body/formal/seed_05/projected_front_3d.csv": {
+      "sha256": "71eab9f15a9a22f8c10c73168de9e90cb8098489f0759ce4581f65bdf28bc855",
+      "bytes": 37943
+    },
+    "results/stage3/subjects/jpetstore/declaration_method_body/formal/seed_05/posthoc_metrics.csv": {
+      "sha256": "93ecf7cbe6f0912476cb6ad2cf9e502442c61c4d9acc402bf871c08f782fe294",
+      "bytes": 74068
+    },
+    "results/stage3/subjects/jpetstore/declaration_method_body/formal/seed_05/run_metadata.json": {
+      "sha256": "7f0d2abc6bf82eba9b7e913a794a9c7742a84d47278dda4b4e9d529ae4639f69",
+      "bytes": 5955
+    },
+    "results/stage3/subjects/jpetstore/declaration_method_body/formal/seed_05/selected_solution.json": {
+      "sha256": "21622dd133dbfdbd87113de81249d19bc6ba9c108a0efab0491736c0ffe8d82f",
+      "bytes": 31084
+    },
+    "results/stage3/subjects/jpetstore/declaration_method_body/formal/seed_06/pareto_front_4d.csv": {
+      "sha256": "3b6d72644b56b845b796645e96c0734796643fbdb64b99054bfb62d36ab28332",
+      "bytes": 84756
+    },
+    "results/stage3/subjects/jpetstore/declaration_method_body/formal/seed_06/projected_front_3d.csv": {
+      "sha256": "a4463a4fed0bf958986a40c2dad7df0c9cfe4915a8f698ad0548f4c1ad4cb3f0",
+      "bytes": 36260
+    },
+    "results/stage3/subjects/jpetstore/declaration_method_body/formal/seed_06/posthoc_metrics.csv": {
+      "sha256": "f170c25b579ffa70a2235040b52464cc414397d721f0672014850290c57a1ec5",
+      "bytes": 74478
+    },
+    "results/stage3/subjects/jpetstore/declaration_method_body/formal/seed_06/run_metadata.json": {
+      "sha256": "572f11d6064160a9aa73c739ca98412c1dccc693bd0fabfb7f3b488b38c3efb7",
+      "bytes": 5956
+    },
+    "results/stage3/subjects/jpetstore/declaration_method_body/formal/seed_06/selected_solution.json": {
+      "sha256": "5922bb9f0f478f452c3dc97100b7d15eb17170014ce88125f560e9adaf1c9d43",
+      "bytes": 31084
+    },
+    "results/stage3/subjects/jpetstore/declaration_method_body/formal/seed_07/pareto_front_4d.csv": {
+      "sha256": "fa80b2272969f5f46cc1bc822e7ae220492e9c76892cff3d211bf0ca11cd8f29",
+      "bytes": 84738
+    },
+    "results/stage3/subjects/jpetstore/declaration_method_body/formal/seed_07/projected_front_3d.csv": {
+      "sha256": "862a8de0cbe8a79ed1e755531a5392fc3c779f38a611c4982240bbf4759d7af0",
+      "bytes": 41359
+    },
+    "results/stage3/subjects/jpetstore/declaration_method_body/formal/seed_07/posthoc_metrics.csv": {
+      "sha256": "e609ce7813f5a03b4f447db0864fb61c529a0f4092c72dd27959554ed04bbf67",
+      "bytes": 73752
+    },
+    "results/stage3/subjects/jpetstore/declaration_method_body/formal/seed_07/run_metadata.json": {
+      "sha256": "f1a7b66fcc25d8746ecfacb99a8b334a240b422fb8d9e5456a4a2275922d8b3e",
+      "bytes": 5957
+    },
+    "results/stage3/subjects/jpetstore/declaration_method_body/formal/seed_07/selected_solution.json": {
+      "sha256": "06c076cb22247a772f4b148d54e31e734c55fa1947a7a868ddfe06bc8d665555",
+      "bytes": 31084
+    },
+    "results/stage3/subjects/jpetstore/declaration_method_body/formal/seed_08/pareto_front_4d.csv": {
+      "sha256": "35d0138af2ad881d06a9a7f59188646870ddcd3fb0bfc70be6653c146ae2e7df",
+      "bytes": 84638
+    },
+    "results/stage3/subjects/jpetstore/declaration_method_body/formal/seed_08/projected_front_3d.csv": {
+      "sha256": "cc068132239ae137a88ab6a780e32cc4397a197cd800000fb0b6112cd7c77d8a",
+      "bytes": 42920
+    },
+    "results/stage3/subjects/jpetstore/declaration_method_body/formal/seed_08/posthoc_metrics.csv": {
+      "sha256": "38831dd4e198d891e3542949e68b36e7c6946bafe1f45ef649a98d41f288f2f4",
+      "bytes": 74059
+    },
+    "results/stage3/subjects/jpetstore/declaration_method_body/formal/seed_08/run_metadata.json": {
+      "sha256": "769f0b87c71ecdbb42b5112d9ac25813a31309795a111e466989dd718a7cf257",
+      "bytes": 5953
+    },
+    "results/stage3/subjects/jpetstore/declaration_method_body/formal/seed_08/selected_solution.json": {
+      "sha256": "1483bff80d4e93c2eb4d8f7656f727ce76f9460a35d98b375acfddb2f047162c",
+      "bytes": 31084
+    },
+    "results/stage3/subjects/jpetstore/declaration_method_body/formal/seed_09/pareto_front_4d.csv": {
+      "sha256": "2539d81804f36fabdb488c74823ce04e08b28c38c31d2d2b086d46c4a32ce43b",
+      "bytes": 84391
+    },
+    "results/stage3/subjects/jpetstore/declaration_method_body/formal/seed_09/projected_front_3d.csv": {
+      "sha256": "36c51218c644338f287c70e79de76975da1ee229f08deffe0f02cfcdb43b86eb",
+      "bytes": 43665
+    },
+    "results/stage3/subjects/jpetstore/declaration_method_body/formal/seed_09/posthoc_metrics.csv": {
+      "sha256": "be5b98dba00f6f3d7a8e51c399b36b678834c2701fb84e8f3a61041389d0efaa",
+      "bytes": 73787
+    },
+    "results/stage3/subjects/jpetstore/declaration_method_body/formal/seed_09/run_metadata.json": {
+      "sha256": "cb1865677cd683e36e9dab41fc1c904a5b3dc42df66aa7765c4dcce66647e5b2",
+      "bytes": 5956
+    },
+    "results/stage3/subjects/jpetstore/declaration_method_body/formal/seed_09/selected_solution.json": {
+      "sha256": "848024324be70738ff7297998b18070b52780310a5692d5b854530328cfe0848",
+      "bytes": 31084
+    },
+    "results/stage3/subjects/jpetstore/declaration_method_body/formal/seed_10/pareto_front_4d.csv": {
+      "sha256": "da634568b349c7e9f41035c23e012e7602b5e04646c1c77ebeda5e06f9ef45fe",
+      "bytes": 84763
+    },
+    "results/stage3/subjects/jpetstore/declaration_method_body/formal/seed_10/projected_front_3d.csv": {
+      "sha256": "87521fe10e7ca81ac7f3676bc61773f9da4894a2d3c729b7c1d9f523de6d3739",
+      "bytes": 50512
+    },
+    "results/stage3/subjects/jpetstore/declaration_method_body/formal/seed_10/posthoc_metrics.csv": {
+      "sha256": "ac5e8638cb2e12086471aa12b63789269feeb1418ee549108eba2d8acda0948c",
+      "bytes": 74125
+    },
+    "results/stage3/subjects/jpetstore/declaration_method_body/formal/seed_10/run_metadata.json": {
+      "sha256": "2b0a80223d63e33fe68b35c3fae8bc7a2bc3a193a5a2215f9cbf5bf5910267bf",
+      "bytes": 5957
+    },
+    "results/stage3/subjects/jpetstore/declaration_method_body/formal/seed_10/selected_solution.json": {
+      "sha256": "9532fb9379387f1a6d4fb6157e63750e97dd319cc12e75edba6fd845edf1e0e8",
+      "bytes": 31117
+    },
+    "results/stage3/subjects/jpetstore/declaration_method_body/formal/seed_11/pareto_front_4d.csv": {
+      "sha256": "743a6ab48c638e166c17821ffb4302e40ce85563240721f3dcde843225115d63",
+      "bytes": 84734
+    },
+    "results/stage3/subjects/jpetstore/declaration_method_body/formal/seed_11/projected_front_3d.csv": {
+      "sha256": "d1ea741c3a0d037e3d71821d648b83c63d56cb023fa69e693c56ebaa4a49abb9",
+      "bytes": 38016
+    },
+    "results/stage3/subjects/jpetstore/declaration_method_body/formal/seed_11/posthoc_metrics.csv": {
+      "sha256": "e9b9f0a7124b4fae9153ac215b8a83058965a60703e9559e4db4f77721bf5966",
+      "bytes": 74061
+    },
+    "results/stage3/subjects/jpetstore/declaration_method_body/formal/seed_11/run_metadata.json": {
+      "sha256": "139abf3f2156fc351c86ade162188d5c591e3c79547e93a73f9968bf5666788b",
+      "bytes": 5958
+    },
+    "results/stage3/subjects/jpetstore/declaration_method_body/formal/seed_11/selected_solution.json": {
+      "sha256": "5ef2c39c323251aabe8350ddf3ae99bf4b1937c04286ea5c03ae4edf4d65d208",
+      "bytes": 31117
+    },
+    "results/stage3/subjects/jpetstore/declaration_method_body/formal/seed_12/pareto_front_4d.csv": {
+      "sha256": "1beb94bd55b12fc46527dee049d1563e50f8ee70e9a42795bad7f5d232bff650",
+      "bytes": 84766
+    },
+    "results/stage3/subjects/jpetstore/declaration_method_body/formal/seed_12/projected_front_3d.csv": {
+      "sha256": "679e698bf9cb33a07616a9c7d8a7bef743b6707fd2f81de4a3b8549f2249519c",
+      "bytes": 42294
+    },
+    "results/stage3/subjects/jpetstore/declaration_method_body/formal/seed_12/posthoc_metrics.csv": {
+      "sha256": "0a855e0d05b95aa034c28be144acb2dd05503221c4fd848392e3a63feb78acbc",
+      "bytes": 74450
+    },
+    "results/stage3/subjects/jpetstore/declaration_method_body/formal/seed_12/run_metadata.json": {
+      "sha256": "8c92959d0738f925ef9d2e4b3029cc002afb6b0711e35e7e87e702570102825a",
+      "bytes": 5958
+    },
+    "results/stage3/subjects/jpetstore/declaration_method_body/formal/seed_12/selected_solution.json": {
+      "sha256": "ed891d158dedffd4a63479acf3dfec0f2325d8e3b54d8bc73cc3f9174aeb004f",
+      "bytes": 31086
+    },
+    "results/stage3/subjects/jpetstore/declaration_method_body/formal/seed_13/pareto_front_4d.csv": {
+      "sha256": "4736fa8170198746f9456a6c98fe981da63db210d95bdff66b68b2fdfb23cbca",
+      "bytes": 84785
+    },
+    "results/stage3/subjects/jpetstore/declaration_method_body/formal/seed_13/projected_front_3d.csv": {
+      "sha256": "6212fe117f019a7ab318e4a05a023ba689ebfbc9ff1a1819574a535324995bfd",
+      "bytes": 43962
+    },
+    "results/stage3/subjects/jpetstore/declaration_method_body/formal/seed_13/posthoc_metrics.csv": {
+      "sha256": "5415f57b4d26d1e81491aa49b53e1a703f0a25cdb5c1b347eb95ccc3120de06a",
+      "bytes": 74570
+    },
+    "results/stage3/subjects/jpetstore/declaration_method_body/formal/seed_13/run_metadata.json": {
+      "sha256": "6e3605375c65f3b6f3f216895f9d45574a5fdab31de2aeedd1e1e155720ea22d",
+      "bytes": 5958
+    },
+    "results/stage3/subjects/jpetstore/declaration_method_body/formal/seed_13/selected_solution.json": {
+      "sha256": "496837c61040d3c9064b4a1ed976097f3c38f89b3d41b815fa199322cf96f00d",
+      "bytes": 31117
+    },
+    "results/stage3/subjects/jpetstore/declaration_method_body/formal/seed_14/pareto_front_4d.csv": {
+      "sha256": "e1b04873364291847acbbc9834d7369b46f27db1fc20867469dc17b8cbfafbc1",
+      "bytes": 84867
+    },
+    "results/stage3/subjects/jpetstore/declaration_method_body/formal/seed_14/projected_front_3d.csv": {
+      "sha256": "d685b57bafa196b46e40845cecf01a258fef2eaba3b7ba8f9e887b480d8dae88",
+      "bytes": 43924
+    },
+    "results/stage3/subjects/jpetstore/declaration_method_body/formal/seed_14/posthoc_metrics.csv": {
+      "sha256": "08deb7e9d2cc2bcc87113a4be606749d41c1ed8309c5ac0e37815184a6b9ec37",
+      "bytes": 74080
+    },
+    "results/stage3/subjects/jpetstore/declaration_method_body/formal/seed_14/run_metadata.json": {
+      "sha256": "596c6c6bf9fabc16905eb8bfe3459a5ade66699ff2a811182e193ff572f560af",
+      "bytes": 5959
+    },
+    "results/stage3/subjects/jpetstore/declaration_method_body/formal/seed_14/selected_solution.json": {
+      "sha256": "0822675099557962402ef58034abe3cc5fa5620eb42f32da8c61908c5f165c26",
+      "bytes": 31145
+    },
+    "results/stage3/subjects/jpetstore/declaration_method_body/formal/seed_15/pareto_front_4d.csv": {
+      "sha256": "159dd0d9ffda769fe0912a1cce635b865d1206b7f226ed35f5e7ff413e7cf5b9",
+      "bytes": 84775
+    },
+    "results/stage3/subjects/jpetstore/declaration_method_body/formal/seed_15/projected_front_3d.csv": {
+      "sha256": "a3514b122dd39a1cf1c81df3563540a2b6436667818186bf505ccf0ff1b9bfa3",
+      "bytes": 49765
+    },
+    "results/stage3/subjects/jpetstore/declaration_method_body/formal/seed_15/posthoc_metrics.csv": {
+      "sha256": "852d0d17ea5eb38486e5d83d77ac3aebdc70f431c35c9ec7dca8b6d7bf7353ba",
+      "bytes": 74439
+    },
+    "results/stage3/subjects/jpetstore/declaration_method_body/formal/seed_15/run_metadata.json": {
+      "sha256": "0fbb3a1d7be429d90a8cc8c5231197bdcd68e2bdd8a887bfa7547d882347074d",
+      "bytes": 5960
+    },
+    "results/stage3/subjects/jpetstore/declaration_method_body/formal/seed_15/selected_solution.json": {
+      "sha256": "5202f1be248b8bcc9df82edb2fe9423766024b71134e3691800bac68ce897325",
+      "bytes": 31117
+    },
+    "results/stage3/subjects/jpetstore/declaration_method_body/formal/seed_16/pareto_front_4d.csv": {
+      "sha256": "7a706d97d1bdd8f6596c150b23ca92641585845447f2b8c4a355f87e32c7d191",
+      "bytes": 83903
+    },
+    "results/stage3/subjects/jpetstore/declaration_method_body/formal/seed_16/projected_front_3d.csv": {
+      "sha256": "3b94e546eed73485ffb3b8bcc2ca344ec43104c9f36e8b20eaa20b99cf76798b",
+      "bytes": 38095
+    },
+    "results/stage3/subjects/jpetstore/declaration_method_body/formal/seed_16/posthoc_metrics.csv": {
+      "sha256": "81ff943ff0f252209eec1ee0f53377ad8763a2611af9be8e2ce21e29ef8769eb",
+      "bytes": 73080
+    },
+    "results/stage3/subjects/jpetstore/declaration_method_body/formal/seed_16/run_metadata.json": {
+      "sha256": "6e70eaa41dcdf16cdf04dc3b12de9e28ad159ffb299b695d12dd34f205d5e1c3",
+      "bytes": 5957
+    },
+    "results/stage3/subjects/jpetstore/declaration_method_body/formal/seed_16/selected_solution.json": {
+      "sha256": "a42483d201a06590ac02c11deab96dfd4ae5726e9fabd664c1e0eaed6b00300d",
+      "bytes": 31099
+    },
+    "results/stage3/subjects/jpetstore/declaration_method_body/formal/seed_17/pareto_front_4d.csv": {
+      "sha256": "7bb4b90cb87c95e74f8fb959de58a879914e97312ae3b54d7f6595b330b5e906",
+      "bytes": 84776
+    },
+    "results/stage3/subjects/jpetstore/declaration_method_body/formal/seed_17/projected_front_3d.csv": {
+      "sha256": "b8c8f89edfa645a33d761c4decd13fa98851f762ed22b73a350f99a5f6dd699d",
+      "bytes": 40564
+    },
+    "results/stage3/subjects/jpetstore/declaration_method_body/formal/seed_17/posthoc_metrics.csv": {
+      "sha256": "bde558c256057488063f130df1747167fdc510389cdb89f28d099c26a6c3ccbc",
+      "bytes": 73858
+    },
+    "results/stage3/subjects/jpetstore/declaration_method_body/formal/seed_17/run_metadata.json": {
+      "sha256": "d162fe81a35ba4ce6328093218ed85d10d54be18077600cce58f8558eb523675",
+      "bytes": 5960
+    },
+    "results/stage3/subjects/jpetstore/declaration_method_body/formal/seed_17/selected_solution.json": {
+      "sha256": "fe7bc46b706e9e7f9c3cddea64410c6583001a6d67f2aca5e5e070e1a1d4b1cd",
+      "bytes": 31117
+    },
+    "results/stage3/subjects/jpetstore/declaration_method_body/formal/seed_18/pareto_front_4d.csv": {
+      "sha256": "3cc112abc33916352e610dabe3054cf7bb0fa957a28bd66e81b310756b97806c",
+      "bytes": 84777
+    },
+    "results/stage3/subjects/jpetstore/declaration_method_body/formal/seed_18/projected_front_3d.csv": {
+      "sha256": "7810c0135487a5c95c6451b5015a7965614fe9ecfdd496db24a65a67d413d253",
+      "bytes": 39713
+    },
+    "results/stage3/subjects/jpetstore/declaration_method_body/formal/seed_18/posthoc_metrics.csv": {
+      "sha256": "2bed4c7f77781c96f2e8fe7c08c36b34927c82b8af9dcc32070ce72646247fc8",
+      "bytes": 74066
+    },
+    "results/stage3/subjects/jpetstore/declaration_method_body/formal/seed_18/run_metadata.json": {
+      "sha256": "f15e041e206f916867085c9edbfb864bb633b315dfd27caa0ed0481feff22f2e",
+      "bytes": 5960
+    },
+    "results/stage3/subjects/jpetstore/declaration_method_body/formal/seed_18/selected_solution.json": {
+      "sha256": "2f9372161192a7326347e42434edb4aa2e390f14f42d3c2570fabd8df9fd35c6",
+      "bytes": 31117
+    },
+    "results/stage3/subjects/jpetstore/declaration_method_body/formal/seed_19/pareto_front_4d.csv": {
+      "sha256": "e7318bf206c84b4f129035a455e57621ad435424a607f40d25cb13e4b9c2fac1",
+      "bytes": 84618
+    },
+    "results/stage3/subjects/jpetstore/declaration_method_body/formal/seed_19/projected_front_3d.csv": {
+      "sha256": "7d9d012a4eaee2de0557b7717011795626fbd5aa74d67f0e59f90c2ba4ef5636",
+      "bytes": 52296
+    },
+    "results/stage3/subjects/jpetstore/declaration_method_body/formal/seed_19/posthoc_metrics.csv": {
+      "sha256": "e1a5fb2722193ce325c011cdeb5c65489fbea97e44d40b60419a5b226bf0e262",
+      "bytes": 74311
+    },
+    "results/stage3/subjects/jpetstore/declaration_method_body/formal/seed_19/run_metadata.json": {
+      "sha256": "33c83b322ae2eedfeb9358024c1455ff56414e7dc2e8e76d9beb73e440de2157",
+      "bytes": 5958
+    },
+    "results/stage3/subjects/jpetstore/declaration_method_body/formal/seed_19/selected_solution.json": {
+      "sha256": "3152ec1ce15488d96c13b04c0a211bda9d4afebc84e0cf943358929ae6d6de32",
+      "bytes": 31104
+    },
+    "results/stage3/subjects/jpetstore/declaration_method_body/formal/seed_20/pareto_front_4d.csv": {
+      "sha256": "770a75f2fe84148db8275371065b4b85fbd81fa076632ac93946353aa71f8999",
+      "bytes": 84745
+    },
+    "results/stage3/subjects/jpetstore/declaration_method_body/formal/seed_20/projected_front_3d.csv": {
+      "sha256": "28383b58e230aab9bba8b84908cff7d7b4a8271793cdbf406a091defc053e32e",
+      "bytes": 51483
+    },
+    "results/stage3/subjects/jpetstore/declaration_method_body/formal/seed_20/posthoc_metrics.csv": {
+      "sha256": "90831897cd6a5521a44a8c0a904d476be5dc9046309176a5250e2dd4ec802288",
+      "bytes": 73763
+    },
+    "results/stage3/subjects/jpetstore/declaration_method_body/formal/seed_20/run_metadata.json": {
+      "sha256": "c33007b52550666a0014d48c5ddf774bd53419478314617ba549be9919570a75",
+      "bytes": 5958
+    },
+    "results/stage3/subjects/jpetstore/declaration_method_body/formal/seed_20/selected_solution.json": {
+      "sha256": "afafd820432d38606f7c6e0a3f40ccb0936adb9e3d718d0a5e3d932dd14d9651",
+      "bytes": 31117
+    },
+    "results/stage3/subjects/jpetstore/declaration_method_body/formal/seed_21/pareto_front_4d.csv": {
+      "sha256": "d28b4fcd3f3352d09dd527ce2834e164635b2c464011097ac8c3309d9480dc3b",
+      "bytes": 84840
+    },
+    "results/stage3/subjects/jpetstore/declaration_method_body/formal/seed_21/projected_front_3d.csv": {
+      "sha256": "c893d3edef31ed6aa251dd576ddabc2c07d7bdcdcc1358e30a92c0e2b0627c65",
+      "bytes": 35555
+    },
+    "results/stage3/subjects/jpetstore/declaration_method_body/formal/seed_21/posthoc_metrics.csv": {
+      "sha256": "ee3c0b3716dcec59cf49d4921941e2661968a971c5f587dfe7a30df864e3d977",
+      "bytes": 74292
+    },
+    "results/stage3/subjects/jpetstore/declaration_method_body/formal/seed_21/run_metadata.json": {
+      "sha256": "519c9e2e771c1c3328e132a3db615c12c876104cfeeeca61852c7c139a39f7fc",
+      "bytes": 5958
+    },
+    "results/stage3/subjects/jpetstore/declaration_method_body/formal/seed_21/selected_solution.json": {
+      "sha256": "95db94c60d5fea9d38b523dca09d66edab3c68426b92a4940755874a196ffcda",
+      "bytes": 31117
+    },
+    "results/stage3/subjects/jpetstore/declaration_method_body/formal/seed_22/pareto_front_4d.csv": {
+      "sha256": "6544419936fce203f9ba3fa116c5435c0d39045206f2fc727fe6a319f986e0e5",
+      "bytes": 84821
+    },
+    "results/stage3/subjects/jpetstore/declaration_method_body/formal/seed_22/projected_front_3d.csv": {
+      "sha256": "807a05e05ffda0657bd38c7ed667afa3e44233eceff900ff85419930e9c15f34",
+      "bytes": 37233
+    },
+    "results/stage3/subjects/jpetstore/declaration_method_body/formal/seed_22/posthoc_metrics.csv": {
+      "sha256": "5ef3a18c7d4064bcbb20926befe5ccc9c4febc00982cc88a8da11e1a27a59364",
+      "bytes": 74428
+    },
+    "results/stage3/subjects/jpetstore/declaration_method_body/formal/seed_22/run_metadata.json": {
+      "sha256": "dad55a44af2994124b9c00980b62371bd240accfcd90823d2bb4918f5a173f99",
+      "bytes": 5958
+    },
+    "results/stage3/subjects/jpetstore/declaration_method_body/formal/seed_22/selected_solution.json": {
+      "sha256": "f1f42b4aa1a9006c25fc8171b86802c808ceb37b698f82b4b50648570cb5e4f2",
+      "bytes": 31117
+    },
+    "results/stage3/subjects/jpetstore/declaration_method_body/formal/seed_23/pareto_front_4d.csv": {
+      "sha256": "0e4219b8ff9c71c3bb0b90a877b9c852bd6c46d8da95306411cd00ec854fc213",
+      "bytes": 84754
+    },
+    "results/stage3/subjects/jpetstore/declaration_method_body/formal/seed_23/projected_front_3d.csv": {
+      "sha256": "9973d4819070aab193c4629764cadb22b36d216d59d264376491d640bab962fe",
+      "bytes": 48895
+    },
+    "results/stage3/subjects/jpetstore/declaration_method_body/formal/seed_23/posthoc_metrics.csv": {
+      "sha256": "83a5933b2c0ce3443860aeed44939b31a5f1eeb7be0017983846484887f89d15",
+      "bytes": 73800
+    },
+    "results/stage3/subjects/jpetstore/declaration_method_body/formal/seed_23/run_metadata.json": {
+      "sha256": "2257bdf543c817081978b3c07f4442490935e546ef3795f8ab7001cc6e5ace79",
+      "bytes": 5957
+    },
+    "results/stage3/subjects/jpetstore/declaration_method_body/formal/seed_23/selected_solution.json": {
+      "sha256": "e32f858833d008f0b7ff4eaafa32974f19a3649ffb54f552ada727aca4500d5d",
+      "bytes": 31117
+    },
+    "results/stage3/subjects/jpetstore/declaration_method_body/formal/seed_24/pareto_front_4d.csv": {
+      "sha256": "9ac9095ded084910223ea1181ec64d441d743f534070d530a968f9dfe6c60b8a",
+      "bytes": 84801
+    },
+    "results/stage3/subjects/jpetstore/declaration_method_body/formal/seed_24/projected_front_3d.csv": {
+      "sha256": "e97b0ff71d7600172727fc97eb39525c29b91013d256d5e5832cca6ce9ab0886",
+      "bytes": 46399
+    },
+    "results/stage3/subjects/jpetstore/declaration_method_body/formal/seed_24/posthoc_metrics.csv": {
+      "sha256": "a30d8fcbabb7f938971ba79b499c5601eb50433d30d87ed44f5c69d3bf54b3b0",
+      "bytes": 74317
+    },
+    "results/stage3/subjects/jpetstore/declaration_method_body/formal/seed_24/run_metadata.json": {
+      "sha256": "12359b910ad3e2f9eb3d4d26a0bf53a8309c8022a8afd345e4e8dc7226d773ba",
+      "bytes": 5957
+    },
+    "results/stage3/subjects/jpetstore/declaration_method_body/formal/seed_24/selected_solution.json": {
+      "sha256": "51d15e9cadd187b3aad0fc2fa3191eeec2ead92d71158b06343ef60f16385d4e",
+      "bytes": 31117
+    },
+    "results/stage3/subjects/jpetstore/declaration_method_body/formal/seed_25/pareto_front_4d.csv": {
+      "sha256": "f5d997dfe17dd95bb783b730363e629217a378fdebd219c13cd9b51f9f743cbb",
+      "bytes": 84729
+    },
+    "results/stage3/subjects/jpetstore/declaration_method_body/formal/seed_25/projected_front_3d.csv": {
+      "sha256": "894f185943c829c5a270d77f96481ac5ed69b4f11a8a76cb980b8f60fdd2a907",
+      "bytes": 44649
+    },
+    "results/stage3/subjects/jpetstore/declaration_method_body/formal/seed_25/posthoc_metrics.csv": {
+      "sha256": "1d6da3c7aba931dbf4a2e7afb0a7c1e91561075e3c353c0b7f6c197000f63c7a",
+      "bytes": 74032
+    },
+    "results/stage3/subjects/jpetstore/declaration_method_body/formal/seed_25/run_metadata.json": {
+      "sha256": "dbceae072626c104ec20d43ee3f5d88f419d463bb5b8ff31a5063c6bd614e133",
+      "bytes": 5958
+    },
+    "results/stage3/subjects/jpetstore/declaration_method_body/formal/seed_25/selected_solution.json": {
+      "sha256": "7c7fc42e7d662425c9b922f43b0a19809484d565da50bbe70cd03a3f973768f7",
+      "bytes": 31117
+    },
+    "results/stage3/subjects/jpetstore/declaration_method_body/formal/seed_26/pareto_front_4d.csv": {
+      "sha256": "fcf4cea978a666659e641b0958995b1b77e7bd00db2aada8d055851506e7da4c",
+      "bytes": 84709
+    },
+    "results/stage3/subjects/jpetstore/declaration_method_body/formal/seed_26/projected_front_3d.csv": {
+      "sha256": "31518193819183eddb56c3f961523d351806db009cffae1a0cbb9b6ea2ee52ed",
+      "bytes": 54827
+    },
+    "results/stage3/subjects/jpetstore/declaration_method_body/formal/seed_26/posthoc_metrics.csv": {
+      "sha256": "0d212a3f9107c4de9545878c567666b993d9c778145b6e60ecde3045ed82ddac",
+      "bytes": 74164
+    },
+    "results/stage3/subjects/jpetstore/declaration_method_body/formal/seed_26/run_metadata.json": {
+      "sha256": "19cb059e2fc644ef26ba5a7eac0a03e4fbab473359846e6b65cff1afd08d5be5",
+      "bytes": 5959
+    },
+    "results/stage3/subjects/jpetstore/declaration_method_body/formal/seed_26/selected_solution.json": {
+      "sha256": "dc52b89ddca586dd9aea54ea16bca250841e9dfe62b174a3b1cb1754f96ef302",
+      "bytes": 31117
+    },
+    "results/stage3/subjects/jpetstore/declaration_method_body/formal/seed_27/pareto_front_4d.csv": {
+      "sha256": "24302f5576364288deb5ec0b290a4a8de4ed5b7cd3c8c2531ee38bac32036cde",
+      "bytes": 84919
+    },
+    "results/stage3/subjects/jpetstore/declaration_method_body/formal/seed_27/projected_front_3d.csv": {
+      "sha256": "741fa1dc7f7d7f9237953a933f5eb2b82818577d22b5579a531a4c78d8508a2b",
+      "bytes": 38962
+    },
+    "results/stage3/subjects/jpetstore/declaration_method_body/formal/seed_27/posthoc_metrics.csv": {
+      "sha256": "fc21414bb76ca480bfd72c5f98ceb5d68f978ccdd5fc759e696b418a3d44b688",
+      "bytes": 74761
+    },
+    "results/stage3/subjects/jpetstore/declaration_method_body/formal/seed_27/run_metadata.json": {
+      "sha256": "a420c085b6fa253a6e7ed3bc39c06c09503e616d4bef11793dd20f215a3e0cc7",
+      "bytes": 5957
+    },
+    "results/stage3/subjects/jpetstore/declaration_method_body/formal/seed_27/selected_solution.json": {
+      "sha256": "1ca0af75131e26432f0b147824250c87a5b639ec754efa3e3bd42c48f20d24da",
+      "bytes": 31117
+    },
+    "results/stage3/subjects/jpetstore/declaration_method_body/formal/seed_28/pareto_front_4d.csv": {
+      "sha256": "b6217a1cc8a39999377b2e47fb55c3c61be8ceaa27be6baffc8cc97dbac7c125",
+      "bytes": 84624
+    },
+    "results/stage3/subjects/jpetstore/declaration_method_body/formal/seed_28/projected_front_3d.csv": {
+      "sha256": "5067c50faf6709003f16d40e76b6fdecda177fb2dd5b8179ed092d87c41e1583",
+      "bytes": 40517
+    },
+    "results/stage3/subjects/jpetstore/declaration_method_body/formal/seed_28/posthoc_metrics.csv": {
+      "sha256": "34d6e35503d5598af41bda9c66e303959cf458f2b72b12a81c28dab997522551",
+      "bytes": 74237
+    },
+    "results/stage3/subjects/jpetstore/declaration_method_body/formal/seed_28/run_metadata.json": {
+      "sha256": "bff2029cea5c176fd1a9dbf163b8778fec442742e98154bee3843f1e6fe74820",
+      "bytes": 5958
+    },
+    "results/stage3/subjects/jpetstore/declaration_method_body/formal/seed_28/selected_solution.json": {
+      "sha256": "ad1b2eec4619b32ea39167004619d8f27e8e366dafab0c700fe3822abda9894c",
+      "bytes": 31117
+    },
+    "results/stage3/subjects/jpetstore/declaration_method_body/formal/seed_29/pareto_front_4d.csv": {
+      "sha256": "a1f5b9690ddd9f1795126d9c73e0d596da8c7465623814a6e4106e5086efd5c6",
+      "bytes": 84595
+    },
+    "results/stage3/subjects/jpetstore/declaration_method_body/formal/seed_29/projected_front_3d.csv": {
+      "sha256": "8c26856dd896743e95e1fecff6e28eddafdd0bfe536ced758d873ffe542e778d",
+      "bytes": 46371
+    },
+    "results/stage3/subjects/jpetstore/declaration_method_body/formal/seed_29/posthoc_metrics.csv": {
+      "sha256": "52303c99a5da8412a7a4e6487f65763398830c081af954d355c25dedc934361e",
+      "bytes": 73536
+    },
+    "results/stage3/subjects/jpetstore/declaration_method_body/formal/seed_29/run_metadata.json": {
+      "sha256": "c82c677e1f86029515599c941dfb0b29c223e205a3c2f8b90b9b9a135f004a14",
+      "bytes": 5957
+    },
+    "results/stage3/subjects/jpetstore/declaration_method_body/formal/seed_29/selected_solution.json": {
+      "sha256": "aacb8234e090d4d4da97dd76fb14990aaf7f518c9543ecdbf62d8d66257ef509",
+      "bytes": 31117
+    },
+    "results/nsga3_semantic_30seeds/jpetstore/seed_00/pareto_front_4d.csv": {
+      "sha256": "d0c046da4ca880a8233fdc990712532745d6e087f559f49710ed0e64e89a4cd1",
+      "bytes": 30060
+    },
+    "results/nsga3_semantic_30seeds/jpetstore/seed_00/projected_front_3d.csv": {
+      "sha256": "bb3db19ac3d64cfdb0c1343313117d17bf73a12a19fb261e14dbd89f74ddd68c",
+      "bytes": 11897
+    },
+    "results/nsga3_semantic_30seeds/jpetstore/seed_00/posthoc_metrics.csv": {
+      "sha256": "903f44d96bab46090c0864aeb52bc4d91c979abebd2671340ce2bfea7ee9f291",
+      "bytes": 19249
+    },
+    "results/nsga3_semantic_30seeds/jpetstore/seed_00/run_metadata.json": {
+      "sha256": "2c56d349c0393b099f6e61473a2dffea287564992ca48de0b8f5c5375473199f",
+      "bytes": 1581
+    },
+    "results/nsga3_semantic_30seeds/jpetstore/seed_00/selected_solution.json": {
+      "sha256": "214b8d9c22ca5cd3508c0391bd4bf2ab968b98b9da1a92cac2ff6cdcfde1a125",
+      "bytes": 6165
+    },
+    "results/nsga3_semantic_30seeds/jpetstore/seed_01/pareto_front_4d.csv": {
+      "sha256": "73a8cc3b31efd715ee1bb31f4a46d9a1f0a422ef66656ed4120ed68016bc9bdb",
+      "bytes": 30104
+    },
+    "results/nsga3_semantic_30seeds/jpetstore/seed_01/projected_front_3d.csv": {
+      "sha256": "1611cfb94942ef0fe578073b2a66c947de1829d6f4d499f92c16b5bb4eb19acd",
+      "bytes": 13906
+    },
+    "results/nsga3_semantic_30seeds/jpetstore/seed_01/posthoc_metrics.csv": {
+      "sha256": "615f5056dd19cbceb42601d524f12af703b6065b3d22d7dd0262f169b4f8773e",
+      "bytes": 19556
+    },
+    "results/nsga3_semantic_30seeds/jpetstore/seed_01/run_metadata.json": {
+      "sha256": "574be53eec66ee930549126067745d1383e12c2ca93a958709f797d42a961f85",
+      "bytes": 1580
+    },
+    "results/nsga3_semantic_30seeds/jpetstore/seed_01/selected_solution.json": {
+      "sha256": "87b5f575f7335e6ee0b2652aac97c71eff9a86810656e414acb16f4db633dd95",
+      "bytes": 6165
+    },
+    "results/nsga3_semantic_30seeds/jpetstore/seed_02/pareto_front_4d.csv": {
+      "sha256": "e4d0ceb8208f568319463e4bb17a626a4a59a2f24c47496670b42b973644d151",
+      "bytes": 30025
+    },
+    "results/nsga3_semantic_30seeds/jpetstore/seed_02/projected_front_3d.csv": {
+      "sha256": "cfb25895ee63cfb2b330b165f223bbd8ba2a2ae4934ded8a2a64df2a843ea06f",
+      "bytes": 13570
+    },
+    "results/nsga3_semantic_30seeds/jpetstore/seed_02/posthoc_metrics.csv": {
+      "sha256": "4a75a86c6f5afb49ae74825b6c4cc431ce5d91b9d9b7e4b003d39f2a158c15e2",
+      "bytes": 19579
+    },
+    "results/nsga3_semantic_30seeds/jpetstore/seed_02/run_metadata.json": {
+      "sha256": "beaa30b099eaa1c435ea48141e7892ee0dc38e4e7d8ee6481c6b681b6d9b8189",
+      "bytes": 1577
+    },
+    "results/nsga3_semantic_30seeds/jpetstore/seed_02/selected_solution.json": {
+      "sha256": "0c15edb2bb899d0b3eb39ed8e8ca37e757fccbc5b5d5204d5b881b932a849228",
+      "bytes": 6165
+    },
+    "results/nsga3_semantic_30seeds/jpetstore/seed_03/pareto_front_4d.csv": {
+      "sha256": "9cf869535c53b245050918bdd31a51f563c947226f5141b403c90f9fedcd2471",
+      "bytes": 29957
+    },
+    "results/nsga3_semantic_30seeds/jpetstore/seed_03/projected_front_3d.csv": {
+      "sha256": "31010939d22c9f1bd84730760e1194d4a3967e904eb118f9b09c5e41b91dc5a6",
+      "bytes": 13868
+    },
+    "results/nsga3_semantic_30seeds/jpetstore/seed_03/posthoc_metrics.csv": {
+      "sha256": "4fdb34f62c145bc477d932816d17cc83ce67dfb5238c059655139f64fbb1b02c",
+      "bytes": 18981
+    },
+    "results/nsga3_semantic_30seeds/jpetstore/seed_03/run_metadata.json": {
+      "sha256": "0a0f1d9f3bc585e38405bd26158cad7c52366644bbbaefa556d75b881e9fae36",
+      "bytes": 1581
+    },
+    "results/nsga3_semantic_30seeds/jpetstore/seed_03/selected_solution.json": {
+      "sha256": "c2414cf77510ca0f561e32e13df49208f6366463efbe20831b4ede51e1a6f525",
+      "bytes": 6165
+    },
+    "results/nsga3_semantic_30seeds/jpetstore/seed_04/pareto_front_4d.csv": {
+      "sha256": "62ffa585f93e1a51ef1ce5affddaec5a8b239be8fc23f60b0050a417f60ce29f",
+      "bytes": 29903
+    },
+    "results/nsga3_semantic_30seeds/jpetstore/seed_04/projected_front_3d.csv": {
+      "sha256": "48950db47c0df6e650286da291d6cbe1bece62ba4c35125abc60b9934e274305",
+      "bytes": 15951
+    },
+    "results/nsga3_semantic_30seeds/jpetstore/seed_04/posthoc_metrics.csv": {
+      "sha256": "d68266a74ec253bb892f73a7f6a70c633ccc16abe9bc0d80280fba4f4c471772",
+      "bytes": 19167
+    },
+    "results/nsga3_semantic_30seeds/jpetstore/seed_04/run_metadata.json": {
+      "sha256": "f5272fabfbd2edca7595f99022f22072ccace5ae08278c070b51f1a088d2c537",
+      "bytes": 1580
+    },
+    "results/nsga3_semantic_30seeds/jpetstore/seed_04/selected_solution.json": {
+      "sha256": "42224e2b64b7eae471771a1df63ca45531cf63e2125e5ee4bebbfef3418193f8",
+      "bytes": 6222
+    },
+    "results/nsga3_semantic_30seeds/jpetstore/seed_05/pareto_front_4d.csv": {
+      "sha256": "963e03e6a66d6dc7c20fad02515c0e250a27b3dc2ad02a33e69f45274b635bc7",
+      "bytes": 29909
+    },
+    "results/nsga3_semantic_30seeds/jpetstore/seed_05/projected_front_3d.csv": {
+      "sha256": "19a7ac039305b244f85ecfc6bf28b9dd29bcaf243bf6c03d3d44c5a60e98e7cd",
+      "bytes": 12702
+    },
+    "results/nsga3_semantic_30seeds/jpetstore/seed_05/posthoc_metrics.csv": {
+      "sha256": "86f77463323d9c6a0c0afe2fbfd9b9f6bddefddc544ef38019e5e463f17ad958",
+      "bytes": 19663
+    },
+    "results/nsga3_semantic_30seeds/jpetstore/seed_05/run_metadata.json": {
+      "sha256": "22205c70f87e95496cbfd2c8d8da81c81c5ff2a0a9e1fe630da68b72f422d6bd",
+      "bytes": 1579
+    },
+    "results/nsga3_semantic_30seeds/jpetstore/seed_05/selected_solution.json": {
+      "sha256": "d7957724756694d295dad360815327d6da870755d960f759c3f92515e06f023c",
+      "bytes": 6222
+    },
+    "results/nsga3_semantic_30seeds/jpetstore/seed_06/pareto_front_4d.csv": {
+      "sha256": "9d92cf6a5e05ff6c9d3d9c89851b5c1f58d827dcfc1598821e96bc5b844e7bbe",
+      "bytes": 30061
+    },
+    "results/nsga3_semantic_30seeds/jpetstore/seed_06/projected_front_3d.csv": {
+      "sha256": "0b04c6a94f0894837773583bc49434611bc14828305b7d06a8432450ac8afaa3",
+      "bytes": 10131
+    },
+    "results/nsga3_semantic_30seeds/jpetstore/seed_06/posthoc_metrics.csv": {
+      "sha256": "2fdc54af075397081fcc913a783066c125939f28fb868cfb4f89945dec185acf",
+      "bytes": 19052
+    },
+    "results/nsga3_semantic_30seeds/jpetstore/seed_06/run_metadata.json": {
+      "sha256": "42297dbf26d9b80f6a0256e878f9949846a4d513d5081b701f00fe4eaed71c07",
+      "bytes": 1578
+    },
+    "results/nsga3_semantic_30seeds/jpetstore/seed_06/selected_solution.json": {
+      "sha256": "a1bce65d6b213fe94648fb87187ac5c73803dbb4108cc58af362326e12b04655",
+      "bytes": 6165
+    },
+    "results/nsga3_semantic_30seeds/jpetstore/seed_07/pareto_front_4d.csv": {
+      "sha256": "37c4db60dfb7f8f9c68dc2146630266081ba638ea858b21aac394bdc4ef84a97",
+      "bytes": 30005
+    },
+    "results/nsga3_semantic_30seeds/jpetstore/seed_07/projected_front_3d.csv": {
+      "sha256": "20a132b103e35522d8f9e24adb34464bf9bee21b49c385433a61810c781aa9d6",
+      "bytes": 12406
+    },
+    "results/nsga3_semantic_30seeds/jpetstore/seed_07/posthoc_metrics.csv": {
+      "sha256": "cd1fbdeeb3a1a9e60f6f440b72bb88d215e9e86491d355f47d91010aba82db6e",
+      "bytes": 19308
+    },
+    "results/nsga3_semantic_30seeds/jpetstore/seed_07/run_metadata.json": {
+      "sha256": "cfa31cda3d7ab47e2ab96e1c8707dfb37b65bdf0fc990f39386127791a1b5682",
+      "bytes": 1578
+    },
+    "results/nsga3_semantic_30seeds/jpetstore/seed_07/selected_solution.json": {
+      "sha256": "9d39165a0b589d3763d9d972f93d6d1a6ee2af8de073aec3151920b4fcfbcde1",
+      "bytes": 6165
+    },
+    "results/nsga3_semantic_30seeds/jpetstore/seed_08/pareto_front_4d.csv": {
+      "sha256": "5fcb13a530610fdaabb883f7fdd0d05819ef2f6d0560cc93f1155a2d27c7bcf8",
+      "bytes": 30085
+    },
+    "results/nsga3_semantic_30seeds/jpetstore/seed_08/projected_front_3d.csv": {
+      "sha256": "a1c319fe649e93b2731ccfc74eba28528b5324587487752269c1022bb9a0b1fe",
+      "bytes": 13906
+    },
+    "results/nsga3_semantic_30seeds/jpetstore/seed_08/posthoc_metrics.csv": {
+      "sha256": "d17d9a87cd1980401f569a509e22543d3899588218d47a999329debfed081e1b",
+      "bytes": 19440
+    },
+    "results/nsga3_semantic_30seeds/jpetstore/seed_08/run_metadata.json": {
+      "sha256": "11254c84f62aabee851c366169beda4dd14ea6303a6886ff34c7708c74231c7a",
+      "bytes": 1577
+    },
+    "results/nsga3_semantic_30seeds/jpetstore/seed_08/selected_solution.json": {
+      "sha256": "703b05624e3b7acf9315481cc5cc0105c3c054b87aefec860d32fd11ff7eff0b",
+      "bytes": 6165
+    },
+    "results/nsga3_semantic_30seeds/jpetstore/seed_09/pareto_front_4d.csv": {
+      "sha256": "6ba232e897db11b908ef8c4a8aab99ea63e93f6c9a12def27b4f4097e4caa63e",
+      "bytes": 29967
+    },
+    "results/nsga3_semantic_30seeds/jpetstore/seed_09/projected_front_3d.csv": {
+      "sha256": "d5bc4fd7013d3c7e2b9ee386cab8ecbb73ba6169fc4d294d134f0d89400eb604",
+      "bytes": 12182
+    },
+    "results/nsga3_semantic_30seeds/jpetstore/seed_09/posthoc_metrics.csv": {
+      "sha256": "ff213ae3ccb9fd03fdb29f04f40e8095a98e4b480380c96251bd0b92663eeaed",
+      "bytes": 18622
+    },
+    "results/nsga3_semantic_30seeds/jpetstore/seed_09/run_metadata.json": {
+      "sha256": "e24c37ac47ffc550abddaf65686ef33f5bb7362da938f1534a470d867bcb35ac",
+      "bytes": 1580
+    },
+    "results/nsga3_semantic_30seeds/jpetstore/seed_09/selected_solution.json": {
+      "sha256": "53ee4faa79b5f125c48352bd5669e6b52eaf8dfaf45ed4df2e788ef324f721fc",
+      "bytes": 6222
+    },
+    "results/nsga3_semantic_30seeds/jpetstore/seed_10/pareto_front_4d.csv": {
+      "sha256": "db6c15fafdd81fea065b6b4e01fe1034af5d1b0f840660e5df4c426d7d611aea",
+      "bytes": 30032
+    },
+    "results/nsga3_semantic_30seeds/jpetstore/seed_10/projected_front_3d.csv": {
+      "sha256": "390a318959ea467d6b30dd4c1c985a90c9f156aa94e2de30fa44e0971d3102cf",
+      "bytes": 13052
+    },
+    "results/nsga3_semantic_30seeds/jpetstore/seed_10/posthoc_metrics.csv": {
+      "sha256": "8e0a0c0c3febe9bf217d832e019d0a0278e814d0d39f36ca8d8cb9b881e150cc",
+      "bytes": 19438
+    },
+    "results/nsga3_semantic_30seeds/jpetstore/seed_10/run_metadata.json": {
+      "sha256": "22e83aef1ddafe7ea9061edc8b1c87509324870e339f5d7502619bc9eeb73612",
+      "bytes": 1576
+    },
+    "results/nsga3_semantic_30seeds/jpetstore/seed_10/selected_solution.json": {
+      "sha256": "c825fd1d0e92da64c7d7e66e66d732a6c0fc5d8299fa8339cbaa5ef539edc3f1",
+      "bytes": 6230
+    },
+    "results/nsga3_semantic_30seeds/jpetstore/seed_11/pareto_front_4d.csv": {
+      "sha256": "914b0cf0dc1769d984a1b91527792efa13051414260908a2f719df06418a0bb6",
+      "bytes": 30072
+    },
+    "results/nsga3_semantic_30seeds/jpetstore/seed_11/projected_front_3d.csv": {
+      "sha256": "752ed539b7ba012ca6c6b23e063668d2785f026cc72fc3f87c333fca4febf1fa",
+      "bytes": 12595
+    },
+    "results/nsga3_semantic_30seeds/jpetstore/seed_11/posthoc_metrics.csv": {
+      "sha256": "2520a32cb4a6e5c9ff5c211a4718ed848b1bfedd66b039f95249f65f1524b6eb",
+      "bytes": 19186
+    },
+    "results/nsga3_semantic_30seeds/jpetstore/seed_11/run_metadata.json": {
+      "sha256": "960941b85d1d91849d8b5eb956eba9a77cd0c47df4be294b09ec5fca98325629",
+      "bytes": 1576
+    },
+    "results/nsga3_semantic_30seeds/jpetstore/seed_11/selected_solution.json": {
+      "sha256": "bdb32666c14e8d80db45ad2b7b6a02fce59c3645b5665a51d168ed3ab207e481",
+      "bytes": 6230
+    },
+    "results/nsga3_semantic_30seeds/jpetstore/seed_12/pareto_front_4d.csv": {
+      "sha256": "28d5323289c4a0ec131c8bd2f618ba868f92e4a88979faffdb04294503d293dc",
+      "bytes": 30081
+    },
+    "results/nsga3_semantic_30seeds/jpetstore/seed_12/projected_front_3d.csv": {
+      "sha256": "4f543466e0b4f8634cfa5a95ecf7520d2699f8bd740be50b5d93461fa272e843",
+      "bytes": 12267
+    },
+    "results/nsga3_semantic_30seeds/jpetstore/seed_12/posthoc_metrics.csv": {
+      "sha256": "26903e681a797654b80997ce4eae247a7b4dc29a6c6376e25a92bba32cbf3d42",
+      "bytes": 19354
+    },
+    "results/nsga3_semantic_30seeds/jpetstore/seed_12/run_metadata.json": {
+      "sha256": "e482f821f3c3603c6d812a828e130fc34c3e874f216fdf0708301902b9936940",
+      "bytes": 1574
+    },
+    "results/nsga3_semantic_30seeds/jpetstore/seed_12/selected_solution.json": {
+      "sha256": "a5ebaa02ac0cdf75e80ffd41cb73a46031716dc73c9cac4fc9d5f1678f7ab8ab",
+      "bytes": 6230
+    },
+    "results/nsga3_semantic_30seeds/jpetstore/seed_13/pareto_front_4d.csv": {
+      "sha256": "9ba34b6ace603845f2a4cb572755ac2ccd51be264c0c2e834b2c1d30b11f159e",
+      "bytes": 30159
+    },
+    "results/nsga3_semantic_30seeds/jpetstore/seed_13/projected_front_3d.csv": {
+      "sha256": "efdb9c360bcdfd3293cfe0cde827851e04757795e65b7918270ac5e3e05bbb1e",
+      "bytes": 13755
+    },
+    "results/nsga3_semantic_30seeds/jpetstore/seed_13/posthoc_metrics.csv": {
+      "sha256": "bdf9e376e5ea02c80e30ea753e7cc28ae29a071077aa62c2c6a406679e91e576",
+      "bytes": 19310
+    },
+    "results/nsga3_semantic_30seeds/jpetstore/seed_13/run_metadata.json": {
+      "sha256": "8d30acbae6c7070644daa702444cb174367c99226b5b50fdd1237f14a40251df",
+      "bytes": 1578
+    },
+    "results/nsga3_semantic_30seeds/jpetstore/seed_13/selected_solution.json": {
+      "sha256": "85a2f2bbeffa74df584475be3d6a11b4caf9f534661662987d531f7ca9853d8d",
+      "bytes": 6173
+    },
+    "results/nsga3_semantic_30seeds/jpetstore/seed_14/pareto_front_4d.csv": {
+      "sha256": "b51e54b7876ee22dc04e01510c2e016b525159f5c253a691aed44e4dae65d998",
+      "bytes": 30283
+    },
+    "results/nsga3_semantic_30seeds/jpetstore/seed_14/projected_front_3d.csv": {
+      "sha256": "cae92ca144128fe1df7885160a4dc1c8417dd09d5b4fea49436b0e2650b71fc3",
+      "bytes": 13713
+    },
+    "results/nsga3_semantic_30seeds/jpetstore/seed_14/posthoc_metrics.csv": {
+      "sha256": "a69c9b19309aab32d1bb75bf5447acf6aebe997a4de2cc1148e822cb0761fcfb",
+      "bytes": 19058
+    },
+    "results/nsga3_semantic_30seeds/jpetstore/seed_14/run_metadata.json": {
+      "sha256": "184c28260121cc6eb554453e2fd629a43d8f427f2d8dbd368a4413582d689f92",
+      "bytes": 1578
+    },
+    "results/nsga3_semantic_30seeds/jpetstore/seed_14/selected_solution.json": {
+      "sha256": "bf3145b36a3cdda0945b2cd1f2f737c4168dcd9d7e589f6034e883797dd9dcb8",
+      "bytes": 6173
+    },
+    "results/nsga3_semantic_30seeds/jpetstore/seed_15/pareto_front_4d.csv": {
+      "sha256": "2fa85fc14aaf0797baac05da8c0b51def99a9f20aebef47f2ab4ec0f01b5ae78",
+      "bytes": 30224
+    },
+    "results/nsga3_semantic_30seeds/jpetstore/seed_15/projected_front_3d.csv": {
+      "sha256": "1945417cf582c44c55eefed3d84234cfec6371e99113ac93d3595d9a81013894",
+      "bytes": 13415
+    },
+    "results/nsga3_semantic_30seeds/jpetstore/seed_15/posthoc_metrics.csv": {
+      "sha256": "3a8c6c956644c91cc1ce6e0e8fb3ffc7e08dbaf1317fb90104ffdab9dbbadbbd",
+      "bytes": 19596
+    },
+    "results/nsga3_semantic_30seeds/jpetstore/seed_15/run_metadata.json": {
+      "sha256": "d969818787fc022292c1f07e0f779731b2fe0a18eda972111b2e505350260049",
+      "bytes": 1575
+    },
+    "results/nsga3_semantic_30seeds/jpetstore/seed_15/selected_solution.json": {
+      "sha256": "f0196de5a630e8be872270a1b08d2580d163c7a6d1ac7748eeca7516ee73c263",
+      "bytes": 6232
+    },
+    "results/nsga3_semantic_30seeds/jpetstore/seed_16/pareto_front_4d.csv": {
+      "sha256": "cddc85505bd3b190cf71f1119e1f51e62f15d52159cd30db4b78e7380547e2e8",
+      "bytes": 30109
+    },
+    "results/nsga3_semantic_30seeds/jpetstore/seed_16/projected_front_3d.csv": {
+      "sha256": "6f29816b27dd95c6cd6b6d752121e66d66fd06b934881ca0031c70c98cba534d",
+      "bytes": 10193
+    },
+    "results/nsga3_semantic_30seeds/jpetstore/seed_16/posthoc_metrics.csv": {
+      "sha256": "63002af7a5b0c302b233c366d84fb19715a4d1ab9ecda480ca40f46745d52169",
+      "bytes": 19188
+    },
+    "results/nsga3_semantic_30seeds/jpetstore/seed_16/run_metadata.json": {
+      "sha256": "f83cb422ade60c62d935114c4c9fc0faf7c2fa2a847c35d23bc58d16b02b200a",
+      "bytes": 1574
+    },
+    "results/nsga3_semantic_30seeds/jpetstore/seed_16/selected_solution.json": {
+      "sha256": "d4c2e50a81a04171abae35120b5fe997e780169978b64acb094d581e9d2847a3",
+      "bytes": 6230
+    },
+    "results/nsga3_semantic_30seeds/jpetstore/seed_17/pareto_front_4d.csv": {
+      "sha256": "ff282e7262619b5d1dc42caf26d59a018b1936a80cdbbcf976467ee4aa009307",
+      "bytes": 30127
+    },
+    "results/nsga3_semantic_30seeds/jpetstore/seed_17/projected_front_3d.csv": {
+      "sha256": "fa543caa4347e4f4e570e5f261a1623f464219b80eaa66151725abc5f473b6b0",
+      "bytes": 13375
+    },
+    "results/nsga3_semantic_30seeds/jpetstore/seed_17/posthoc_metrics.csv": {
+      "sha256": "d6b48bd3d7b0f8078e1409982190182dbe63cf6fb39ce879417cd91728407347",
+      "bytes": 19443
+    },
+    "results/nsga3_semantic_30seeds/jpetstore/seed_17/run_metadata.json": {
+      "sha256": "f53506dd663c355212f84f1c8a4bf24c7ed5a37c182cfb0871f64a6643789ae2",
+      "bytes": 1575
+    },
+    "results/nsga3_semantic_30seeds/jpetstore/seed_17/selected_solution.json": {
+      "sha256": "5ff05d7a6bfa10fc16a38fd4d0d42b8dc5234dfd9ed76909394cc77d6bbefb0d",
+      "bytes": 6173
+    },
+    "results/nsga3_semantic_30seeds/jpetstore/seed_18/pareto_front_4d.csv": {
+      "sha256": "cfef532b66c9b87ab56732a6a6dbdea589abc45aa40cdb0c543c2692dbbd767b",
+      "bytes": 30315
+    },
+    "results/nsga3_semantic_30seeds/jpetstore/seed_18/projected_front_3d.csv": {
+      "sha256": "961dd5d4aa0897ffb687918885220953ea18240d953cb472ee77d5f1b0dbb2c7",
+      "bytes": 11426
+    },
+    "results/nsga3_semantic_30seeds/jpetstore/seed_18/posthoc_metrics.csv": {
+      "sha256": "014cead4d7ce03767474e433b5ceec7360a84e358d1edac4a07532d3d87ecaae",
+      "bytes": 19436
+    },
+    "results/nsga3_semantic_30seeds/jpetstore/seed_18/run_metadata.json": {
+      "sha256": "8743dd9c3db31c2a2d2729d24f1416a7f265712917a5c30d18431144ac9e99d1",
+      "bytes": 1577
+    },
+    "results/nsga3_semantic_30seeds/jpetstore/seed_18/selected_solution.json": {
+      "sha256": "0d2e45f93fabb566625beca7c24512962a3dfe11c74c67ef869cd275568d9921",
+      "bytes": 6363
+    },
+    "results/nsga3_semantic_30seeds/jpetstore/seed_19/pareto_front_4d.csv": {
+      "sha256": "05adb8e40f3234c854157ba72aefcc0e15ff92f3920814e0f4b6a4467e7900b5",
+      "bytes": 30318
+    },
+    "results/nsga3_semantic_30seeds/jpetstore/seed_19/projected_front_3d.csv": {
+      "sha256": "4e12bc6ff3676ef73caf32176b0e13b7e32d439fcc00e201403b1147b63d73fe",
+      "bytes": 17646
+    },
+    "results/nsga3_semantic_30seeds/jpetstore/seed_19/posthoc_metrics.csv": {
+      "sha256": "6fd9faa55372fe5af3bae5c96a3bda73378bc100823d576df0db0bef22b7790f",
+      "bytes": 19780
+    },
+    "results/nsga3_semantic_30seeds/jpetstore/seed_19/run_metadata.json": {
+      "sha256": "66b2e46f8527040fcb621c04a69aa285f5eaecce8a5b128710181e94bf8fee85",
+      "bytes": 1575
+    },
+    "results/nsga3_semantic_30seeds/jpetstore/seed_19/selected_solution.json": {
+      "sha256": "84f137ba87f4bee488b5047fac3efd0457dc02faf8cf64f314852f36358c3d9c",
+      "bytes": 6360
+    },
+    "results/nsga3_semantic_30seeds/jpetstore/seed_20/pareto_front_4d.csv": {
+      "sha256": "67f63f73fc1877503b6b5e27cb71e4e5cd8e080ad435e7885d77bf1da88bcb36",
+      "bytes": 30171
+    },
+    "results/nsga3_semantic_30seeds/jpetstore/seed_20/projected_front_3d.csv": {
+      "sha256": "7bf7bd859e819b5550151b2c2db7fdaaddc41de8e5d6ad83395a9e8bbcc3c034",
+      "bytes": 14380
+    },
+    "results/nsga3_semantic_30seeds/jpetstore/seed_20/posthoc_metrics.csv": {
+      "sha256": "9a5bd21b3249c3b3608d1d22ce41396678d54ebbf42e934dc35fc8712a6db6e6",
+      "bytes": 19606
+    },
+    "results/nsga3_semantic_30seeds/jpetstore/seed_20/run_metadata.json": {
+      "sha256": "49de1129b3d4d1deec60a7d29704e885656598196add965f5917a538ae2a083a",
+      "bytes": 1573
+    },
+    "results/nsga3_semantic_30seeds/jpetstore/seed_20/selected_solution.json": {
+      "sha256": "0c017e9437f3a2c20a63ad372583d44d667605f903ed1846f340a7f1172d16f2",
+      "bytes": 6234
+    },
+    "results/nsga3_semantic_30seeds/jpetstore/seed_21/pareto_front_4d.csv": {
+      "sha256": "d428724ff76b00b77ed511d7adcf29c6eeb80d96441e327ba56f9df2c50c99b9",
+      "bytes": 30220
+    },
+    "results/nsga3_semantic_30seeds/jpetstore/seed_21/projected_front_3d.csv": {
+      "sha256": "52501ce170b840fe5135b3919b35c67c4f7c4c16ae88be79d089cf50eb06f607",
+      "bytes": 12239
+    },
+    "results/nsga3_semantic_30seeds/jpetstore/seed_21/posthoc_metrics.csv": {
+      "sha256": "9a901848c7a6da583594449f15236e475b34db951e05509bd71083be02441918",
+      "bytes": 19339
+    },
+    "results/nsga3_semantic_30seeds/jpetstore/seed_21/run_metadata.json": {
+      "sha256": "28b660c78e651fe09edbe3b2dceb896ea787708eeec657e526c671a35501de28",
+      "bytes": 1577
+    },
+    "results/nsga3_semantic_30seeds/jpetstore/seed_21/selected_solution.json": {
+      "sha256": "6984fcc6e768e455a3550406aad018885a84b4602c551822dfaa3a54bc9e09df",
+      "bytes": 6173
+    },
+    "results/nsga3_semantic_30seeds/jpetstore/seed_22/pareto_front_4d.csv": {
+      "sha256": "e84751095571045b6c9ff3b24a50abe9497cdae961bcab95e3adb1f70235a75e",
+      "bytes": 30323
+    },
+    "results/nsga3_semantic_30seeds/jpetstore/seed_22/projected_front_3d.csv": {
+      "sha256": "8aa4d4ec951f18f69f13ba28f3d392edb3fcef52dd8f1b5f44db62677cccd322",
+      "bytes": 11980
+    },
+    "results/nsga3_semantic_30seeds/jpetstore/seed_22/posthoc_metrics.csv": {
+      "sha256": "9cfe81a468d5647ebcf8ceeab06d5802cd3b96935ece8529f680f0ff1e199983",
+      "bytes": 19469
+    },
+    "results/nsga3_semantic_30seeds/jpetstore/seed_22/run_metadata.json": {
+      "sha256": "20d565cec11fcd3ff3b4bfdf7f6e6c5398f471cb2827541c4069fd05fc651d9b",
+      "bytes": 1578
+    },
+    "results/nsga3_semantic_30seeds/jpetstore/seed_22/selected_solution.json": {
+      "sha256": "828c9540236248d94f093712a9e0add84814277b9ac742d00e146ca8acd03b1a",
+      "bytes": 6173
+    },
+    "results/nsga3_semantic_30seeds/jpetstore/seed_23/pareto_front_4d.csv": {
+      "sha256": "6e1ae1122428dad98e8e9f7ec1595c4079303f2803a910236b3c1c0f43f11083",
+      "bytes": 30296
+    },
+    "results/nsga3_semantic_30seeds/jpetstore/seed_23/projected_front_3d.csv": {
+      "sha256": "00464106da2a6f5d5120dcb2ec05d576e15cc4c5fdc14e25788b545673b95da8",
+      "bytes": 12869
+    },
+    "results/nsga3_semantic_30seeds/jpetstore/seed_23/posthoc_metrics.csv": {
+      "sha256": "dbaf5f99dbe3fd35ffef57cfcb109caaa08487935c1b448f394aedf79fcc5e1f",
+      "bytes": 19633
+    },
+    "results/nsga3_semantic_30seeds/jpetstore/seed_23/run_metadata.json": {
+      "sha256": "4ef74b12041a97e2509e7ff19bbd090a231287b5ef9a41f0eea20f0a68352980",
+      "bytes": 1577
+    },
+    "results/nsga3_semantic_30seeds/jpetstore/seed_23/selected_solution.json": {
+      "sha256": "3cb553fb093273d2f711a565d882e33aa91b5edb432db2e7a77cb28d68e2947d",
+      "bytes": 6173
+    },
+    "results/nsga3_semantic_30seeds/jpetstore/seed_24/pareto_front_4d.csv": {
+      "sha256": "5b5a5898a1f0fb56beb8740e31b3b5dfb50fc1e1af4127d2421f6da1a7f76970",
+      "bytes": 29960
+    },
+    "results/nsga3_semantic_30seeds/jpetstore/seed_24/projected_front_3d.csv": {
+      "sha256": "ebddd107b147b1f028b39ec95ec0891477efd26d7ed56e08086061703f8b3e45",
+      "bytes": 12263
+    },
+    "results/nsga3_semantic_30seeds/jpetstore/seed_24/posthoc_metrics.csv": {
+      "sha256": "9aab0858424d6168a8ebfd36f7e2598156c492f3d697b416bd7675a2bed311a0",
+      "bytes": 19180
+    },
+    "results/nsga3_semantic_30seeds/jpetstore/seed_24/run_metadata.json": {
+      "sha256": "a619ec23c368e75b5bc36e9322610aca71121d0ef530397460b18e614fd99192",
+      "bytes": 1574
+    },
+    "results/nsga3_semantic_30seeds/jpetstore/seed_24/selected_solution.json": {
+      "sha256": "ecac02f68dd808ba69242a0cb8ed1fe20e4089aae7bbf44c70545e677cf1d7b7",
+      "bytes": 6230
+    },
+    "results/nsga3_semantic_30seeds/jpetstore/seed_25/pareto_front_4d.csv": {
+      "sha256": "64fdf6f01116156ca2b66f3dc8910463832819353ecdc34c4019cc7d25cf2cef",
+      "bytes": 30123
+    },
+    "results/nsga3_semantic_30seeds/jpetstore/seed_25/projected_front_3d.csv": {
+      "sha256": "c8e05f5871ae08e1fe783cc3bcf23613e08854ad7ad5c5f38b5de24457e9c8b1",
+      "bytes": 11625
+    },
+    "results/nsga3_semantic_30seeds/jpetstore/seed_25/posthoc_metrics.csv": {
+      "sha256": "35d0f4f20ecada7e89e3cc5871a49f3dd2d2e821302eeb3f3fd92e124d88d303",
+      "bytes": 19250
+    },
+    "results/nsga3_semantic_30seeds/jpetstore/seed_25/run_metadata.json": {
+      "sha256": "247218b028ab3064f0dfe034b2958ca0888ea88d3f8fbbfa5c7d6406e1ef462e",
+      "bytes": 1577
+    },
+    "results/nsga3_semantic_30seeds/jpetstore/seed_25/selected_solution.json": {
+      "sha256": "96d7910822b496e926e573dae76bb71c240c362fb76b46ca8818d8b840e35794",
+      "bytes": 6173
+    },
+    "results/nsga3_semantic_30seeds/jpetstore/seed_26/pareto_front_4d.csv": {
+      "sha256": "f30d5c3bd26445ffda9f38ea07165b0db07929a1b6729f5431aa23414cca1d24",
+      "bytes": 30079
+    },
+    "results/nsga3_semantic_30seeds/jpetstore/seed_26/projected_front_3d.csv": {
+      "sha256": "f2342488e2843a2f71b302dd5ab04d9e7296087fed05a2e80672e594b51fea47",
+      "bytes": 13719
+    },
+    "results/nsga3_semantic_30seeds/jpetstore/seed_26/posthoc_metrics.csv": {
+      "sha256": "0d4595ece65cc634871703031024a63669d83ee850d64a23e0dc64bb2009de5d",
+      "bytes": 19157
+    },
+    "results/nsga3_semantic_30seeds/jpetstore/seed_26/run_metadata.json": {
+      "sha256": "a95caade7c2e7dc57e64ca1884cf527dbd3608650541d0534eb7380b8cb7dc9a",
+      "bytes": 1575
+    },
+    "results/nsga3_semantic_30seeds/jpetstore/seed_26/selected_solution.json": {
+      "sha256": "a445eef691b9e86a4d68c42cdbb7b4bbf2a709693164d1023507966354a6a3e8",
+      "bytes": 6230
+    },
+    "results/nsga3_semantic_30seeds/jpetstore/seed_27/pareto_front_4d.csv": {
+      "sha256": "15c2e6ef912b783d11aee6616d8486dae1a621d7f9958b0c8f78a7a4d6584f7b",
+      "bytes": 30280
+    },
+    "results/nsga3_semantic_30seeds/jpetstore/seed_27/projected_front_3d.csv": {
+      "sha256": "6cb36b0ffc3caba81c385ca03a0e21ef2a3cd8c5590d802c3a9f24fd6ec91119",
+      "bytes": 15506
+    },
+    "results/nsga3_semantic_30seeds/jpetstore/seed_27/posthoc_metrics.csv": {
+      "sha256": "027d40b325935babb2ddfdfc5fe5d535e44c429eceda785d5084ef9df3c32453",
+      "bytes": 19408
+    },
+    "results/nsga3_semantic_30seeds/jpetstore/seed_27/run_metadata.json": {
+      "sha256": "59e4fa6b1c1678791e1236d6d88ffc627531b4bebae54dc4e9b4d11e2222acdb",
+      "bytes": 1574
+    },
+    "results/nsga3_semantic_30seeds/jpetstore/seed_27/selected_solution.json": {
+      "sha256": "7f03c15c1f8737dd88852434f799e949a6dcd31690bd7cbb5ea8bccfb8b2b1a1",
+      "bytes": 6173
+    },
+    "results/nsga3_semantic_30seeds/jpetstore/seed_28/pareto_front_4d.csv": {
+      "sha256": "23238b4b7301a9715dad8bd9cbe1a76dc355dd4a4a44b2534f89a178f8fc402e",
+      "bytes": 30131
+    },
+    "results/nsga3_semantic_30seeds/jpetstore/seed_28/projected_front_3d.csv": {
+      "sha256": "361b252b2467cb8b1ad2373e4d77ec1af6607f05aefec474482b2e37448a3062",
+      "bytes": 14336
+    },
+    "results/nsga3_semantic_30seeds/jpetstore/seed_28/posthoc_metrics.csv": {
+      "sha256": "41c3646d4e21422f03a11e41c1ed88dc2dfa417e3c29223cb5b44393a51e89b6",
+      "bytes": 19412
+    },
+    "results/nsga3_semantic_30seeds/jpetstore/seed_28/run_metadata.json": {
+      "sha256": "edffb32e23ed38ace81cf0ff126c494216a603603e1495e32a0b25ab6dce22da",
+      "bytes": 1579
+    },
+    "results/nsga3_semantic_30seeds/jpetstore/seed_28/selected_solution.json": {
+      "sha256": "7474cd8d75ada98c5556516a4fc150c084ca2a848e040e964b2da0d914818591",
+      "bytes": 6173
+    },
+    "results/nsga3_semantic_30seeds/jpetstore/seed_29/pareto_front_4d.csv": {
+      "sha256": "ad072ac4a08950ade9a03365c6dce65acf770f0a88302c024bc64768c572ce29",
+      "bytes": 29994
+    },
+    "results/nsga3_semantic_30seeds/jpetstore/seed_29/projected_front_3d.csv": {
+      "sha256": "4733102be7a7dd930de2781a549d2eaac917d8d02ba09482259e49682c86f0e0",
+      "bytes": 14228
+    },
+    "results/nsga3_semantic_30seeds/jpetstore/seed_29/posthoc_metrics.csv": {
+      "sha256": "05f196abcd346071f6e51d7dff01d214fbff97563fbb9580cc863462b9344e8b",
+      "bytes": 19048
+    },
+    "results/nsga3_semantic_30seeds/jpetstore/seed_29/run_metadata.json": {
+      "sha256": "c371e0d843a69c27de5abda75b98f849b2c8dec11f8b0196ee7f8a8050ee9838",
+      "bytes": 1576
+    },
+    "results/nsga3_semantic_30seeds/jpetstore/seed_29/selected_solution.json": {
+      "sha256": "bf353ae87e5ed186a53c9060b37b8d79e148370601b73911372979576e5f0e5d",
+      "bytes": 6363
+    },
+    "data/extracted/daytrader/class_nodes.csv": {
+      "sha256": "52539293e994a4fadfcb8874a04fbf176dc86a7ef71439d885f5a025d44ad2fd",
+      "bytes": 14345
+    },
+    "data/extracted/daytrader/structural_dependencies.csv": {
+      "sha256": "95309d9ae0c21574768ad56eee0710e60f5ffcf66b1a9ddf466095bad0e8b2a0",
+      "bytes": 451257
+    },
+    "data/semantic_graphs/declaration_method_body/daytrader/semantic_edges.csv": {
+      "sha256": "282b3d79a82f934520f20f5d6f42f7d3cb9e81dfe140de7587132e2de0dcaf7f",
+      "bytes": 15747
+    },
+    "results/stage1/subjects/daytrader/seed_robustness/ssa_effect_ari.csv": {
+      "sha256": "0253e15487c2733143bde1747d9c49b408d70bb163833216be193e28536d987d",
+      "bytes": 670
+    },
+    "results/stage1/subjects/daytrader/seed_robustness/seed_noise_ari.csv": {
+      "sha256": "a3c7e1f8d75e1cb2b7759150ce1d8dc3589632e180c25c9157f98875d5e5e5c7",
+      "bytes": 5380
+    },
+    "results/stage1/subjects/daytrader/seed_robustness/robustness_summary.csv": {
+      "sha256": "9eb4db0c8eecb72f6de28e9ad0b134a951b45d639045d54a4f45ba80ef86b15b",
+      "bytes": 1151
+    },
+    "results/stage1/subjects/daytrader/seed_robustness/robustness_metadata.yml": {
+      "sha256": "7f6953206ecc704e77ed7980c326d1cec79db39d498888539a4a82995291d4ed",
+      "bytes": 795
+    },
+    "results/stage1/subjects/daytrader/leiden_baseline/raw_reference_leiden/clustering/stage1_clusters.csv": {
+      "sha256": "90a727ad67cdb6f3c02b278d77b405b0acd65bb52019939dd3afd822c9132cd6",
+      "bytes": 6408
+    },
+    "results/stage1/subjects/daytrader/leiden_baseline/raw_reference_leiden/metrics/stage1_metrics.csv": {
+      "sha256": "2709d905a7b2c753b9a05a4d1f2d369c5dd54104e5139d4365e0a2cbffdcb055",
+      "bytes": 342
+    },
+    "results/stage1/subjects/daytrader/leiden_baseline/ssa_selected_leiden/clustering/stage1_clusters.csv": {
+      "sha256": "8c33924102c35bb3045baa500d39397cadd666cb5aee613189e953e5acbdae84",
+      "bytes": 6408
+    },
+    "results/stage1/subjects/daytrader/leiden_baseline/ssa_selected_leiden/metrics/stage1_metrics.csv": {
+      "sha256": "e4e432bb41d716620c735c924f6ca5f8a1d6bf44d0ddc0d5440b1f65f6e28597",
+      "bytes": 342
+    },
+    "results/stage3/subjects/daytrader/declaration_method_body/validation/seed_00/pareto_front_4d.csv": {
+      "sha256": "d29ad69e6c61514db64856c54bb195bb16eb7dd41f55171c72f573ded002630c",
+      "bytes": 93746
+    },
+    "results/stage3/subjects/daytrader/declaration_method_body/validation/seed_00/projected_front_3d.csv": {
+      "sha256": "b7ccdc9a065222dc9f9ccbe14517c5faf83920065502320ac42d87dad59920a9",
+      "bytes": 59660
+    },
+    "results/stage3/subjects/daytrader/declaration_method_body/validation/seed_00/posthoc_metrics.csv": {
+      "sha256": "0c9993e61ea8cca05d6797174a3661a379fc2100bc69526242d7b57dfce3f2e9",
+      "bytes": 79135
+    },
+    "results/stage3/subjects/daytrader/declaration_method_body/validation/seed_00/run_metadata.json": {
+      "sha256": "152db47706e04bf6d07bf3e2070f4ced83618f1f4ee33b344c2dc4ab79a8a3f6",
+      "bytes": 5998
+    },
+    "results/stage3/subjects/daytrader/declaration_method_body/validation/seed_00/selected_solution.json": {
+      "sha256": "824056224b9f4bb03533bfdb751f0f0757402dc7ed1abd1e04905f35a9986c2b",
+      "bytes": 63562
+    },
+    "results/stage3/subjects/daytrader/declaration_method_body/formal/seed_01/pareto_front_4d.csv": {
+      "sha256": "d0a4626d87ec784aed4bdfa8be1efa3a668dff577f47c6301ed0c0d9c15c07ac",
+      "bytes": 93729
+    },
+    "results/stage3/subjects/daytrader/declaration_method_body/formal/seed_01/projected_front_3d.csv": {
+      "sha256": "17fb31b8c72ae726b9699da35aae12f3a1b68c8bccb8d22e69461faea6519274",
+      "bytes": 71726
+    },
+    "results/stage3/subjects/daytrader/declaration_method_body/formal/seed_01/posthoc_metrics.csv": {
+      "sha256": "7f6840ee2aba09d5c3c7a5c85ad8b58f98c3b7909e7c5c096caee0cb13da37f4",
+      "bytes": 80134
+    },
+    "results/stage3/subjects/daytrader/declaration_method_body/formal/seed_01/run_metadata.json": {
+      "sha256": "f973f8d177706f68c548965cb7df35dcf2d7d830a038bcc7ba39b99a64d7eaea",
+      "bytes": 5993
+    },
+    "results/stage3/subjects/daytrader/declaration_method_body/formal/seed_01/selected_solution.json": {
+      "sha256": "2544459a9b1a5fdf2d9a55f8a0f50a6651b06c2e0babb6aecf3769433527fafc",
+      "bytes": 63593
+    },
+    "results/stage3/subjects/daytrader/declaration_method_body/formal/seed_02/pareto_front_4d.csv": {
+      "sha256": "80280c7b868e04639794e6a13ae073a9d26b5dd14a3cc08f5b82b4b944ce3019",
+      "bytes": 93749
+    },
+    "results/stage3/subjects/daytrader/declaration_method_body/formal/seed_02/projected_front_3d.csv": {
+      "sha256": "a8b79edb8255d90229de1021f77c543bd107411284bd09db2edd60e4abec0091",
+      "bytes": 70783
+    },
+    "results/stage3/subjects/daytrader/declaration_method_body/formal/seed_02/posthoc_metrics.csv": {
+      "sha256": "8a60e724012e33d8c677b1e96e24e9b26482e783fd511545765cf98fd5913f74",
+      "bytes": 79701
+    },
+    "results/stage3/subjects/daytrader/declaration_method_body/formal/seed_02/run_metadata.json": {
+      "sha256": "7e82e710ba113720fc525150f2b02de21df602129dc06c3a86d26c07e1facf87",
+      "bytes": 5994
+    },
+    "results/stage3/subjects/daytrader/declaration_method_body/formal/seed_02/selected_solution.json": {
+      "sha256": "5754826b31f120f81cf24ce9c7dd19d34bf66d5b35efd294fabb158906cee992",
+      "bytes": 63577
+    },
+    "results/stage3/subjects/daytrader/declaration_method_body/formal/seed_03/pareto_front_4d.csv": {
+      "sha256": "7410efaa9ca75f0af3789da6a6222471ada8357c5bcce5d12e1b070297b27e0b",
+      "bytes": 93714
+    },
+    "results/stage3/subjects/daytrader/declaration_method_body/formal/seed_03/projected_front_3d.csv": {
+      "sha256": "35893fdf724abfcd884bd2de7f2d613cdd89a3b1fe30c840e64ba3852b9f71a6",
+      "bytes": 68902
+    },
+    "results/stage3/subjects/daytrader/declaration_method_body/formal/seed_03/posthoc_metrics.csv": {
+      "sha256": "ac8194c83430227e516ce99537b2fe0e1febfcc43187bfc5cbc914642fc98a71",
+      "bytes": 77844
+    },
+    "results/stage3/subjects/daytrader/declaration_method_body/formal/seed_03/run_metadata.json": {
+      "sha256": "160be8bbc9e72d737eeec169b8084c86455f07c91fdaa7b50f35e8634353e2fa",
+      "bytes": 5997
+    },
+    "results/stage3/subjects/daytrader/declaration_method_body/formal/seed_03/selected_solution.json": {
+      "sha256": "e738a78bbbc18c63d3190c608228d2cc205f4d0bb74e913a5f271102cf50c675",
+      "bytes": 63540
+    },
+    "results/stage3/subjects/daytrader/declaration_method_body/formal/seed_04/pareto_front_4d.csv": {
+      "sha256": "264153e3d86dc3523219e7c1eb81bea537e5106dc30e57323b67ccd3e5d0d106",
+      "bytes": 93791
+    },
+    "results/stage3/subjects/daytrader/declaration_method_body/formal/seed_04/projected_front_3d.csv": {
+      "sha256": "c8c98f39c2c04de15725bd1976b6eab582a5262c523cf4bd7e4e5d4c1d2d21a4",
+      "bytes": 68931
+    },
+    "results/stage3/subjects/daytrader/declaration_method_body/formal/seed_04/posthoc_metrics.csv": {
+      "sha256": "eefe9f02d40eb4098f5e72f93586839ef7fe6fd01c5298fc8eccc0102a0ce8d1",
+      "bytes": 77491
+    },
+    "results/stage3/subjects/daytrader/declaration_method_body/formal/seed_04/run_metadata.json": {
+      "sha256": "3b2d982ab86fec64ce16f96bc0429337b8cceb59e7b0b9846ff6dba95c34b31d",
+      "bytes": 5995
+    },
+    "results/stage3/subjects/daytrader/declaration_method_body/formal/seed_04/selected_solution.json": {
+      "sha256": "c455a1e863dcc5b698185b22c0e035d0a7d1511da1c69ea42a77ce1f55c17d44",
+      "bytes": 63550
+    },
+    "results/stage3/subjects/daytrader/declaration_method_body/formal/seed_05/pareto_front_4d.csv": {
+      "sha256": "2c336e9d866ae75c43bee0315f0b66e7dd88f740e7ec6fd83d756d21916279b8",
+      "bytes": 93866
+    },
+    "results/stage3/subjects/daytrader/declaration_method_body/formal/seed_05/projected_front_3d.csv": {
+      "sha256": "2100d546f0f15fba8157a4ac83a3607321ba2523e8e31759da54300b94cd8232",
+      "bytes": 62501
+    },
+    "results/stage3/subjects/daytrader/declaration_method_body/formal/seed_05/posthoc_metrics.csv": {
+      "sha256": "d13578fc09b8c15461ccb1068073037a4cdf7d4b4645714ef361141437639f16",
+      "bytes": 79275
+    },
+    "results/stage3/subjects/daytrader/declaration_method_body/formal/seed_05/run_metadata.json": {
+      "sha256": "878438ff9213e6681768fd55d8be978fcf39bd726837bbb9035a117fb8ab2acc",
+      "bytes": 5995
+    },
+    "results/stage3/subjects/daytrader/declaration_method_body/formal/seed_05/selected_solution.json": {
+      "sha256": "0aa15c1b781cd642c4a913c8a348bd5ae2bb6be1bfb6a5b044e4c07475a0453a",
+      "bytes": 63619
+    },
+    "results/stage3/subjects/daytrader/declaration_method_body/formal/seed_06/pareto_front_4d.csv": {
+      "sha256": "765b4d95eb4b254d8a9338386db19ba5ab54ac1a8e28f10bc8448fb58106ad82",
+      "bytes": 92726
+    },
+    "results/stage3/subjects/daytrader/declaration_method_body/formal/seed_06/projected_front_3d.csv": {
+      "sha256": "f09a2092459fb2eeb62debdd863590cf7e5ed98c48b9cfa581df7ce257ba7ec4",
+      "bytes": 56883
+    },
+    "results/stage3/subjects/daytrader/declaration_method_body/formal/seed_06/posthoc_metrics.csv": {
+      "sha256": "e4cf8a000ba650c2975b672f511e2d7045f0b1e5a159f0f2a5688cc69dcab232",
+      "bytes": 78584
+    },
+    "results/stage3/subjects/daytrader/declaration_method_body/formal/seed_06/run_metadata.json": {
+      "sha256": "16b094e3e3e2823584eb7cd020f9a1c7267702a99869bdf226b1f3f09500c820",
+      "bytes": 5994
+    },
+    "results/stage3/subjects/daytrader/declaration_method_body/formal/seed_06/selected_solution.json": {
+      "sha256": "6fd11ca0c10f27020b80e01717a77acbd8f4cb5edf72ff407796772cd1ba8643",
+      "bytes": 63628
+    },
+    "results/stage3/subjects/daytrader/declaration_method_body/formal/seed_07/pareto_front_4d.csv": {
+      "sha256": "faafc540e24809043c4cd9edf62afed8e13fa8a1ea6fc41c9459a65491a852cf",
+      "bytes": 93887
+    },
+    "results/stage3/subjects/daytrader/declaration_method_body/formal/seed_07/projected_front_3d.csv": {
+      "sha256": "1a75ab8f14d77f0ace82a044748e29f93fd816a72bd1e02a6ceca06bb09abd3f",
+      "bytes": 70862
+    },
+    "results/stage3/subjects/daytrader/declaration_method_body/formal/seed_07/posthoc_metrics.csv": {
+      "sha256": "014be7de0a074b09c1f74aaac997985849fb5c4647d34ce5a0e0db9e78e835ea",
+      "bytes": 79408
+    },
+    "results/stage3/subjects/daytrader/declaration_method_body/formal/seed_07/run_metadata.json": {
+      "sha256": "7a936b93f070215ef2be7fb9ea6edfd7adbf2b7ed7dc1da73600a89d8b19fca5",
+      "bytes": 5994
+    },
+    "results/stage3/subjects/daytrader/declaration_method_body/formal/seed_07/selected_solution.json": {
+      "sha256": "560842cf6edf3576c9bd51be791dc832ba3c7adcd6aad545ed0e75c584d384fb",
+      "bytes": 63666
+    },
+    "results/stage3/subjects/daytrader/declaration_method_body/formal/seed_08/pareto_front_4d.csv": {
+      "sha256": "f964d4aeb0d136f66bf58633aae75eee2ebf4618906008847fffc20602ef79e7",
+      "bytes": 93719
+    },
+    "results/stage3/subjects/daytrader/declaration_method_body/formal/seed_08/projected_front_3d.csv": {
+      "sha256": "bd5a015b503bac1f4540c08f5e53d7c548ad4a8212e5feb6ca43da4dbd36117a",
+      "bytes": 63333
+    },
+    "results/stage3/subjects/daytrader/declaration_method_body/formal/seed_08/posthoc_metrics.csv": {
+      "sha256": "876e8ff38b1b7b479b408029e4f8c597455b7cdb2fcc9da44f6f863181a5aa76",
+      "bytes": 79578
+    },
+    "results/stage3/subjects/daytrader/declaration_method_body/formal/seed_08/run_metadata.json": {
+      "sha256": "ba09dbaa337540a0f4bb41d423694ec2355056e77f9167b10260c7974cb76b43",
+      "bytes": 5993
+    },
+    "results/stage3/subjects/daytrader/declaration_method_body/formal/seed_08/selected_solution.json": {
+      "sha256": "70e68d1fc4ee44c7007b4ec5f306b47865088da0271e6a7c08ab23d803b991a1",
+      "bytes": 63549
+    },
+    "results/stage3/subjects/daytrader/declaration_method_body/formal/seed_09/pareto_front_4d.csv": {
+      "sha256": "e5a8513d5c4ff3d929f75c484f68568b6a8891d1fc3375b4e85b20b62c2fe418",
+      "bytes": 93686
+    },
+    "results/stage3/subjects/daytrader/declaration_method_body/formal/seed_09/projected_front_3d.csv": {
+      "sha256": "c3e6669205c38536c82903f4f9eeee96afceb90b03c9ff296ce4c15f2571f924",
+      "bytes": 61515
+    },
+    "results/stage3/subjects/daytrader/declaration_method_body/formal/seed_09/posthoc_metrics.csv": {
+      "sha256": "eb9df78247d57ec9c29d9040e33b9179702a01d54965e4beba19ecd0357b0899",
+      "bytes": 79159
+    },
+    "results/stage3/subjects/daytrader/declaration_method_body/formal/seed_09/run_metadata.json": {
+      "sha256": "6c43cab2141698229af4d6a5453c4896fbcab61e65266c88533d65e3a6440f65",
+      "bytes": 5996
+    },
+    "results/stage3/subjects/daytrader/declaration_method_body/formal/seed_09/selected_solution.json": {
+      "sha256": "729cb60fcc8d33e8c30de3f505f27eb3b8abb92fc68d8a95cb6b52b18f92b793",
+      "bytes": 63601
+    },
+    "results/stage3/subjects/daytrader/declaration_method_body/formal/seed_10/pareto_front_4d.csv": {
+      "sha256": "fa5831fc21c55394f66a9d26763bbde609754e25b74915f8bc3d922fefe29e67",
+      "bytes": 94036
+    },
+    "results/stage3/subjects/daytrader/declaration_method_body/formal/seed_10/projected_front_3d.csv": {
+      "sha256": "9924d367858fb25920d49436e03e059f04e22cd606706eac44acbf4ce36470fb",
+      "bytes": 62678
+    },
+    "results/stage3/subjects/daytrader/declaration_method_body/formal/seed_10/posthoc_metrics.csv": {
+      "sha256": "c7dc1edb2ad88412d439f362ed2d3f294a2acd40af3fa38e22aa4107c784d4e1",
+      "bytes": 79776
+    },
+    "results/stage3/subjects/daytrader/declaration_method_body/formal/seed_10/run_metadata.json": {
+      "sha256": "1462d64a54ab6370841301478ebd90191b1ee1caf5d72fec9000a19114bc9148",
+      "bytes": 5998
+    },
+    "results/stage3/subjects/daytrader/declaration_method_body/formal/seed_10/selected_solution.json": {
+      "sha256": "4b061265de2c0745e4968618a74b1aa381ddab7f8c9c24ed5093ab61fa21db73",
+      "bytes": 63656
+    },
+    "results/stage3/subjects/daytrader/declaration_method_body/formal/seed_11/pareto_front_4d.csv": {
+      "sha256": "f53844893150c416bdcd7b65923282e72028201129d61bbc030894b40bb1e6de",
+      "bytes": 93715
+    },
+    "results/stage3/subjects/daytrader/declaration_method_body/formal/seed_11/projected_front_3d.csv": {
+      "sha256": "efc9532ebb71a6ee70e0e43c9c06f1a7d84af08c527352d6828a4e8ca6924cad",
+      "bytes": 62505
+    },
+    "results/stage3/subjects/daytrader/declaration_method_body/formal/seed_11/posthoc_metrics.csv": {
+      "sha256": "87f2bd2c8d37d380eff96bb65e0a456ae767484dfb374b8ecf02ff08f240bbea",
+      "bytes": 79170
+    },
+    "results/stage3/subjects/daytrader/declaration_method_body/formal/seed_11/run_metadata.json": {
+      "sha256": "289830ac88e2fcec61bb8f8a70e41a805345a17bbf346593708e3b2a6fcd4804",
+      "bytes": 5997
+    },
+    "results/stage3/subjects/daytrader/declaration_method_body/formal/seed_11/selected_solution.json": {
+      "sha256": "46fcaccbb1b7d132f7124f595b77f49e1fe3ec4c9cff9216976a3208af3ab274",
+      "bytes": 63655
+    },
+    "results/stage3/subjects/daytrader/declaration_method_body/formal/seed_12/pareto_front_4d.csv": {
+      "sha256": "7b035855da16c048b4d023a4b698a908360ba8dec890a6c5862b5f3e5bc2cac1",
+      "bytes": 93827
+    },
+    "results/stage3/subjects/daytrader/declaration_method_body/formal/seed_12/projected_front_3d.csv": {
+      "sha256": "d37bb6d2dacbd7fa28c601128434c36f8d50ab782a426bb1a94c6f375a55b089",
+      "bytes": 70933
+    },
+    "results/stage3/subjects/daytrader/declaration_method_body/formal/seed_12/posthoc_metrics.csv": {
+      "sha256": "418091bff4e8be0f32678b0a6f8bce11a5c20aea38cb1fbab3a89415eca24039",
+      "bytes": 79303
+    },
+    "results/stage3/subjects/daytrader/declaration_method_body/formal/seed_12/run_metadata.json": {
+      "sha256": "8671da630b75ac7bbb98cdab68120e8c01f13384aaacdb58a64dd4f01cd4514a",
+      "bytes": 5994
+    },
+    "results/stage3/subjects/daytrader/declaration_method_body/formal/seed_12/selected_solution.json": {
+      "sha256": "91ce487295f4747618f1b2a67fad4808b0c2daf8e5edb420f7b1537601f3b394",
+      "bytes": 63668
+    },
+    "results/stage3/subjects/daytrader/declaration_method_body/formal/seed_13/pareto_front_4d.csv": {
+      "sha256": "5cfd86ef9d2bd8cf32fd94d18c37c84fe0d42d5481bd1923f857c6bdf3721ff9",
+      "bytes": 93861
+    },
+    "results/stage3/subjects/daytrader/declaration_method_body/formal/seed_13/projected_front_3d.csv": {
+      "sha256": "3fb5a6542b4bdc141a6d23ec87adbca821031f3ad0be8c213efa96498fe70486",
+      "bytes": 63520
+    },
+    "results/stage3/subjects/daytrader/declaration_method_body/formal/seed_13/posthoc_metrics.csv": {
+      "sha256": "a688b083378eccfdd0d18ba26966a95bdfc6d309028d18dfd0af5d0c2019dc01",
+      "bytes": 79622
+    },
+    "results/stage3/subjects/daytrader/declaration_method_body/formal/seed_13/run_metadata.json": {
+      "sha256": "c3b0dacd27fd2cbf35624a58bd40fd9369571d568416cf6179d7618a354eb184",
+      "bytes": 5996
+    },
+    "results/stage3/subjects/daytrader/declaration_method_body/formal/seed_13/selected_solution.json": {
+      "sha256": "d7a86bfd78614fc7374a20293503f6987e0f068135bbc4e576f6a2289aa733dc",
+      "bytes": 63602
+    },
+    "results/stage3/subjects/daytrader/declaration_method_body/formal/seed_14/pareto_front_4d.csv": {
+      "sha256": "ee91da5b2ae1ad494b4b0ab6d94a5fdc9f3a6fa677aadc2fc7e43e782265b4af",
+      "bytes": 93894
+    },
+    "results/stage3/subjects/daytrader/declaration_method_body/formal/seed_14/projected_front_3d.csv": {
+      "sha256": "0abbfd3ce8b1842ee710c1d87f6341b35144d5d22bfea06d0aa8b60274ee4ba7",
+      "bytes": 71908
+    },
+    "results/stage3/subjects/daytrader/declaration_method_body/formal/seed_14/posthoc_metrics.csv": {
+      "sha256": "7692600d0c5fbf1b5fbfb962b017b54a7e9dc7982d268a4beb70844736a2481d",
+      "bytes": 79595
+    },
+    "results/stage3/subjects/daytrader/declaration_method_body/formal/seed_14/run_metadata.json": {
+      "sha256": "92c1f64840d7ab162a4910e894af3c38773569bef0960daa90b5b2a3710bec17",
+      "bytes": 5996
+    },
+    "results/stage3/subjects/daytrader/declaration_method_body/formal/seed_14/selected_solution.json": {
+      "sha256": "2b84b94e6af634046ca1900f620d2f3cbc104b16f514fea394f9e21fa013aa2f",
+      "bytes": 63669
+    },
+    "results/stage3/subjects/daytrader/declaration_method_body/formal/seed_15/pareto_front_4d.csv": {
+      "sha256": "7f38bea6a01d867a9c7a628eacbbe11c49a0d51c91acbd172d9f379e6a032ea1",
+      "bytes": 93832
+    },
+    "results/stage3/subjects/daytrader/declaration_method_body/formal/seed_15/projected_front_3d.csv": {
+      "sha256": "e1105073cefd25061e897fcbe81c92f9c0158cc467b4e8d6f060a72755065fc9",
+      "bytes": 62574
+    },
+    "results/stage3/subjects/daytrader/declaration_method_body/formal/seed_15/posthoc_metrics.csv": {
+      "sha256": "df6c8c6dde16a257f0ebfe663cd5250a2ecfd94d8f8ab48f9db9ab7347970d2c",
+      "bytes": 79636
+    },
+    "results/stage3/subjects/daytrader/declaration_method_body/formal/seed_15/run_metadata.json": {
+      "sha256": "29ddd444574312576df50d4c0e0637c96ac48926bb167c0e84bd27a1909d80b0",
+      "bytes": 5995
+    },
+    "results/stage3/subjects/daytrader/declaration_method_body/formal/seed_15/selected_solution.json": {
+      "sha256": "edb479d93ea3e04df0df3e04cb6119fc3c0c5d73df1ab576d43d9f954c0e875f",
+      "bytes": 63729
+    },
+    "results/stage3/subjects/daytrader/declaration_method_body/formal/seed_16/pareto_front_4d.csv": {
+      "sha256": "c087a7e499840b31fde611516bf363f82e37942922581524dbc9c658d20a33ba",
+      "bytes": 93839
+    },
+    "results/stage3/subjects/daytrader/declaration_method_body/formal/seed_16/projected_front_3d.csv": {
+      "sha256": "cbad2074ad2ad6a631c09a10579f74baedcf1b5859f4ddde606fd91b6c875dd1",
+      "bytes": 60671
+    },
+    "results/stage3/subjects/daytrader/declaration_method_body/formal/seed_16/posthoc_metrics.csv": {
+      "sha256": "6403b8905d94e037f2dbbc430e6cf5add863022d95972e8617da0502791888e3",
+      "bytes": 79096
+    },
+    "results/stage3/subjects/daytrader/declaration_method_body/formal/seed_16/run_metadata.json": {
+      "sha256": "4f8776108f12b6164d1313de11e0857167dfb5e1dee55db8ff406b50837c6232",
+      "bytes": 5999
+    },
+    "results/stage3/subjects/daytrader/declaration_method_body/formal/seed_16/selected_solution.json": {
+      "sha256": "26f2422ae826498211888c2aaeafc0183ca79e9870f61aba789adfa840ec65da",
+      "bytes": 63665
+    },
+    "results/stage3/subjects/daytrader/declaration_method_body/formal/seed_17/pareto_front_4d.csv": {
+      "sha256": "b6d64c7ae6ea6ff3499ffc408c17245584f0742326dc0ee2b6218cf1c5ce7663",
+      "bytes": 93891
+    },
+    "results/stage3/subjects/daytrader/declaration_method_body/formal/seed_17/projected_front_3d.csv": {
+      "sha256": "bc8f61b957501a7a098e7ee4c7eeb8e95238852e0df2d2bc8b380b9c36cd9d2b",
+      "bytes": 69087
+    },
+    "results/stage3/subjects/daytrader/declaration_method_body/formal/seed_17/posthoc_metrics.csv": {
+      "sha256": "8e46f3066e1f647d4998bd808c8de1dc2a5d5ffe41ea610028ba0c1e38e8d6e8",
+      "bytes": 79641
+    },
+    "results/stage3/subjects/daytrader/declaration_method_body/formal/seed_17/run_metadata.json": {
+      "sha256": "d4f8b61dfd626adbb9d7eeace10382a7d8bad4452ebc564def6e68b6a4adaae7",
+      "bytes": 5998
+    },
+    "results/stage3/subjects/daytrader/declaration_method_body/formal/seed_17/selected_solution.json": {
+      "sha256": "99064fd5a397086e5d2db1053290402f17006e001fe6d3162e09ad59993e7e9f",
+      "bytes": 63657
+    },
+    "results/stage3/subjects/daytrader/declaration_method_body/formal/seed_18/pareto_front_4d.csv": {
+      "sha256": "ac91365177ee81736a4f854d14fc6c962752bad45e6ef2e9740f06ac4e2e6fe4",
+      "bytes": 93877
+    },
+    "results/stage3/subjects/daytrader/declaration_method_body/formal/seed_18/projected_front_3d.csv": {
+      "sha256": "321611ffc434fcd9e6a1d89e12e8436c862154e689c885a08530c368cd06c64a",
+      "bytes": 57976
+    },
+    "results/stage3/subjects/daytrader/declaration_method_body/formal/seed_18/posthoc_metrics.csv": {
+      "sha256": "7d02e10aad4150bf27ad0c2bb92e1fd6fc6c8fd900d94d49f868bdd2513261ea",
+      "bytes": 79530
+    },
+    "results/stage3/subjects/daytrader/declaration_method_body/formal/seed_18/run_metadata.json": {
+      "sha256": "ee800c4a0ae2075ab5564f5be5a21078a3dd1e6fbccde17334cf7c7e0822b54e",
+      "bytes": 5997
+    },
+    "results/stage3/subjects/daytrader/declaration_method_body/formal/seed_18/selected_solution.json": {
+      "sha256": "8d9208ef8922b4cfc989ec478cc2f1023e5e214fbbbd0fe8962240d627459650",
+      "bytes": 63666
+    },
+    "results/stage3/subjects/daytrader/declaration_method_body/formal/seed_19/pareto_front_4d.csv": {
+      "sha256": "61ee83fd192b7bdd9116c7de59dc46fc974726ecb1733d4b717d444e8a2f4652",
+      "bytes": 94028
+    },
+    "results/stage3/subjects/daytrader/declaration_method_body/formal/seed_19/projected_front_3d.csv": {
+      "sha256": "a0e234f40edddb7a9bafc6ff2a789ef084f20e85ffa7aa3edbb2d6da7edc9864",
+      "bytes": 62678
+    },
+    "results/stage3/subjects/daytrader/declaration_method_body/formal/seed_19/posthoc_metrics.csv": {
+      "sha256": "1df0e488d370a3e6f50278e083d9be4c70c2fcb4465c748fe8ca7ffa4ed87eec",
+      "bytes": 79679
+    },
+    "results/stage3/subjects/daytrader/declaration_method_body/formal/seed_19/run_metadata.json": {
+      "sha256": "5880fa1ce37877c96c901a46d33053af43ccc0241e7abea27cc7a37d77d258de",
+      "bytes": 5998
+    },
+    "results/stage3/subjects/daytrader/declaration_method_body/formal/seed_19/selected_solution.json": {
+      "sha256": "85e81cc4eb1372d3c14a3592aeda88ac8c425a85dd7e9942424aebc35fdfe970",
+      "bytes": 63667
+    },
+    "results/stage3/subjects/daytrader/declaration_method_body/formal/seed_20/pareto_front_4d.csv": {
+      "sha256": "2e2d959c4fa227843c4e384003057550ed5b179d3a5bbb80c36cd36dfe4daed0",
+      "bytes": 93948
+    },
+    "results/stage3/subjects/daytrader/declaration_method_body/formal/seed_20/projected_front_3d.csv": {
+      "sha256": "80565e9117a4242ae07a30c7d1ba83756bb9ec105d84e5884dab8dd2be76b2ef",
+      "bytes": 55225
+    },
+    "results/stage3/subjects/daytrader/declaration_method_body/formal/seed_20/posthoc_metrics.csv": {
+      "sha256": "1f43f269a82a2be29ad95b2f269c3340cf9e73eb0e6109a7639ed163e27592d7",
+      "bytes": 79531
+    },
+    "results/stage3/subjects/daytrader/declaration_method_body/formal/seed_20/run_metadata.json": {
+      "sha256": "0ca439acc15107b89e65d5f23f0c9926207e5fa5daad53d09a11e4de74138f49",
+      "bytes": 5997
+    },
+    "results/stage3/subjects/daytrader/declaration_method_body/formal/seed_20/selected_solution.json": {
+      "sha256": "87ede6467133bd618020419b887c2e503e861a97b26f2f3f20fda73934ab7670",
+      "bytes": 63660
+    },
+    "results/stage3/subjects/daytrader/declaration_method_body/formal/seed_21/pareto_front_4d.csv": {
+      "sha256": "f8bd799d32d7f44e0cb93fb925ad58c8aa3d4e7a86df28353a14b7a019474976",
+      "bytes": 93892
+    },
+    "results/stage3/subjects/daytrader/declaration_method_body/formal/seed_21/projected_front_3d.csv": {
+      "sha256": "d3c788f7020004499e90fd5e7bacc7db20714c0815eb68ec5d4e37149fece11d",
+      "bytes": 65461
+    },
+    "results/stage3/subjects/daytrader/declaration_method_body/formal/seed_21/posthoc_metrics.csv": {
+      "sha256": "803320aea8b86db02e3b38ef24c5aa8f9283d8844b2bff49615dfc8b2e761144",
+      "bytes": 79667
+    },
+    "results/stage3/subjects/daytrader/declaration_method_body/formal/seed_21/run_metadata.json": {
+      "sha256": "603d63f28ff1169c85ef8527f920f22db5507cfba8c48cfae50eb5d87bc1e87f",
+      "bytes": 5997
+    },
+    "results/stage3/subjects/daytrader/declaration_method_body/formal/seed_21/selected_solution.json": {
+      "sha256": "c7504229e8fa733af72d688a35e7629244998437cc4091ce85a429b6406000cb",
+      "bytes": 63666
+    },
+    "results/stage3/subjects/daytrader/declaration_method_body/formal/seed_22/pareto_front_4d.csv": {
+      "sha256": "c660f691f03ec90b75ede73f6ca63507f245eeb81a9f21eacc9e007bfd86c042",
+      "bytes": 93868
+    },
+    "results/stage3/subjects/daytrader/declaration_method_body/formal/seed_22/projected_front_3d.csv": {
+      "sha256": "0c2bae25bb4a6a0dbe1f9e9263b051001dfed2dec7d12946e1d4384cd61cace4",
+      "bytes": 66347
+    },
+    "results/stage3/subjects/daytrader/declaration_method_body/formal/seed_22/posthoc_metrics.csv": {
+      "sha256": "62ac490a0258dc910c02a37c69c7bb14aa6fbd00c726290375ae663a227f0c85",
+      "bytes": 78993
+    },
+    "results/stage3/subjects/daytrader/declaration_method_body/formal/seed_22/run_metadata.json": {
+      "sha256": "de07b2e6841df345e172ed3da9e8b5aaf49ae1617b317443b4fd7ca17e111f66",
+      "bytes": 5998
+    },
+    "results/stage3/subjects/daytrader/declaration_method_body/formal/seed_22/selected_solution.json": {
+      "sha256": "48f7b95d60392c11bd3fd59dd6ed9a90405c6e4b64f0cc0d8f8e4b1f4fc78149",
+      "bytes": 63665
+    },
+    "results/stage3/subjects/daytrader/declaration_method_body/formal/seed_23/pareto_front_4d.csv": {
+      "sha256": "f44d23048159e4c211e6b11637fdfedd3a7db56c2d1f7076081754b272bc25a2",
+      "bytes": 94000
+    },
+    "results/stage3/subjects/daytrader/declaration_method_body/formal/seed_23/projected_front_3d.csv": {
+      "sha256": "9ddf4f244afa0b52b8082e387a11a415b263e49c65a2a91edba1fa5f3cd0ffb1",
+      "bytes": 59860
+    },
+    "results/stage3/subjects/daytrader/declaration_method_body/formal/seed_23/posthoc_metrics.csv": {
+      "sha256": "9c5e09d61881cb4837edd7c704e1e34cefe824702c6bc6873406f1f8483e6f61",
+      "bytes": 79711
+    },
+    "results/stage3/subjects/daytrader/declaration_method_body/formal/seed_23/run_metadata.json": {
+      "sha256": "5d462c575751b0f80cbe92df6aab011460c843c0f1cfa57649cf95fbc711d268",
+      "bytes": 5997
+    },
+    "results/stage3/subjects/daytrader/declaration_method_body/formal/seed_23/selected_solution.json": {
+      "sha256": "ea28f91b5ddd35e8869eca91e8a337737277924b8fb0e8e93492f0de3a31b8aa",
+      "bytes": 63680
+    },
+    "results/stage3/subjects/daytrader/declaration_method_body/formal/seed_24/pareto_front_4d.csv": {
+      "sha256": "5839a65c047facab83f09d5fb2fe73f284969a3a31213304d34fa07bacd166a9",
+      "bytes": 94026
+    },
+    "results/stage3/subjects/daytrader/declaration_method_body/formal/seed_24/projected_front_3d.csv": {
+      "sha256": "f92ae9f61b4cc5508444a1f342cb74fd44ccb8158059eb30e0138ef4185aecb0",
+      "bytes": 68256
+    },
+    "results/stage3/subjects/daytrader/declaration_method_body/formal/seed_24/posthoc_metrics.csv": {
+      "sha256": "366901b98346e16bfde68e902b442d10383db031875053c1170ffa07931829e7",
+      "bytes": 79662
+    },
+    "results/stage3/subjects/daytrader/declaration_method_body/formal/seed_24/run_metadata.json": {
+      "sha256": "e866ca0b57e3fd3ab8869f3b57844b4f47d1e48d589f9606aaaa8d3f8d5d721a",
+      "bytes": 5998
+    },
+    "results/stage3/subjects/daytrader/declaration_method_body/formal/seed_24/selected_solution.json": {
+      "sha256": "18132b7a57bdaed7f067d6503399b9cbb81cb90d20346600364da348a6bae21a",
+      "bytes": 63676
+    },
+    "results/stage3/subjects/daytrader/declaration_method_body/formal/seed_25/pareto_front_4d.csv": {
+      "sha256": "9c1e7e17113dbad9ca64bc63cfc91398a56269584d9fe83792073b87cfe5259c",
+      "bytes": 93780
+    },
+    "results/stage3/subjects/daytrader/declaration_method_body/formal/seed_25/projected_front_3d.csv": {
+      "sha256": "b5395ca9481c6f3f1de96474dad445fad1d314e5e5c91919d810194450a1df2a",
+      "bytes": 61581
+    },
+    "results/stage3/subjects/daytrader/declaration_method_body/formal/seed_25/posthoc_metrics.csv": {
+      "sha256": "567bbb6ab2fa5f864b453751c8c705d244cea6752dd1cc1974acb469aaec2c57",
+      "bytes": 78842
+    },
+    "results/stage3/subjects/daytrader/declaration_method_body/formal/seed_25/run_metadata.json": {
+      "sha256": "96c81b07371f0d0ff4fafceed2d7ca43b2a61e3e1aa1ae05923fef0dd4eb8f5c",
+      "bytes": 5997
+    },
+    "results/stage3/subjects/daytrader/declaration_method_body/formal/seed_25/selected_solution.json": {
+      "sha256": "5df7755155542a63403340f596b54bf5f4ef6b041967506373d406bcf18998a8",
+      "bytes": 63656
+    },
+    "results/stage3/subjects/daytrader/declaration_method_body/formal/seed_26/pareto_front_4d.csv": {
+      "sha256": "a418d0ab8cbebdecb6a3eb9ca2a0fd9d0f25a822246fea489fddcdfa47d28539",
+      "bytes": 93933
+    },
+    "results/stage3/subjects/daytrader/declaration_method_body/formal/seed_26/projected_front_3d.csv": {
+      "sha256": "13d0543741de9e7fb89d7ed8a723ded4b19587083fc11eee1dbc830acb20cd3c",
+      "bytes": 67285
+    },
+    "results/stage3/subjects/daytrader/declaration_method_body/formal/seed_26/posthoc_metrics.csv": {
+      "sha256": "c2f40c448cfb1d767ff038846d9bd2a87ce97702af5c2d94bcf811bb693140b0",
+      "bytes": 79827
+    },
+    "results/stage3/subjects/daytrader/declaration_method_body/formal/seed_26/run_metadata.json": {
+      "sha256": "6b8d742dacf1632cc817a98380be8248e1fe0276ada72ec444a81e8d0af0a94a",
+      "bytes": 5998
+    },
+    "results/stage3/subjects/daytrader/declaration_method_body/formal/seed_26/selected_solution.json": {
+      "sha256": "fb9f2a876ff47221b0ffda180f3aaf862111a0411de74b0779f13d0ac374c228",
+      "bytes": 63654
+    },
+    "results/stage3/subjects/daytrader/declaration_method_body/formal/seed_27/pareto_front_4d.csv": {
+      "sha256": "8b703575f627f27189cc4b62dfe78fd85132d60ef7bb5237080ea3880c9d39d6",
+      "bytes": 94004
+    },
+    "results/stage3/subjects/daytrader/declaration_method_body/formal/seed_27/projected_front_3d.csv": {
+      "sha256": "588ca0ca32db414411fb18a22218f09145dfd6c75ca872b9d3881d03380ec0bc",
+      "bytes": 45957
+    },
+    "results/stage3/subjects/daytrader/declaration_method_body/formal/seed_27/posthoc_metrics.csv": {
+      "sha256": "9e5818491a5b9250e381acabec95001d07441de368912337c571a5ac6e9fc9d9",
+      "bytes": 79950
+    },
+    "results/stage3/subjects/daytrader/declaration_method_body/formal/seed_27/run_metadata.json": {
+      "sha256": "76d7502c7fc6448d51c332050e0725cf471cf2a7e07b3db789d5659c7deb33ed",
+      "bytes": 5996
+    },
+    "results/stage3/subjects/daytrader/declaration_method_body/formal/seed_27/selected_solution.json": {
+      "sha256": "652107e941ad7e7bb1bc35aa513f0ac4323237b862fea3468874c5595087e139",
+      "bytes": 63659
+    },
+    "results/stage3/subjects/daytrader/declaration_method_body/formal/seed_28/pareto_front_4d.csv": {
+      "sha256": "611df2d3f9c84b66968f11086d0bb903a795cbc044bbfeb2974d177988875332",
+      "bytes": 93798
+    },
+    "results/stage3/subjects/daytrader/declaration_method_body/formal/seed_28/projected_front_3d.csv": {
+      "sha256": "c80a6f1517c2b0a6b158b8ccd909e7354d3b26ee25b3ff03e54bb08dbbeb7fe2",
+      "bytes": 65336
+    },
+    "results/stage3/subjects/daytrader/declaration_method_body/formal/seed_28/posthoc_metrics.csv": {
+      "sha256": "83b96ad6df5712e5ecec972362bee78ed072200e511041d86a0f6592dececa1f",
+      "bytes": 78874
+    },
+    "results/stage3/subjects/daytrader/declaration_method_body/formal/seed_28/run_metadata.json": {
+      "sha256": "3e160c595df5d37d2ad5c87fab4f0b7fbd421835a0c9882065b67d12d15ce2a5",
+      "bytes": 5999
+    },
+    "results/stage3/subjects/daytrader/declaration_method_body/formal/seed_28/selected_solution.json": {
+      "sha256": "0b5b02b4ec393ef34422725f69ba093b2b5f37a390eeade0fd2f925ca6c0507d",
+      "bytes": 63604
+    },
+    "results/stage3/subjects/daytrader/declaration_method_body/formal/seed_29/pareto_front_4d.csv": {
+      "sha256": "23c2ac10495ddd34402c5cd09d4710c8e23de47e3d38c5d27295ca0c32c33d34",
+      "bytes": 93889
+    },
+    "results/stage3/subjects/daytrader/declaration_method_body/formal/seed_29/projected_front_3d.csv": {
+      "sha256": "a8dca290d48c9aeef2161a6f8cd7d0636d4ae457e6d343e53dbabc603383e929",
+      "bytes": 70978
+    },
+    "results/stage3/subjects/daytrader/declaration_method_body/formal/seed_29/posthoc_metrics.csv": {
+      "sha256": "bdcbcf24790ff54c49c284ffbaa104353054454ba3b7a5bd3ed8a76483f5bc7c",
+      "bytes": 79212
+    },
+    "results/stage3/subjects/daytrader/declaration_method_body/formal/seed_29/run_metadata.json": {
+      "sha256": "860ebde1ff88145a63f6113fc1b083623c9027d2ccbca0618377530b69df5c15",
+      "bytes": 5997
+    },
+    "results/stage3/subjects/daytrader/declaration_method_body/formal/seed_29/selected_solution.json": {
+      "sha256": "d09f4ba85fcbddc9ef8b226b5bcfa3261cd4f02f2edf54e06950023dacd4a984",
+      "bytes": 63626
+    },
+    "results/nsga3_semantic_30seeds/daytrader/seed_00/pareto_front_4d.csv": {
+      "sha256": "8beabdf5f226830cf0ace558703d08331e273a36992cc5d455228ea8105bede1",
+      "bytes": 39042
+    },
+    "results/nsga3_semantic_30seeds/daytrader/seed_00/projected_front_3d.csv": {
+      "sha256": "ce0f330e62044c0128579a2b489882e77c4987108a0ea2987cdb9973eb74b4a7",
+      "bytes": 26807
+    },
+    "results/nsga3_semantic_30seeds/daytrader/seed_00/posthoc_metrics.csv": {
+      "sha256": "25771f6f16ffbea0a68801aa6af4984420995edfe74ef2257904694d4eed58a1",
+      "bytes": 23376
+    },
+    "results/nsga3_semantic_30seeds/daytrader/seed_00/run_metadata.json": {
+      "sha256": "5fff710a5c364f5f063bdeb4f9b4097b7b3d9536e31b4cf4317e7334ad79137f",
+      "bytes": 1580
+    },
+    "results/nsga3_semantic_30seeds/daytrader/seed_00/selected_solution.json": {
+      "sha256": "a56e53bdb9f4802fe72b6bfd0e113423eaf34193cdcead4bc30d92ff49bb6d4f",
+      "bytes": 13126
+    },
+    "results/nsga3_semantic_30seeds/daytrader/seed_01/pareto_front_4d.csv": {
+      "sha256": "8d1bfb366e081abf696244645425d5dc29d19c8eb08cd645791fc693cd1f77a9",
+      "bytes": 39053
+    },
+    "results/nsga3_semantic_30seeds/daytrader/seed_01/projected_front_3d.csv": {
+      "sha256": "c9e710d7ac88f1166e8d7c3bf15a5590a89c64a93908d8f5e8fd83ada6bb5ac7",
+      "bytes": 23098
+    },
+    "results/nsga3_semantic_30seeds/daytrader/seed_01/posthoc_metrics.csv": {
+      "sha256": "30c66ad3046aee4b10deac9682f0f2ec85a97af0f4b2bd1405311cbe3a301889",
+      "bytes": 23276
+    },
+    "results/nsga3_semantic_30seeds/daytrader/seed_01/run_metadata.json": {
+      "sha256": "cea83ed6714e87dffc9e4028fad2e59ca163c9ffedb5cca03f063ca8108cdc60",
+      "bytes": 1583
+    },
+    "results/nsga3_semantic_30seeds/daytrader/seed_01/selected_solution.json": {
+      "sha256": "78cd5289ce8e6f46fea568c1ddb0033ca567379ee7102b422bc6d34e1cfd50b5",
+      "bytes": 13067
+    },
+    "results/nsga3_semantic_30seeds/daytrader/seed_02/pareto_front_4d.csv": {
+      "sha256": "eb84d0990c5841ee7d003d3415e47eb0862909ce03b3ae112462c5fa7c4e8ebd",
+      "bytes": 39060
+    },
+    "results/nsga3_semantic_30seeds/daytrader/seed_02/projected_front_3d.csv": {
+      "sha256": "01b773f776495a2ec6ad74e9f49dead39c11cef70bcef520b87e610b1a6f4810",
+      "bytes": 27675
+    },
+    "results/nsga3_semantic_30seeds/daytrader/seed_02/posthoc_metrics.csv": {
+      "sha256": "e3420fd882208bc33e181a78534a9b117c5855fbd07fa94368b5d60c787a8fac",
+      "bytes": 24908
+    },
+    "results/nsga3_semantic_30seeds/daytrader/seed_02/run_metadata.json": {
+      "sha256": "79d4f8c8d90fa113bdc9e1fe4b3e3971e49253818bed55a02c524f4f1077c383",
+      "bytes": 1580
+    },
+    "results/nsga3_semantic_30seeds/daytrader/seed_02/selected_solution.json": {
+      "sha256": "89317fd9189ebe09fce985412bb46fa30d3d608628564004b3773935f52e8362",
+      "bytes": 13131
+    },
+    "results/nsga3_semantic_30seeds/daytrader/seed_03/pareto_front_4d.csv": {
+      "sha256": "e75dc517779ee218dbe7b59f800d83125e8b93efd40cd58ea121f23e5f126b4e",
+      "bytes": 39121
+    },
+    "results/nsga3_semantic_30seeds/daytrader/seed_03/projected_front_3d.csv": {
+      "sha256": "a8b241170ffd20e059565331790f915316e7f297f3c5fe778fb78e7058b9d225",
+      "bytes": 20793
+    },
+    "results/nsga3_semantic_30seeds/daytrader/seed_03/posthoc_metrics.csv": {
+      "sha256": "6dcec7c26228c52660394a711d4529bca452b76676f1ea3846556131718eaf6e",
+      "bytes": 23562
+    },
+    "results/nsga3_semantic_30seeds/daytrader/seed_03/run_metadata.json": {
+      "sha256": "bf7184ced9627fa7da497e8b49e448a1893b1b861a43d374b7abd1decb372c0f",
+      "bytes": 1581
+    },
+    "results/nsga3_semantic_30seeds/daytrader/seed_03/selected_solution.json": {
+      "sha256": "7795eebf3bb1a4781adee2f6c48b2a9a924b3bbed58eb1f7bd55c9d09c5757fb",
+      "bytes": 13085
+    },
+    "results/nsga3_semantic_30seeds/daytrader/seed_04/pareto_front_4d.csv": {
+      "sha256": "108a529c4fddbb67d0a6acf66b0d5b997aeea822045e304e41061d2b9bc5a87d",
+      "bytes": 39035
+    },
+    "results/nsga3_semantic_30seeds/daytrader/seed_04/projected_front_3d.csv": {
+      "sha256": "2e44581a50e451b773544711f6e6070322514763b0009afc33086fadaf8b5ce2",
+      "bytes": 24573
+    },
+    "results/nsga3_semantic_30seeds/daytrader/seed_04/posthoc_metrics.csv": {
+      "sha256": "8345973ce743d0b6252d2e4db18b477efa1b0ca60e8bd58d890b9cd750c98266",
+      "bytes": 24216
+    },
+    "results/nsga3_semantic_30seeds/daytrader/seed_04/run_metadata.json": {
+      "sha256": "e7329fafe412668c21c75a064c3955604a47166c490dec1f633aabfd34e38150",
+      "bytes": 1582
+    },
+    "results/nsga3_semantic_30seeds/daytrader/seed_04/selected_solution.json": {
+      "sha256": "a5831e72d2f3eb98754f1a57733ffedcf8ce4efc8e91fb568d56398debca7f53",
+      "bytes": 13115
+    },
+    "results/nsga3_semantic_30seeds/daytrader/seed_05/pareto_front_4d.csv": {
+      "sha256": "3a79500d08c6bffd2bfa8be7c10524deb7842f0433379911094387efcf65f826",
+      "bytes": 38976
+    },
+    "results/nsga3_semantic_30seeds/daytrader/seed_05/projected_front_3d.csv": {
+      "sha256": "9603c2440f6dd0481057058c1b776bb5f4e92a72dfc33aa1e1bfc5d7a1ab768c",
+      "bytes": 20405
+    },
+    "results/nsga3_semantic_30seeds/daytrader/seed_05/posthoc_metrics.csv": {
+      "sha256": "6c554900be91fef5a831439ee9e7aa438945705e71b075a08965ac3589cd99e2",
+      "bytes": 23529
+    },
+    "results/nsga3_semantic_30seeds/daytrader/seed_05/run_metadata.json": {
+      "sha256": "36c32738e55258254256f3d75de12462084d5ddea99b4629df7f09ccbb9a1be3",
+      "bytes": 1579
+    },
+    "results/nsga3_semantic_30seeds/daytrader/seed_05/selected_solution.json": {
+      "sha256": "6c1b63a707a9f5c22479ac9d570b575aaad54ba4590acfbb3b52e8c51bf8fb2b",
+      "bytes": 13055
+    },
+    "results/nsga3_semantic_30seeds/daytrader/seed_06/pareto_front_4d.csv": {
+      "sha256": "fdccc24f1a7aeab0575d401373d113ab8ca291662f0ce64ca556b8c8ca4078a9",
+      "bytes": 38882
+    },
+    "results/nsga3_semantic_30seeds/daytrader/seed_06/projected_front_3d.csv": {
+      "sha256": "f658fb32337bdbf995478876e34933c5f0f9a0c37f0bea3339fa8e145733ad3b",
+      "bytes": 21050
+    },
+    "results/nsga3_semantic_30seeds/daytrader/seed_06/posthoc_metrics.csv": {
+      "sha256": "52dd6074e0e5c55ee975dd0c37204d5212cab1863a582fc2d781df7903d01e7a",
+      "bytes": 24182
+    },
+    "results/nsga3_semantic_30seeds/daytrader/seed_06/run_metadata.json": {
+      "sha256": "484626b7b6890af2858cab8c6f303ee370137b9e8dee4b19f0fe97c4ed5b6782",
+      "bytes": 1582
+    },
+    "results/nsga3_semantic_30seeds/daytrader/seed_06/selected_solution.json": {
+      "sha256": "de3795fc7c0b4a496ccf7eda058ebce3a5b131f4ebdf21830119b31724936765",
+      "bytes": 13115
+    },
+    "results/nsga3_semantic_30seeds/daytrader/seed_07/pareto_front_4d.csv": {
+      "sha256": "f27a91e2b138ca8577996ea2163457982fb56f3b866f2815443547d628ebb57d",
+      "bytes": 37581
+    },
+    "results/nsga3_semantic_30seeds/daytrader/seed_07/projected_front_3d.csv": {
+      "sha256": "ffccdd70f03601fe8d78d9d7620fde8f253287a66662c6295b1f54cdb6e1991e",
+      "bytes": 23496
+    },
+    "results/nsga3_semantic_30seeds/daytrader/seed_07/posthoc_metrics.csv": {
+      "sha256": "8ff420956ad9eeee76782dc566980f3262451cb6690ce017b6e157f9986f4a1a",
+      "bytes": 23507
+    },
+    "results/nsga3_semantic_30seeds/daytrader/seed_07/run_metadata.json": {
+      "sha256": "810b0b90a380103e297960206a38bbb88ecb48192bdb3c25544453fbfe695b41",
+      "bytes": 1579
+    },
+    "results/nsga3_semantic_30seeds/daytrader/seed_07/selected_solution.json": {
+      "sha256": "f8bf85c274ce427e7f618530724bb6d0103ebe6240b70159238ddadab2268a05",
+      "bytes": 13104
+    },
+    "results/nsga3_semantic_30seeds/daytrader/seed_08/pareto_front_4d.csv": {
+      "sha256": "127214b0daf80ef1d71bf01ddf9c0f67c7cf6eae00159bafb8843b665fb386d1",
+      "bytes": 39037
+    },
+    "results/nsga3_semantic_30seeds/daytrader/seed_08/projected_front_3d.csv": {
+      "sha256": "c9e648bf6b9edd6513468e9127e7c80c2105b5cd1be8ea4394ad8b81c71ba3d5",
+      "bytes": 23432
+    },
+    "results/nsga3_semantic_30seeds/daytrader/seed_08/posthoc_metrics.csv": {
+      "sha256": "cbb671730b898915b238df53a41c7abaae18fb6e70d0f559abf2aaf978420ba1",
+      "bytes": 23682
+    },
+    "results/nsga3_semantic_30seeds/daytrader/seed_08/run_metadata.json": {
+      "sha256": "12cddc8d34ff642475e5a37de6c9355ccb9e91a0f37a0e78cf355260b3c93412",
+      "bytes": 1581
+    },
+    "results/nsga3_semantic_30seeds/daytrader/seed_08/selected_solution.json": {
+      "sha256": "fa2f715d97283f501a8874163a854416d5fde362a72fb12c49c950916121f9ea",
+      "bytes": 13077
+    },
+    "results/nsga3_semantic_30seeds/daytrader/seed_09/pareto_front_4d.csv": {
+      "sha256": "d03d5c1e08aa73919915b2eaa6f98d1eabd83924e459224e962ec56df7fdd755",
+      "bytes": 39034
+    },
+    "results/nsga3_semantic_30seeds/daytrader/seed_09/projected_front_3d.csv": {
+      "sha256": "3989fb8695886c5edcfc4840de8f08e01f2697b651e5e064b6e0bc74fed4344e",
+      "bytes": 22280
+    },
+    "results/nsga3_semantic_30seeds/daytrader/seed_09/posthoc_metrics.csv": {
+      "sha256": "23dd5f4ed98b0132140e18f6e23b15548fb7548983fa36ab7654ae13fa6a1f82",
+      "bytes": 24020
+    },
+    "results/nsga3_semantic_30seeds/daytrader/seed_09/run_metadata.json": {
+      "sha256": "5145774e7b2d4c49a464236959d5785f90b77a3d8f434738c83db949ffffee94",
+      "bytes": 1579
+    },
+    "results/nsga3_semantic_30seeds/daytrader/seed_09/selected_solution.json": {
+      "sha256": "9b31aca35451f266e2158a3115692893f3b1ecd2ae406e7cef4f50f8720b7cba",
+      "bytes": 13123
+    },
+    "results/nsga3_semantic_30seeds/daytrader/seed_10/pareto_front_4d.csv": {
+      "sha256": "7234f682dc6b7dfd57d49f045756fe01dff64a5ffa3d4b93ad1f52d2a3aa9927",
+      "bytes": 39223
+    },
+    "results/nsga3_semantic_30seeds/daytrader/seed_10/projected_front_3d.csv": {
+      "sha256": "fca9c5f1697e39d5864d2f1145997abe1b51ea1e05b71880885b64a96be026d0",
+      "bytes": 25931
+    },
+    "results/nsga3_semantic_30seeds/daytrader/seed_10/posthoc_metrics.csv": {
+      "sha256": "abc176f440861c3688b6d9cc618880258cc44b3a851b9325e7204b7c407b36aa",
+      "bytes": 24959
+    },
+    "results/nsga3_semantic_30seeds/daytrader/seed_10/run_metadata.json": {
+      "sha256": "0d156ff5df3ea256435928f56117310d14ee6627399559946b7e430ee699a2de",
+      "bytes": 1575
+    },
+    "results/nsga3_semantic_30seeds/daytrader/seed_10/selected_solution.json": {
+      "sha256": "e6efadc3895c0072e0dd545dfbff5cf0a3ff8ebfaefa876354a58990226a49f4",
+      "bytes": 13104
+    },
+    "results/nsga3_semantic_30seeds/daytrader/seed_11/pareto_front_4d.csv": {
+      "sha256": "6fd2292f52cdbfea2eafc895716b7a2fda66574431c947ca59f2276dd63a8c36",
+      "bytes": 39140
+    },
+    "results/nsga3_semantic_30seeds/daytrader/seed_11/projected_front_3d.csv": {
+      "sha256": "4ed1ad2eb116c782190ed8381d836ab58e8fd846159cd4c88e95861e54317e30",
+      "bytes": 27423
+    },
+    "results/nsga3_semantic_30seeds/daytrader/seed_11/posthoc_metrics.csv": {
+      "sha256": "f77a8e2dec05dbc26506ce9e20953420072013b23590fb992ec0181ba78cc208",
+      "bytes": 24458
+    },
+    "results/nsga3_semantic_30seeds/daytrader/seed_11/run_metadata.json": {
+      "sha256": "21270966c20ea76fd71e91c6080ca336c76b69f8755b89d0f2ee5f712852d104",
+      "bytes": 1574
+    },
+    "results/nsga3_semantic_30seeds/daytrader/seed_11/selected_solution.json": {
+      "sha256": "5ab9b48b296bbdeea35425e1a59e53f0c313ce1b264c1560d3ae2e2fae72d8f0",
+      "bytes": 13127
+    },
+    "results/nsga3_semantic_30seeds/daytrader/seed_12/pareto_front_4d.csv": {
+      "sha256": "bd1baa4446ce1c201e66d10eafcf207071c3cdf24750bb40ef5bd09ad48b62dd",
+      "bytes": 39240
+    },
+    "results/nsga3_semantic_30seeds/daytrader/seed_12/projected_front_3d.csv": {
+      "sha256": "8cad40f784019f3f0333082870516d602d1742c67a523b5c613a97c88b3ef54d",
+      "bytes": 20579
+    },
+    "results/nsga3_semantic_30seeds/daytrader/seed_12/posthoc_metrics.csv": {
+      "sha256": "e4399e21f0e3d14650aadab9bf5640d50b48c2c8e6937805ac6a8e7dc8ed73bd",
+      "bytes": 24738
+    },
+    "results/nsga3_semantic_30seeds/daytrader/seed_12/run_metadata.json": {
+      "sha256": "2dc37c47cf3840636ea92e41d3fabbec5e265c3aa34ebe116bceef7fd68cb237",
+      "bytes": 1577
+    },
+    "results/nsga3_semantic_30seeds/daytrader/seed_12/selected_solution.json": {
+      "sha256": "0d1d94efb13d1f57a25138bc874951680b6b94ee78e0894e363910e7c5898cf1",
+      "bytes": 13144
+    },
+    "results/nsga3_semantic_30seeds/daytrader/seed_13/pareto_front_4d.csv": {
+      "sha256": "7620ee510e9bcdb1e38f529c3a624f0ba838687b4850952dd1a1c4913604cecd",
+      "bytes": 39213
+    },
+    "results/nsga3_semantic_30seeds/daytrader/seed_13/projected_front_3d.csv": {
+      "sha256": "4b2d02e967c10b9169592bd77da395a75cb0108888011eaa0c3b29c0b1e4006b",
+      "bytes": 26702
+    },
+    "results/nsga3_semantic_30seeds/daytrader/seed_13/posthoc_metrics.csv": {
+      "sha256": "42da670938ef03cf2f7b25d45d1e59355fce86da479b4e6f872faed0d6a014a8",
+      "bytes": 23770
+    },
+    "results/nsga3_semantic_30seeds/daytrader/seed_13/run_metadata.json": {
+      "sha256": "a32412f050737c8b19c2743d4677911a438088eca59f6a4bcad44c717f66c98e",
+      "bytes": 1574
+    },
+    "results/nsga3_semantic_30seeds/daytrader/seed_13/selected_solution.json": {
+      "sha256": "087c0b4aeb8462df724e4125ecb2198bbff58a5fe65cddb91a5ffd8a28b16fd2",
+      "bytes": 13120
+    },
+    "results/nsga3_semantic_30seeds/daytrader/seed_14/pareto_front_4d.csv": {
+      "sha256": "5115b2f153852f6d80d2613c58bf7513567ead36d8f3a04abe02bb7af0ecc3de",
+      "bytes": 39248
+    },
+    "results/nsga3_semantic_30seeds/daytrader/seed_14/projected_front_3d.csv": {
+      "sha256": "1a34684e408fd9412ac133ec9ad902ec625312f290904d684c3f96635b6f3811",
+      "bytes": 20536
+    },
+    "results/nsga3_semantic_30seeds/daytrader/seed_14/posthoc_metrics.csv": {
+      "sha256": "54be1d5d0ea38bbd1d105b52341cd1aea28d798ad334c4768dc937860d449795",
+      "bytes": 24104
+    },
+    "results/nsga3_semantic_30seeds/daytrader/seed_14/run_metadata.json": {
+      "sha256": "58d22542981c6b7c77523378a7817cb3d8ceaa32cc8536f23ceb2df760d3de41",
+      "bytes": 1576
+    },
+    "results/nsga3_semantic_30seeds/daytrader/seed_14/selected_solution.json": {
+      "sha256": "5b026abd0507ddc2546c4e1ab5ffe76999f958c60036fc3fc3441ea6a72c0f8f",
+      "bytes": 13113
+    },
+    "results/nsga3_semantic_30seeds/daytrader/seed_15/pareto_front_4d.csv": {
+      "sha256": "c51d7b53e5cf09c2e381992a32dc22ce6766b7cc16b59d12ca86928cc4d8dc02",
+      "bytes": 39187
+    },
+    "results/nsga3_semantic_30seeds/daytrader/seed_15/projected_front_3d.csv": {
+      "sha256": "f24c9b1516da877e9a938060ed07ac3bf1b864684a5b4d616c03d5b3b0d24655",
+      "bytes": 21305
+    },
+    "results/nsga3_semantic_30seeds/daytrader/seed_15/posthoc_metrics.csv": {
+      "sha256": "c4b095ee6ca7a5c0dab22600190134e91b53e12e39a389179fd04546f6096e7b",
+      "bytes": 22484
+    },
+    "results/nsga3_semantic_30seeds/daytrader/seed_15/run_metadata.json": {
+      "sha256": "4cf2a635ba3bd403809c584f1f00ee815d0e1451a705e23dbdd3483fb5500169",
+      "bytes": 1576
+    },
+    "results/nsga3_semantic_30seeds/daytrader/seed_15/selected_solution.json": {
+      "sha256": "9c690402e608cde8f1139a1b3b6c3cfbd29064c789f74eef541201590a385c90",
+      "bytes": 13068
+    },
+    "results/nsga3_semantic_30seeds/daytrader/seed_16/pareto_front_4d.csv": {
+      "sha256": "12253a270ab6d7a27983926469e861e5ee08c3833438eb997a1e4d685a9fbbb8",
+      "bytes": 39121
+    },
+    "results/nsga3_semantic_30seeds/daytrader/seed_16/projected_front_3d.csv": {
+      "sha256": "585f830e296115b35fd0de977d81d39f3ff29c66e2c492def9c5bbd3e3c9c078",
+      "bytes": 25480
+    },
+    "results/nsga3_semantic_30seeds/daytrader/seed_16/posthoc_metrics.csv": {
+      "sha256": "990dd2e529118111e26b25e75da8c06b226b34f3da5228b035daab76cb274503",
+      "bytes": 23851
+    },
+    "results/nsga3_semantic_30seeds/daytrader/seed_16/run_metadata.json": {
+      "sha256": "2fc0a8d50ff83c35e542325f9004de82f653cafb3814e469e4926cb80739324b",
+      "bytes": 1576
+    },
+    "results/nsga3_semantic_30seeds/daytrader/seed_16/selected_solution.json": {
+      "sha256": "3008719e84b146ebfdb728e6501691e9212023fbdb9133a3d49d457457a72240",
+      "bytes": 13102
+    },
+    "results/nsga3_semantic_30seeds/daytrader/seed_17/pareto_front_4d.csv": {
+      "sha256": "fae70b2ef5fb0c4ab3a87c4bb13c7187093803dd9fec4c7d8dfdf8960fb8610d",
+      "bytes": 39349
+    },
+    "results/nsga3_semantic_30seeds/daytrader/seed_17/projected_front_3d.csv": {
+      "sha256": "c580e5e0ccb8536edcf00252317f1643615421c4d9588d9ae9865bd191ae07d7",
+      "bytes": 24789
+    },
+    "results/nsga3_semantic_30seeds/daytrader/seed_17/posthoc_metrics.csv": {
+      "sha256": "72ca87ba4ce703a64aa391251d46f2dcf1c1b3811cd739f179c9f89726ff29b3",
+      "bytes": 24316
+    },
+    "results/nsga3_semantic_30seeds/daytrader/seed_17/run_metadata.json": {
+      "sha256": "86a260dda335be9f47827c70d57aedcbccbdcc0e2b7dfe8e45fc41376aa1c688",
+      "bytes": 1577
+    },
+    "results/nsga3_semantic_30seeds/daytrader/seed_17/selected_solution.json": {
+      "sha256": "f7e45a2a092c07805f92d2f72c205a78ebc13f9ab8cb51234494268d30e70dd7",
+      "bytes": 13075
+    },
+    "results/nsga3_semantic_30seeds/daytrader/seed_18/pareto_front_4d.csv": {
+      "sha256": "ab385752ef135a02ae5bc291add949988523fca57eb85ec1cfa3542ca9d49370",
+      "bytes": 39126
+    },
+    "results/nsga3_semantic_30seeds/daytrader/seed_18/projected_front_3d.csv": {
+      "sha256": "cb7c49e8372adcc9f5dbc830412f4a243fa128f08a693286017ce0133993e26f",
+      "bytes": 21299
+    },
+    "results/nsga3_semantic_30seeds/daytrader/seed_18/posthoc_metrics.csv": {
+      "sha256": "764c8b4949a83f1b9aeb1d8f3d1bc979537a842ec5b178614d46995ff6e86fc8",
+      "bytes": 23359
+    },
+    "results/nsga3_semantic_30seeds/daytrader/seed_18/run_metadata.json": {
+      "sha256": "f4eb5cdbf2b18e5acb6aa6fa216a3084363b464fc33df2e5dc97d9e693b07c72",
+      "bytes": 1577
+    },
+    "results/nsga3_semantic_30seeds/daytrader/seed_18/selected_solution.json": {
+      "sha256": "99f76918b8f02415898344ee9ef6aca6082153af92444b0299a4e5809b93f258",
+      "bytes": 13083
+    },
+    "results/nsga3_semantic_30seeds/daytrader/seed_19/pareto_front_4d.csv": {
+      "sha256": "44d1262f211e3a676120264c2383117a37214055adde8b0361567a88248c0332",
+      "bytes": 39401
+    },
+    "results/nsga3_semantic_30seeds/daytrader/seed_19/projected_front_3d.csv": {
+      "sha256": "a8592a8293e68cc78de076a7d0b27010256487aac3d784b41111bc972f9eaad7",
+      "bytes": 21760
+    },
+    "results/nsga3_semantic_30seeds/daytrader/seed_19/posthoc_metrics.csv": {
+      "sha256": "7efdee5ba35014756a33513a7545f5f3dea926d41b42e616c8597a32be57197c",
+      "bytes": 24537
+    },
+    "results/nsga3_semantic_30seeds/daytrader/seed_19/run_metadata.json": {
+      "sha256": "73612c5a968d0bc54ed9f32964692ed56d0975a66f5cd22d84c22527bbc9ad5f",
+      "bytes": 1577
+    },
+    "results/nsga3_semantic_30seeds/daytrader/seed_19/selected_solution.json": {
+      "sha256": "70d2c647ec802d11f2aa7250efaf3fcc3fe7dd48c92838ab811d2ec1b0741c69",
+      "bytes": 13104
+    },
+    "results/nsga3_semantic_30seeds/daytrader/seed_20/pareto_front_4d.csv": {
+      "sha256": "18d0bf577e9f1c3a5d672445edf20805b0678a63296fad2c2ca2ad8c2eb33a93",
+      "bytes": 39278
+    },
+    "results/nsga3_semantic_30seeds/daytrader/seed_20/projected_front_3d.csv": {
+      "sha256": "e0745540ebc93bb7af536b34a22dc09c8befbc5e576a8d0dd6bcf902653e0325",
+      "bytes": 20914
+    },
+    "results/nsga3_semantic_30seeds/daytrader/seed_20/posthoc_metrics.csv": {
+      "sha256": "d04c7a443ecc66a390bfb717ef1cdc065d2170263af200a7040e96ec165cc1b9",
+      "bytes": 24337
+    },
+    "results/nsga3_semantic_30seeds/daytrader/seed_20/run_metadata.json": {
+      "sha256": "88e248af140ec16747699b6d2882e91e91b76b7a0db510c4429c4feffd4d9a99",
+      "bytes": 1574
+    },
+    "results/nsga3_semantic_30seeds/daytrader/seed_20/selected_solution.json": {
+      "sha256": "eee7f40d6fcdc6f65926d0da1090703bdff103da9a267e6ff8c00663f3cfa949",
+      "bytes": 13117
+    },
+    "results/nsga3_semantic_30seeds/daytrader/seed_21/pareto_front_4d.csv": {
+      "sha256": "7e243f94dfbe4ee06cfd70452b33186b1b26918208132bad3cda94dd732487c1",
+      "bytes": 37623
+    },
+    "results/nsga3_semantic_30seeds/daytrader/seed_21/projected_front_3d.csv": {
+      "sha256": "a6c933550566492c192d637f9bdcb077ecb3d6d862765947a4b39f7896b463bc",
+      "bytes": 25507
+    },
+    "results/nsga3_semantic_30seeds/daytrader/seed_21/posthoc_metrics.csv": {
+      "sha256": "7540a76dd5cc61d6e51d06808766d1972c6c5ec6008c66faa3d5a403db61f058",
+      "bytes": 21558
+    },
+    "results/nsga3_semantic_30seeds/daytrader/seed_21/run_metadata.json": {
+      "sha256": "a0b38116b8ee07eec9394493fe662a5732038c4af1f2729b2bf204f1df4cd4bb",
+      "bytes": 1575
+    },
+    "results/nsga3_semantic_30seeds/daytrader/seed_21/selected_solution.json": {
+      "sha256": "f7ae844ea2810a9c30d3166d85d7b1d73d476443e72559bb15eb96efdeb75e8e",
+      "bytes": 13067
+    },
+    "results/nsga3_semantic_30seeds/daytrader/seed_22/pareto_front_4d.csv": {
+      "sha256": "1e31bbcb063260a8479efc52a6dde10f75b300c33d9ce3ffc246da02f62dcfd6",
+      "bytes": 39143
+    },
+    "results/nsga3_semantic_30seeds/daytrader/seed_22/projected_front_3d.csv": {
+      "sha256": "5a18b0c525f5c5e562575c2f0c56860599f7e9471900db9a61bc6f2eac4df58f",
+      "bytes": 22833
+    },
+    "results/nsga3_semantic_30seeds/daytrader/seed_22/posthoc_metrics.csv": {
+      "sha256": "7d78d57086bf3d8a1585c39a874bb12fdc7bd7bf98d4f97e87ac92be9fb24dde",
+      "bytes": 23592
+    },
+    "results/nsga3_semantic_30seeds/daytrader/seed_22/run_metadata.json": {
+      "sha256": "d6b7df6af9ce322b1c5721f4c6b3e70681a61e1eea93cb873585e769484812e5",
+      "bytes": 1576
+    },
+    "results/nsga3_semantic_30seeds/daytrader/seed_22/selected_solution.json": {
+      "sha256": "6414ed42cceaa7629a9e4910a3236baafb9ba6231724beea01314e3858e6fac0",
+      "bytes": 13078
+    },
+    "results/nsga3_semantic_30seeds/daytrader/seed_23/pareto_front_4d.csv": {
+      "sha256": "88389a54bfa009b680c2d99e35ee2cf4d269eb5503a206ba2ae966ff0724214d",
+      "bytes": 39256
+    },
+    "results/nsga3_semantic_30seeds/daytrader/seed_23/projected_front_3d.csv": {
+      "sha256": "c0dc53a7a576321ae753569b9f93f8eea91222d7a7145522a54544c52cb6dccc",
+      "bytes": 25546
+    },
+    "results/nsga3_semantic_30seeds/daytrader/seed_23/posthoc_metrics.csv": {
+      "sha256": "1cf55033aed38cf8f59a6e4598e0270cf2501b27ac6e7ad5343e912e688b5e0b",
+      "bytes": 23276
+    },
+    "results/nsga3_semantic_30seeds/daytrader/seed_23/run_metadata.json": {
+      "sha256": "46be8358c5a16b5d0ddcdcbf8952c4a94db22c7a1275d3dac53d67d9c1ad3bba",
+      "bytes": 1574
+    },
+    "results/nsga3_semantic_30seeds/daytrader/seed_23/selected_solution.json": {
+      "sha256": "eca33dd3aa480aa166cf93649a5a6de1f61ca89ad2ea1b5e6be767787fbac9a3",
+      "bytes": 13079
+    },
+    "results/nsga3_semantic_30seeds/daytrader/seed_24/pareto_front_4d.csv": {
+      "sha256": "3b2569ea7772b7532f7771036a79cb3460f849a4db61889df0af052e73002e83",
+      "bytes": 39242
+    },
+    "results/nsga3_semantic_30seeds/daytrader/seed_24/projected_front_3d.csv": {
+      "sha256": "a9eb805c62913c809029389776bf03be8bb439b77ae2e2c23ddaf534d881542f",
+      "bytes": 20196
+    },
+    "results/nsga3_semantic_30seeds/daytrader/seed_24/posthoc_metrics.csv": {
+      "sha256": "4c74fb1abaa0c20a9809c66f23de10e03dfd6181d14ffad5dc5a4e8d2288e029",
+      "bytes": 24669
+    },
+    "results/nsga3_semantic_30seeds/daytrader/seed_24/run_metadata.json": {
+      "sha256": "56e08e97f01c055581b4bea8a3b75536791709ef4453001654c196ba3d03c6bd",
+      "bytes": 1576
+    },
+    "results/nsga3_semantic_30seeds/daytrader/seed_24/selected_solution.json": {
+      "sha256": "71fe166887681163a34444ee301f55b8f2777545d2803dea5bc949ab77b1558e",
+      "bytes": 13110
+    },
+    "results/nsga3_semantic_30seeds/daytrader/seed_25/pareto_front_4d.csv": {
+      "sha256": "7c48ce56cbbb2ede9ec7463a4a1b55bca650c62623fc7c518cd68e3f2119fb12",
+      "bytes": 38740
+    },
+    "results/nsga3_semantic_30seeds/daytrader/seed_25/projected_front_3d.csv": {
+      "sha256": "e455a9983a3dfa508490b8053c00e8ca239059c7927bcf5e07ab157db2660787",
+      "bytes": 24745
+    },
+    "results/nsga3_semantic_30seeds/daytrader/seed_25/posthoc_metrics.csv": {
+      "sha256": "7faefe3f5fc5004fe084dd515cb76f0c3903de03c50332dd06fc5bd0d0b2d6a1",
+      "bytes": 23752
+    },
+    "results/nsga3_semantic_30seeds/daytrader/seed_25/run_metadata.json": {
+      "sha256": "2e75bc6fc85e9143a96f71144576d33eb5fa687b71717029b3a0729d78c8abe2",
+      "bytes": 1575
+    },
+    "results/nsga3_semantic_30seeds/daytrader/seed_25/selected_solution.json": {
+      "sha256": "be32578f7e42340c933ecbe2b5f3bd8465b5020899bafecad6c812a97b9ec7b8",
+      "bytes": 13151
+    },
+    "results/nsga3_semantic_30seeds/daytrader/seed_26/pareto_front_4d.csv": {
+      "sha256": "af1c69cd78c1757cf210c209f7b6020af4e8f1925261302aaa77648045465dd9",
+      "bytes": 39235
+    },
+    "results/nsga3_semantic_30seeds/daytrader/seed_26/projected_front_3d.csv": {
+      "sha256": "2b67d79d27f66d524263aeade5e19564ab04e6156bae93d288e0b72ff1478f26",
+      "bytes": 25184
+    },
+    "results/nsga3_semantic_30seeds/daytrader/seed_26/posthoc_metrics.csv": {
+      "sha256": "2ac880dc58bfc35b35b19b944c446ea5ba3acf5c55c2976224cee75187c7578a",
+      "bytes": 25083
+    },
+    "results/nsga3_semantic_30seeds/daytrader/seed_26/run_metadata.json": {
+      "sha256": "7d1d749600b120ee35baf207868076663bce8cda92db5a529fcbf103744445fe",
+      "bytes": 1574
+    },
+    "results/nsga3_semantic_30seeds/daytrader/seed_26/selected_solution.json": {
+      "sha256": "e5f6e1a64d2425e2839138a6f8d7304a3d4dad1d09feeef40471078ad0837bcf",
+      "bytes": 13145
+    },
+    "results/nsga3_semantic_30seeds/daytrader/seed_27/pareto_front_4d.csv": {
+      "sha256": "7dfeb3f2fbd8ba73ca54856dfdf24fe32a0d4dda2d03b736dc3d96b8fd1d3685",
+      "bytes": 39231
+    },
+    "results/nsga3_semantic_30seeds/daytrader/seed_27/projected_front_3d.csv": {
+      "sha256": "31c25246cd7ef2e09968622b93ea2098affd29e847448df6b18ed334344da82b",
+      "bytes": 23254
+    },
+    "results/nsga3_semantic_30seeds/daytrader/seed_27/posthoc_metrics.csv": {
+      "sha256": "e8c74f6d112cacbf235d428d1e3407fa0c9c30a7036dccedab21c1a5b2b3de08",
+      "bytes": 25095
+    },
+    "results/nsga3_semantic_30seeds/daytrader/seed_27/run_metadata.json": {
+      "sha256": "b8edcb8452b3b3fcf18361cbafc8cbb998af6c51475c2f890c491b19ac4fb77a",
+      "bytes": 1576
+    },
+    "results/nsga3_semantic_30seeds/daytrader/seed_27/selected_solution.json": {
+      "sha256": "280a37fc7eb1b654484ee2a01adca21f95fce1830746fcf36b4ca2d8312f1935",
+      "bytes": 13100
+    },
+    "results/nsga3_semantic_30seeds/daytrader/seed_28/pareto_front_4d.csv": {
+      "sha256": "368c6210eafa665020a50f74781cb01cb610919d12314e980fb984e8b9a73f89",
+      "bytes": 39304
+    },
+    "results/nsga3_semantic_30seeds/daytrader/seed_28/projected_front_3d.csv": {
+      "sha256": "07bbfead7c4bf5bb12cd877976b0a5c68c807830d6e3fddf7b9e5aad06a10856",
+      "bytes": 25162
+    },
+    "results/nsga3_semantic_30seeds/daytrader/seed_28/posthoc_metrics.csv": {
+      "sha256": "ce131a2b1ed9cce0dfd766edc9f231b2701f991ed4b478225a3bb7504c6c5c24",
+      "bytes": 23325
+    },
+    "results/nsga3_semantic_30seeds/daytrader/seed_28/run_metadata.json": {
+      "sha256": "5d8ffbdfa70786b07a950ebe7d4faca7f1a389c72351b011be6b12c9df1254e2",
+      "bytes": 1576
+    },
+    "results/nsga3_semantic_30seeds/daytrader/seed_28/selected_solution.json": {
+      "sha256": "1f2da3bcf4a31ef374670433499e30dc199548b7e3de60a5a1016be49638a7eb",
+      "bytes": 13193
+    },
+    "results/nsga3_semantic_30seeds/daytrader/seed_29/pareto_front_4d.csv": {
+      "sha256": "d74019e1b8ec828dcfbf4f790d22c845e7b342f7c77f4dc40a2c1871a27abfb4",
+      "bytes": 39159
+    },
+    "results/nsga3_semantic_30seeds/daytrader/seed_29/projected_front_3d.csv": {
+      "sha256": "274e96a4d4fd11348ad404a64c7fad1c3fffe1b90c571f0ef60405c2a880b13b",
+      "bytes": 21658
+    },
+    "results/nsga3_semantic_30seeds/daytrader/seed_29/posthoc_metrics.csv": {
+      "sha256": "0b03a0a653f81dd339bf58f02adb4dd31fa5151651c57651bef21352543982ba",
+      "bytes": 23869
+    },
+    "results/nsga3_semantic_30seeds/daytrader/seed_29/run_metadata.json": {
+      "sha256": "73f25f9e8dee7932b51647ce3416bc1246a3e7894284764f700ead08a78aa64c",
+      "bytes": 1575
+    },
+    "results/nsga3_semantic_30seeds/daytrader/seed_29/selected_solution.json": {
+      "sha256": "89e2ab33c321d2f5d11cd13b705e5019bf27970e15d1f6cc2347ef9026a4353b",
+      "bytes": 13090
+    },
+    "data/extracted/xerces-j/class_nodes.csv": {
+      "sha256": "05f132edcc6b9b1ceaa36e63abcd0707d9b4d000b5e168111a036fea315927f2",
+      "bytes": 176234
+    },
+    "data/extracted/xerces-j/structural_dependencies.csv": {
+      "sha256": "5e9a30af0b89d61a4aa4d639d9f379f7a50408706b6efad07c9fa028976dd09c",
+      "bytes": 6715253
+    },
+    "data/semantic_graphs/declaration_method_body/xerces/semantic_edges.csv": {
+      "sha256": "a2951cc151506040f87e33abfa7e5a306e55ac2e85f36c5d8c7d7afa5fe9ee47",
+      "bytes": 194657
+    },
+    "results/stage1/subjects/xerces-j/seed_robustness/ssa_effect_ari.csv": {
+      "sha256": "0c3c91079f6fc7d473399158610bac4fd2d065df7d375646f6a3d0571ded5066",
+      "bytes": 664
+    },
+    "results/stage1/subjects/xerces-j/seed_robustness/seed_noise_ari.csv": {
+      "sha256": "45e38eb4c32a1330722bc86ccca32cacadde78f8494e33779ab549717fa6356a",
+      "bytes": 10351
+    },
+    "results/stage1/subjects/xerces-j/seed_robustness/robustness_summary.csv": {
+      "sha256": "0bffa07de766c93464a5f685359e82a10765107bfac190572b8e3a2461e8d96f",
+      "bytes": 1149
+    },
+    "results/stage1/subjects/xerces-j/seed_robustness/robustness_metadata.yml": {
+      "sha256": "bf379c6fab1db05a8f5ad7c52e15fc04df85c7a43e431c647d94aea2bce858ee",
+      "bytes": 793
+    },
+    "results/stage1/subjects/xerces-j/leiden_baseline/raw_reference_leiden/clustering/stage1_clusters.csv": {
+      "sha256": "d2478f556ca973c25a950bf5341f8a3585e41271cdb4533553da3f181f1d730b",
+      "bytes": 78413
+    },
+    "results/stage1/subjects/xerces-j/leiden_baseline/raw_reference_leiden/metrics/stage1_metrics.csv": {
+      "sha256": "014e5ace715ed2a26ef45b4f021c96eb8b83b57c5b9d54bbc921679988fa9cf2",
+      "bytes": 344
+    },
+    "results/stage1/subjects/xerces-j/leiden_baseline/ssa_selected_leiden/clustering/stage1_clusters.csv": {
+      "sha256": "36f2186f7064ab751b476ac503ce2ada7c35d6e941ffbf98af41f4edfcbe6035",
+      "bytes": 78379
+    },
+    "results/stage1/subjects/xerces-j/leiden_baseline/ssa_selected_leiden/metrics/stage1_metrics.csv": {
+      "sha256": "740110ba08d3d502e70bf8a4a98641eae6fd5d3b45fcbf331e298c2c0f77f720",
+      "bytes": 342
+    },
+    "results/stage3/subjects/xerces-j/declaration_method_body/validation/seed_00/pareto_front_4d.csv": {
+      "sha256": "a663f7b82ca3b7eea2344637c99f9164601827a13e34be0b27e3d348250628e0",
+      "bytes": 352170
+    },
+    "results/stage3/subjects/xerces-j/declaration_method_body/validation/seed_00/projected_front_3d.csv": {
+      "sha256": "243c328da03faf35d44a470a0996bc7a82e5802e681bf55886ca578caa3c0a92",
+      "bytes": 317009
+    },
+    "results/stage3/subjects/xerces-j/declaration_method_body/validation/seed_00/posthoc_metrics.csv": {
+      "sha256": "e9fc275efda443d1701797faa2c6c3ec2dc81ddc34675daeb5cda66f975c4aa9",
+      "bytes": 93525
+    },
+    "results/stage3/subjects/xerces-j/declaration_method_body/validation/seed_00/run_metadata.json": {
+      "sha256": "583b9e6cc121b9aaca815956ac6055e79c1cee31d711c6eb0b9e7c67a5e4b2c5",
+      "bytes": 5952
+    },
+    "results/stage3/subjects/xerces-j/declaration_method_body/validation/seed_00/selected_solution.json": {
+      "sha256": "c755b3e326de2488d416a12f39515f86b4a1bf8038ba501395b579c2154f484e",
+      "bytes": 873179
+    },
+    "results/stage3/subjects/xerces-j/declaration_method_body/formal/seed_01/pareto_front_4d.csv": {
+      "sha256": "10cc93d802099197eaf25e0a2bac2c970c2301b5415fb950fd74aafa48a057b7",
+      "bytes": 353707
+    },
+    "results/stage3/subjects/xerces-j/declaration_method_body/formal/seed_01/projected_front_3d.csv": {
+      "sha256": "48ed8e84421cf976b4d85d86d15634bd7a5d2d076a31220d483a8456f9076aa0",
+      "bytes": 292333
+    },
+    "results/stage3/subjects/xerces-j/declaration_method_body/formal/seed_01/posthoc_metrics.csv": {
+      "sha256": "8925e4222d37d38b9af66c2082046966bdd93328793b0a8f2342438e3e7f811c",
+      "bytes": 94441
+    },
+    "results/stage3/subjects/xerces-j/declaration_method_body/formal/seed_01/run_metadata.json": {
+      "sha256": "4ce94bc52fe8e550cbe5dd34832a83ec06c7db07f4a0a5badc25aaf41782b69c",
+      "bytes": 5949
+    },
+    "results/stage3/subjects/xerces-j/declaration_method_body/formal/seed_01/selected_solution.json": {
+      "sha256": "dbfbb0d111ceb622cae5a9b641721b051bad34a57ca28983c77c95b38dae4c84",
+      "bytes": 873231
+    },
+    "results/stage3/subjects/xerces-j/declaration_method_body/formal/seed_02/pareto_front_4d.csv": {
+      "sha256": "0fc317d9cf799b57854e32a2f97a02e056902fa7cb0cd1ee80fbb7dd58fca0fd",
+      "bytes": 348851
+    },
+    "results/stage3/subjects/xerces-j/declaration_method_body/formal/seed_02/projected_front_3d.csv": {
+      "sha256": "3440ecabdbb91e57250542f74ccdcb69640b80a8583252f8d6a897b00d3ca193",
+      "bytes": 299853
+    },
+    "results/stage3/subjects/xerces-j/declaration_method_body/formal/seed_02/posthoc_metrics.csv": {
+      "sha256": "6a2b020542f51bb354bd342067ebbef1b211f30e3cca55c461ec7ba2d60d33ac",
+      "bytes": 92246
+    },
+    "results/stage3/subjects/xerces-j/declaration_method_body/formal/seed_02/run_metadata.json": {
+      "sha256": "ef81fe587cd8311330091553a5ddf3d1c4f5cc0474ccc78bccc69e8d071e17ac",
+      "bytes": 5948
+    },
+    "results/stage3/subjects/xerces-j/declaration_method_body/formal/seed_02/selected_solution.json": {
+      "sha256": "50e42b9132907c9d14201a07de4a91c09d7af54a83ca551b3db968dae5b9d7a0",
+      "bytes": 873248
+    },
+    "results/stage3/subjects/xerces-j/declaration_method_body/formal/seed_03/pareto_front_4d.csv": {
+      "sha256": "0e53488cec55f90749d2ddb75858900178a406215a90d24cdf017bbfe2a1afe1",
+      "bytes": 351368
+    },
+    "results/stage3/subjects/xerces-j/declaration_method_body/formal/seed_03/projected_front_3d.csv": {
+      "sha256": "e208478949f21c0965a45b725b2c15e42510a4c117ff9cb4215d51fe1845937e",
+      "bytes": 278197
+    },
+    "results/stage3/subjects/xerces-j/declaration_method_body/formal/seed_03/posthoc_metrics.csv": {
+      "sha256": "5425c66cbb0ce77b15eb41db2dccc5ab1af415c8cd4fb70360ddea9b465d6661",
+      "bytes": 93572
+    },
+    "results/stage3/subjects/xerces-j/declaration_method_body/formal/seed_03/run_metadata.json": {
+      "sha256": "b4e4fb6da79f52f7e20566c4d670f25cd61e63b28f3eca59fc31a91de005e6f1",
+      "bytes": 5947
+    },
+    "results/stage3/subjects/xerces-j/declaration_method_body/formal/seed_03/selected_solution.json": {
+      "sha256": "fc40eb0f677264d39e1254eff1980ad28f254e4ded8d9380736f6b37e753f40d",
+      "bytes": 873219
+    },
+    "results/stage3/subjects/xerces-j/declaration_method_body/formal/seed_04/pareto_front_4d.csv": {
+      "sha256": "b6e6d0f01c71d09aa20a5c48f589066fb954309838f9fcc61b0ef9f00a31350d",
+      "bytes": 353343
+    },
+    "results/stage3/subjects/xerces-j/declaration_method_body/formal/seed_04/projected_front_3d.csv": {
+      "sha256": "f98513c9cbe16e57f36c279db87e14ffe5ca98218e0b25d2664fd853019b3814",
+      "bytes": 302773
+    },
+    "results/stage3/subjects/xerces-j/declaration_method_body/formal/seed_04/posthoc_metrics.csv": {
+      "sha256": "a99ad7351f041fcc18dc7fb0c1928f03d41d69b384a029edb2a4453409721af4",
+      "bytes": 94255
+    },
+    "results/stage3/subjects/xerces-j/declaration_method_body/formal/seed_04/run_metadata.json": {
+      "sha256": "ad455d03908c0dd36320dea6650b51d1af112fd2156764e09fda1376c46cc6de",
+      "bytes": 5948
+    },
+    "results/stage3/subjects/xerces-j/declaration_method_body/formal/seed_04/selected_solution.json": {
+      "sha256": "cefd61a9f76c1996a86bcb75df206145b5aa4363291f57cf28990bde7d1afadc",
+      "bytes": 873226
+    },
+    "results/stage3/subjects/xerces-j/declaration_method_body/formal/seed_05/pareto_front_4d.csv": {
+      "sha256": "8839e8f266838f50f94b05b62f2ce232561d387dc59a19876208f998241d4529",
+      "bytes": 353514
+    },
+    "results/stage3/subjects/xerces-j/declaration_method_body/formal/seed_05/projected_front_3d.csv": {
+      "sha256": "fd7902cc5cc60f6ac9f3567cf569658d78f6f8f9d3e2a68dceb49ee5b2e4e6b0",
+      "bytes": 275943
+    },
+    "results/stage3/subjects/xerces-j/declaration_method_body/formal/seed_05/posthoc_metrics.csv": {
+      "sha256": "f3a908ad6e5eaea99554d723524c82a8f9996e22f0d043c812513fc8f4453fc6",
+      "bytes": 93808
+    },
+    "results/stage3/subjects/xerces-j/declaration_method_body/formal/seed_05/run_metadata.json": {
+      "sha256": "ad0f41c7fae836a8fde5bc23f786c7471128b3b9787647844d736415527c8400",
+      "bytes": 5946
+    },
+    "results/stage3/subjects/xerces-j/declaration_method_body/formal/seed_05/selected_solution.json": {
+      "sha256": "83124ee63a1be38cbc48fa70c8ef9dfefbad630851557dd76d1bd84e18eb1f67",
+      "bytes": 873185
+    },
+    "results/stage3/subjects/xerces-j/declaration_method_body/formal/seed_06/pareto_front_4d.csv": {
+      "sha256": "aaf478a541b1466baedb2dfa1c7e9ea2e23480512cc4f3ac90a615f2bd7bc44f",
+      "bytes": 350841
+    },
+    "results/stage3/subjects/xerces-j/declaration_method_body/formal/seed_06/projected_front_3d.csv": {
+      "sha256": "efa53bd17627c1a5928462134f00b4d161f29d8b6e081232a381af9456880cad",
+      "bytes": 253473
+    },
+    "results/stage3/subjects/xerces-j/declaration_method_body/formal/seed_06/posthoc_metrics.csv": {
+      "sha256": "d6369aa5fbdcb030ca94e6b9e0064aaa0b1073b6270f7e88fd0c7d10984c4aec",
+      "bytes": 94283
+    },
+    "results/stage3/subjects/xerces-j/declaration_method_body/formal/seed_06/run_metadata.json": {
+      "sha256": "1c321de35eb7175ebd5985e64a10ce22b0c959940857abe6ce49688f176e25c6",
+      "bytes": 5947
+    },
+    "results/stage3/subjects/xerces-j/declaration_method_body/formal/seed_06/selected_solution.json": {
+      "sha256": "ba01edd17eb700f6d54c92c920a97547376ff11fc8d9720b464b7d8dcffc4e3d",
+      "bytes": 873225
+    },
+    "results/stage3/subjects/xerces-j/declaration_method_body/formal/seed_07/pareto_front_4d.csv": {
+      "sha256": "482fec3dd49d67c6618467e53f4c68cdcc990e459e425c6231aee30b95f46fe1",
+      "bytes": 348372
+    },
+    "results/stage3/subjects/xerces-j/declaration_method_body/formal/seed_07/projected_front_3d.csv": {
+      "sha256": "da87e0a1e56f6f0ca55ee0dd60f28bf8b25c1273e561c1dbd2b32471f7dd25d5",
+      "bytes": 292665
+    },
+    "results/stage3/subjects/xerces-j/declaration_method_body/formal/seed_07/posthoc_metrics.csv": {
+      "sha256": "d0989bdad9733ada3e553f0f8e54d9d5ac780e85a0d65604df71fafea4f3b2f6",
+      "bytes": 91452
+    },
+    "results/stage3/subjects/xerces-j/declaration_method_body/formal/seed_07/run_metadata.json": {
+      "sha256": "5b253140a9cf465b2e20df0d36b52d41fc6e43c4d6efe9a8b1908157f0a15214",
+      "bytes": 5948
+    },
+    "results/stage3/subjects/xerces-j/declaration_method_body/formal/seed_07/selected_solution.json": {
+      "sha256": "e44a9885d200a6f0e264c2c885fc636bf3eee3c1922169e5748a753211fc9657",
+      "bytes": 873195
+    },
+    "results/stage3/subjects/xerces-j/declaration_method_body/formal/seed_08/pareto_front_4d.csv": {
+      "sha256": "c35205da27d4980f24f6ecd5274e03100a44b219cd68473fac4caadac0918e33",
+      "bytes": 354964
+    },
+    "results/stage3/subjects/xerces-j/declaration_method_body/formal/seed_08/projected_front_3d.csv": {
+      "sha256": "13f0c8d1e0333643316f8996b5944cfc3abdc289fe6d497685d63478899c76d7",
+      "bytes": 283407
+    },
+    "results/stage3/subjects/xerces-j/declaration_method_body/formal/seed_08/posthoc_metrics.csv": {
+      "sha256": "5ae90299e2748222f5db626e814074689d97ba744a6ffb98a6fb5515ac487adc",
+      "bytes": 94433
+    },
+    "results/stage3/subjects/xerces-j/declaration_method_body/formal/seed_08/run_metadata.json": {
+      "sha256": "487fe5ba3be143046579aac748fb3350a781f317c50fc7303c2e5966650d5e29",
+      "bytes": 5948
+    },
+    "results/stage3/subjects/xerces-j/declaration_method_body/formal/seed_08/selected_solution.json": {
+      "sha256": "088c6ded35fa5003b9f42b4683450bac38a538f93c7e0f7979e80b68eab4165f",
+      "bytes": 873216
+    },
+    "results/stage3/subjects/xerces-j/declaration_method_body/formal/seed_09/pareto_front_4d.csv": {
+      "sha256": "9a9d37594f7d8da7322a42fd0ccd253a1ada1bdebdfd3adf9cb7ac6ceecefbba",
+      "bytes": 348058
+    },
+    "results/stage3/subjects/xerces-j/declaration_method_body/formal/seed_09/projected_front_3d.csv": {
+      "sha256": "689e62c16e843402ec61ec30df616e420de3836a701106bea0b7246674ab3cad",
+      "bytes": 292156
+    },
+    "results/stage3/subjects/xerces-j/declaration_method_body/formal/seed_09/posthoc_metrics.csv": {
+      "sha256": "b5a1aca5ee1e15dcf1bc6f40e5491918efafeb39950dc7471610f44717e59942",
+      "bytes": 93240
+    },
+    "results/stage3/subjects/xerces-j/declaration_method_body/formal/seed_09/run_metadata.json": {
+      "sha256": "73deffc611525ea4d5081542e686ade3d1fe5f2cf1384e75c4248e3a15d6d507",
+      "bytes": 5946
+    },
+    "results/stage3/subjects/xerces-j/declaration_method_body/formal/seed_09/selected_solution.json": {
+      "sha256": "8fc8bbd24b061354f22439dd77c08b3293f2444a2890e0a150ef3d4fce17ef16",
+      "bytes": 873178
+    },
+    "results/stage3/subjects/xerces-j/declaration_method_body/formal/seed_10/pareto_front_4d.csv": {
+      "sha256": "1264f61be177b25ff9d8a0d9a245dbae006f521c7a3ccfcbff34a2f09355292f",
+      "bytes": 351192
+    },
+    "results/stage3/subjects/xerces-j/declaration_method_body/formal/seed_10/projected_front_3d.csv": {
+      "sha256": "88eb57d665af6d440359a5fcd35030019158d0a63ee1f7ba075abcc82685fe0c",
+      "bytes": 318987
+    },
+    "results/stage3/subjects/xerces-j/declaration_method_body/formal/seed_10/posthoc_metrics.csv": {
+      "sha256": "0bbea4d268d9b6b5e20074b058c2ad2fa62f9c1216e69697d24706f7c46ed8db",
+      "bytes": 93406
+    },
+    "results/stage3/subjects/xerces-j/declaration_method_body/formal/seed_10/run_metadata.json": {
+      "sha256": "f5d4cc08f79d80656073d5342e74bfd01ee459a4222d0461cd98a9871043c336",
+      "bytes": 5949
+    },
+    "results/stage3/subjects/xerces-j/declaration_method_body/formal/seed_10/selected_solution.json": {
+      "sha256": "486a4c608c5fd1d13b4e5cd5a26bc155c6f193d5eb35416a6f69246d4aeecde0",
+      "bytes": 874058
+    },
+    "results/stage3/subjects/xerces-j/declaration_method_body/formal/seed_11/pareto_front_4d.csv": {
+      "sha256": "9738d3fb178a65466f226abc4e1a4d1bf4d55632269b5d5c36e5c565d5a85b0c",
+      "bytes": 352371
+    },
+    "results/stage3/subjects/xerces-j/declaration_method_body/formal/seed_11/projected_front_3d.csv": {
+      "sha256": "c2f6f5231a7116d8418c98146831f1ab71410043083bc58057992ff7ce5c0393",
+      "bytes": 292754
+    },
+    "results/stage3/subjects/xerces-j/declaration_method_body/formal/seed_11/posthoc_metrics.csv": {
+      "sha256": "de28211c5717b955d3556e532ce8a628c1b9c220cfaa402afe64e5b6af0bfa2b",
+      "bytes": 94363
+    },
+    "results/stage3/subjects/xerces-j/declaration_method_body/formal/seed_11/run_metadata.json": {
+      "sha256": "a69be273388e5d763b392407636af9888a93e41f4826e51e267a30b75490ce7b",
+      "bytes": 5948
+    },
+    "results/stage3/subjects/xerces-j/declaration_method_body/formal/seed_11/selected_solution.json": {
+      "sha256": "ba55fa174e333d843c083831fcf5bf028d8a7130b1f7b18c12d6541dbe61a006",
+      "bytes": 874017
+    },
+    "results/stage3/subjects/xerces-j/declaration_method_body/formal/seed_12/pareto_front_4d.csv": {
+      "sha256": "ae0aa0a6c8c9f17df815adebf15406698bec99b5aa514f3ed3babd95bd1bdf53",
+      "bytes": 352275
+    },
+    "results/stage3/subjects/xerces-j/declaration_method_body/formal/seed_12/projected_front_3d.csv": {
+      "sha256": "04821259f02aa2fdae6463db814d1e1b7b180b811e9fdded47c6117e01989439",
+      "bytes": 309358
+    },
+    "results/stage3/subjects/xerces-j/declaration_method_body/formal/seed_12/posthoc_metrics.csv": {
+      "sha256": "31a3a2500c917d69f5dab4ae0da2e882a83bae58d0c4fdf626210cca202255de",
+      "bytes": 94767
+    },
+    "results/stage3/subjects/xerces-j/declaration_method_body/formal/seed_12/run_metadata.json": {
+      "sha256": "8b9507f9549992c4af336cc802787e1cc73701d825e2c232419999938beae26d",
+      "bytes": 5948
+    },
+    "results/stage3/subjects/xerces-j/declaration_method_body/formal/seed_12/selected_solution.json": {
+      "sha256": "98459841d4d5b32faf449a2f3714235d396347d67ea519d11e87e6ec268f4866",
+      "bytes": 874030
+    },
+    "results/stage3/subjects/xerces-j/declaration_method_body/formal/seed_13/pareto_front_4d.csv": {
+      "sha256": "552aef9baa1dabc5ff78791df532d84592b59d8db15628161d41fb786694400a",
+      "bytes": 349360
+    },
+    "results/stage3/subjects/xerces-j/declaration_method_body/formal/seed_13/projected_front_3d.csv": {
+      "sha256": "f621573b7faf33dcb90dbc8a51db1fe11567d75118ab24978a4662aba5cc299a",
+      "bytes": 296174
+    },
+    "results/stage3/subjects/xerces-j/declaration_method_body/formal/seed_13/posthoc_metrics.csv": {
+      "sha256": "a3642e4198bcae21d66819201ad0a55addd9ad75b6010ccbf0ee3c04499fce07",
+      "bytes": 93698
+    },
+    "results/stage3/subjects/xerces-j/declaration_method_body/formal/seed_13/run_metadata.json": {
+      "sha256": "ae4563895e6f4d5792cfcf30ba645e525455f8f8acacbcd892bd731340575c23",
+      "bytes": 5948
+    },
+    "results/stage3/subjects/xerces-j/declaration_method_body/formal/seed_13/selected_solution.json": {
+      "sha256": "a2fd8b9d3fa79bbc8c74d572f33341dcfd59caddb56060f5618ee7fa475b55ef",
+      "bytes": 873705
+    },
+    "results/stage3/subjects/xerces-j/declaration_method_body/formal/seed_14/pareto_front_4d.csv": {
+      "sha256": "811f30fadd90dbf5f20463d71081fc19617499019033915beb7115a7341b5fcb",
+      "bytes": 350522
+    },
+    "results/stage3/subjects/xerces-j/declaration_method_body/formal/seed_14/projected_front_3d.csv": {
+      "sha256": "6a9f5c0c4b3e6e20e3bf1ca20f9d87f0fc8d737c116f57e6b0c71fc49482d845",
+      "bytes": 301132
+    },
+    "results/stage3/subjects/xerces-j/declaration_method_body/formal/seed_14/posthoc_metrics.csv": {
+      "sha256": "c9293bf2f806b47afeba9611860e2ec69ef923cc52301b6b46c5929b7d3c918d",
+      "bytes": 93708
+    },
+    "results/stage3/subjects/xerces-j/declaration_method_body/formal/seed_14/run_metadata.json": {
+      "sha256": "dc8555106919a86f6364e82e689ef804f853503ee63dd1fc3138b9e414bc0b1a",
+      "bytes": 5950
+    },
+    "results/stage3/subjects/xerces-j/declaration_method_body/formal/seed_14/selected_solution.json": {
+      "sha256": "113db4abf5de7895926d659b278a52a987e11058b849cbd05e2bf4cebe89096c",
+      "bytes": 874064
+    },
+    "results/stage3/subjects/xerces-j/declaration_method_body/formal/seed_15/pareto_front_4d.csv": {
+      "sha256": "d8ac63b44e32d69e01375af23ef97be59dee959ac95414d820dd6f662a1b59f7",
+      "bytes": 355678
+    },
+    "results/stage3/subjects/xerces-j/declaration_method_body/formal/seed_15/projected_front_3d.csv": {
+      "sha256": "be0d3cb359c91ddacb3ad63ea31c9f05eec105ccfa636fc459b7e0ec9e3799f7",
+      "bytes": 301432
+    },
+    "results/stage3/subjects/xerces-j/declaration_method_body/formal/seed_15/posthoc_metrics.csv": {
+      "sha256": "9cb77032998051cea8564944b4210120668504300e28301cf5f03ab0d9e074d1",
+      "bytes": 94652
+    },
+    "results/stage3/subjects/xerces-j/declaration_method_body/formal/seed_15/run_metadata.json": {
+      "sha256": "c194422887568048ae96ad754d1e71315b5cf67db49c066a29f5ae967cad836b",
+      "bytes": 5948
+    },
+    "results/stage3/subjects/xerces-j/declaration_method_body/formal/seed_15/selected_solution.json": {
+      "sha256": "e379ad1ec9cf0ea2ebd9ced76a96a428968448218e9c8c4680697119cf324d73",
+      "bytes": 874002
+    },
+    "results/stage3/subjects/xerces-j/declaration_method_body/formal/seed_16/pareto_front_4d.csv": {
+      "sha256": "c51446552a4aaa7b20bfba427083577a445af2935ccba58ad08181318297d7ca",
+      "bytes": 352496
+    },
+    "results/stage3/subjects/xerces-j/declaration_method_body/formal/seed_16/projected_front_3d.csv": {
+      "sha256": "8c6f048eb8c7b349e29b785aabf4cfbea9edb3395469922ab6bbc572bb7b856e",
+      "bytes": 302916
+    },
+    "results/stage3/subjects/xerces-j/declaration_method_body/formal/seed_16/posthoc_metrics.csv": {
+      "sha256": "beb1d6c9ee22b8578688ee1ec45d977e57e8f3f41786607177851586ebd8daa5",
+      "bytes": 94684
+    },
+    "results/stage3/subjects/xerces-j/declaration_method_body/formal/seed_16/run_metadata.json": {
+      "sha256": "f17e3b3b61729413792026b32fd0a48a72dbf709681f242ba5e95af4ce7838cc",
+      "bytes": 5946
+    },
+    "results/stage3/subjects/xerces-j/declaration_method_body/formal/seed_16/selected_solution.json": {
+      "sha256": "7834047b3f81353f3e3f97d26dc59639b2ef1471cd946828c4ee5cb982d2ce30",
+      "bytes": 874058
+    },
+    "results/stage3/subjects/xerces-j/declaration_method_body/formal/seed_17/pareto_front_4d.csv": {
+      "sha256": "1b28b98d62f0d6f6a3739329f178e3446e6d31ed0be48bf4d5e28080326f9981",
+      "bytes": 351060
+    },
+    "results/stage3/subjects/xerces-j/declaration_method_body/formal/seed_17/projected_front_3d.csv": {
+      "sha256": "8101765a70c6deaa55ce0c487134b820758dee99575f4fca243045712bf5e40d",
+      "bytes": 308824
+    },
+    "results/stage3/subjects/xerces-j/declaration_method_body/formal/seed_17/posthoc_metrics.csv": {
+      "sha256": "66fbdecb1e16095fae9bbb0c38659ce72e6c5865155403a177dbfce68f34f326",
+      "bytes": 94407
+    },
+    "results/stage3/subjects/xerces-j/declaration_method_body/formal/seed_17/run_metadata.json": {
+      "sha256": "6590e551d16e208c8103c930db9106cc5e5017bc1adb80d5415d56d89aa457f6",
+      "bytes": 5947
+    },
+    "results/stage3/subjects/xerces-j/declaration_method_body/formal/seed_17/selected_solution.json": {
+      "sha256": "79ccf9d727f29b9ac8fc264c3220741a11852e0c486ac49c30b400e80a6ae0f3",
+      "bytes": 874017
+    },
+    "results/stage3/subjects/xerces-j/declaration_method_body/formal/seed_18/pareto_front_4d.csv": {
+      "sha256": "76595147e2d69f13380eefc80cb840af5391b90239961899942453fced773836",
+      "bytes": 349731
+    },
+    "results/stage3/subjects/xerces-j/declaration_method_body/formal/seed_18/projected_front_3d.csv": {
+      "sha256": "a21ff172be3f3d0be47b4bb4b204c8fe2402eca3f3fda1d75b3e2f7929a087e6",
+      "bytes": 287468
+    },
+    "results/stage3/subjects/xerces-j/declaration_method_body/formal/seed_18/posthoc_metrics.csv": {
+      "sha256": "42d547748d96722e6611dc63b65a23b6cf8d1eb44b1e425194381a06e138e871",
+      "bytes": 93659
+    },
+    "results/stage3/subjects/xerces-j/declaration_method_body/formal/seed_18/run_metadata.json": {
+      "sha256": "9d9fb42bfabd7b1d0f69843b41eb9e9097fab9e13d246aa8c23dfc5c0c4701b0",
+      "bytes": 5951
+    },
+    "results/stage3/subjects/xerces-j/declaration_method_body/formal/seed_18/selected_solution.json": {
+      "sha256": "808a244ba4d01d1d84e519c0243455773e4f26034dac95d79d89a895933e9d90",
+      "bytes": 874017
+    },
+    "results/stage3/subjects/xerces-j/declaration_method_body/formal/seed_19/pareto_front_4d.csv": {
+      "sha256": "c997fec9cf4bf287f0eed47195d4d40c3ff26e97a592dcd341d970f07db6bef0",
+      "bytes": 351939
+    },
+    "results/stage3/subjects/xerces-j/declaration_method_body/formal/seed_19/projected_front_3d.csv": {
+      "sha256": "ddce96bd9cf8e0e906f5fc337cac093bd5065d36aa66fb670615e5fdfc97fff0",
+      "bytes": 302563
+    },
+    "results/stage3/subjects/xerces-j/declaration_method_body/formal/seed_19/posthoc_metrics.csv": {
+      "sha256": "12c313a3cfd21188b701cc20068fbaf3b7cff2a9103390b2f09cfe7fc0e5f584",
+      "bytes": 93934
+    },
+    "results/stage3/subjects/xerces-j/declaration_method_body/formal/seed_19/run_metadata.json": {
+      "sha256": "0145b2298e2a58a21e96694a105c66c583c7bb4d401688a7bef4ba88a06858e1",
+      "bytes": 5946
+    },
+    "results/stage3/subjects/xerces-j/declaration_method_body/formal/seed_19/selected_solution.json": {
+      "sha256": "ae76cbc303fccbf5a12cd053736708e8a32c811727d52a75ea292c8c4e1715cc",
+      "bytes": 873997
+    },
+    "results/stage3/subjects/xerces-j/declaration_method_body/formal/seed_20/pareto_front_4d.csv": {
+      "sha256": "f1ca125ce44af140d084830b6344db26cc4d7bc70b9f6039057de62882ee7f49",
+      "bytes": 354110
+    },
+    "results/stage3/subjects/xerces-j/declaration_method_body/formal/seed_20/projected_front_3d.csv": {
+      "sha256": "4fd36da16e8fee9a5207f6c5a67aaee844b8a8fb299c652275cef1361d2f6e07",
+      "bytes": 304066
+    },
+    "results/stage3/subjects/xerces-j/declaration_method_body/formal/seed_20/posthoc_metrics.csv": {
+      "sha256": "aed8bbce0a3fefe56a6c7e9f6a43ec1fca5bfa34ead90eddae79c52ee4dac780",
+      "bytes": 94383
+    },
+    "results/stage3/subjects/xerces-j/declaration_method_body/formal/seed_20/run_metadata.json": {
+      "sha256": "a2c3b878eea48c912c0d3cc4b7b52d92e6c83f6e1c35bc1d750711f83b1f2e95",
+      "bytes": 5951
+    },
+    "results/stage3/subjects/xerces-j/declaration_method_body/formal/seed_20/selected_solution.json": {
+      "sha256": "730ad3238b942e27bfb3cd0f52eed55a960d2b64b0531ae23e9e5acc6e37387c",
+      "bytes": 874010
+    },
+    "results/stage3/subjects/xerces-j/declaration_method_body/formal/seed_21/pareto_front_4d.csv": {
+      "sha256": "3a31ce10c995ecd86267d11896a6f433cd0a45108bad0084231547e4a295e0ff",
+      "bytes": 350903
+    },
+    "results/stage3/subjects/xerces-j/declaration_method_body/formal/seed_21/projected_front_3d.csv": {
+      "sha256": "bad025e87cd8a2299ecc0d88e40ca63c31084f7ccc9782b8ca1c0b5d7ee879e5",
+      "bytes": 287432
+    },
+    "results/stage3/subjects/xerces-j/declaration_method_body/formal/seed_21/posthoc_metrics.csv": {
+      "sha256": "00d7de13bae99f109c22cc0ea3c49c1c5dba5447d9c48ab638f336e003ef4453",
+      "bytes": 93804
+    },
+    "results/stage3/subjects/xerces-j/declaration_method_body/formal/seed_21/run_metadata.json": {
+      "sha256": "d7af5e1a7aa9762ea5c1afd28180385ed58c3cb2fcdfd5d49c4c305693d295a3",
+      "bytes": 5949
+    },
+    "results/stage3/subjects/xerces-j/declaration_method_body/formal/seed_21/selected_solution.json": {
+      "sha256": "b8e42b958729290506f2a27a5cd1b0352c6fb2c464eedfa2b66cdd1052a32695",
+      "bytes": 874041
+    },
+    "results/stage3/subjects/xerces-j/declaration_method_body/formal/seed_22/pareto_front_4d.csv": {
+      "sha256": "87c958ed60e5db05f334c4cffc024b653a17404254e057d39fe3a726d90675fc",
+      "bytes": 354116
+    },
+    "results/stage3/subjects/xerces-j/declaration_method_body/formal/seed_22/projected_front_3d.csv": {
+      "sha256": "621b9b7b2298bf1b46383fc20e47844c746a6b60c59b9b9ac7bdec996697b653",
+      "bytes": 292713
+    },
+    "results/stage3/subjects/xerces-j/declaration_method_body/formal/seed_22/posthoc_metrics.csv": {
+      "sha256": "dd3fd6e08ba6e17d62bd522b52dc1747111be06ce54d59b028255556662a109d",
+      "bytes": 94887
+    },
+    "results/stage3/subjects/xerces-j/declaration_method_body/formal/seed_22/run_metadata.json": {
+      "sha256": "c20e092b7bb329d4ea8afbbc03e541fddd520e7f0715e1fb8641a48623d96283",
+      "bytes": 5948
+    },
+    "results/stage3/subjects/xerces-j/declaration_method_body/formal/seed_22/selected_solution.json": {
+      "sha256": "5533ac25dae86519accc206d432d5a3056fb7627d7943e18047993d01f2f0aa4",
+      "bytes": 874032
+    },
+    "results/stage3/subjects/xerces-j/declaration_method_body/formal/seed_23/pareto_front_4d.csv": {
+      "sha256": "5b7537f33a1c56aeaf791dc43ffbf3387ff164ac45ae173b57dd45ef5b40c7a6",
+      "bytes": 352500
+    },
+    "results/stage3/subjects/xerces-j/declaration_method_body/formal/seed_23/projected_front_3d.csv": {
+      "sha256": "b237a9d1e4397f9eb9ade875263efcc781e41b932ba028093c086e1f4b54853f",
+      "bytes": 304962
+    },
+    "results/stage3/subjects/xerces-j/declaration_method_body/formal/seed_23/posthoc_metrics.csv": {
+      "sha256": "2d69122a7ea29768cb686c42d909785d7eea3edaa0fda1dc88d6ce775469e8cd",
+      "bytes": 94125
+    },
+    "results/stage3/subjects/xerces-j/declaration_method_body/formal/seed_23/run_metadata.json": {
+      "sha256": "798d7923367388fd0739cca3252b8fc01fe203deaaa25275c597c7f43e110232",
+      "bytes": 5950
+    },
+    "results/stage3/subjects/xerces-j/declaration_method_body/formal/seed_23/selected_solution.json": {
+      "sha256": "6f82386d409bbe65fe97184ac572c4a094d08f5f0db8e5314edc25cd540a83e6",
+      "bytes": 873695
+    },
+    "results/stage3/subjects/xerces-j/declaration_method_body/formal/seed_24/pareto_front_4d.csv": {
+      "sha256": "8a8e429f417638b1d0182837bfa00f3a5916e7f5af3c89904895748d5711dfc8",
+      "bytes": 350880
+    },
+    "results/stage3/subjects/xerces-j/declaration_method_body/formal/seed_24/projected_front_3d.csv": {
+      "sha256": "1b7feb366f20868938032fe74c4585a4b0dbe394729b460c39b43dcbdf715e26",
+      "bytes": 276412
+    },
+    "results/stage3/subjects/xerces-j/declaration_method_body/formal/seed_24/posthoc_metrics.csv": {
+      "sha256": "96e8f4726c800042fb8a84e706d593139155a78b4fc6fd7826af2dd2d7d28463",
+      "bytes": 94776
+    },
+    "results/stage3/subjects/xerces-j/declaration_method_body/formal/seed_24/run_metadata.json": {
+      "sha256": "5cce7be8ac3c43e2315e39c3645b7dbc6b7b53634fbbd4ff6e94f8898220ebb0",
+      "bytes": 5949
+    },
+    "results/stage3/subjects/xerces-j/declaration_method_body/formal/seed_24/selected_solution.json": {
+      "sha256": "566632acf9a9e5b4b1844ab07cdbf9c231869e32593c1a4211034718daef1f4f",
+      "bytes": 874007
+    },
+    "results/stage3/subjects/xerces-j/declaration_method_body/formal/seed_25/pareto_front_4d.csv": {
+      "sha256": "0a9993354acd0e47468d51958529770911bae4c7d751906b3ea93bea165a5e74",
+      "bytes": 355264
+    },
+    "results/stage3/subjects/xerces-j/declaration_method_body/formal/seed_25/projected_front_3d.csv": {
+      "sha256": "6c48ec0fda976a3de468847d61d8c3405377dad5f345237a5c8cad0457cad2b4",
+      "bytes": 294130
+    },
+    "results/stage3/subjects/xerces-j/declaration_method_body/formal/seed_25/posthoc_metrics.csv": {
+      "sha256": "c2bc43690e3b84369572fc83c26c35436a97895117f95d2aa40d166c4e262bd6",
+      "bytes": 94883
+    },
+    "results/stage3/subjects/xerces-j/declaration_method_body/formal/seed_25/run_metadata.json": {
+      "sha256": "a071bef23d1c9a418b8b4441f45ea0ad8b29227337a2a97661a1915ccc5ffc3d",
+      "bytes": 5948
+    },
+    "results/stage3/subjects/xerces-j/declaration_method_body/formal/seed_25/selected_solution.json": {
+      "sha256": "542e1a1781ae0d3f8425c1a31fde7ca4d58a6f0e9cc5f7b7f0d84c489d930275",
+      "bytes": 874017
+    },
+    "results/stage3/subjects/xerces-j/declaration_method_body/formal/seed_26/pareto_front_4d.csv": {
+      "sha256": "824712d510b897bf009354133d381aea6c7b563a4c88b8b074c267993d68e590",
+      "bytes": 349685
+    },
+    "results/stage3/subjects/xerces-j/declaration_method_body/formal/seed_26/projected_front_3d.csv": {
+      "sha256": "9e3e87bbd6e8d7ecc1d1f40ca33811bcc7f97ec3114bc1101df66bddde737f0c",
+      "bytes": 299590
+    },
+    "results/stage3/subjects/xerces-j/declaration_method_body/formal/seed_26/posthoc_metrics.csv": {
+      "sha256": "c30ac787dc5e0b2ea0e6474ac49fe1dd598d9772f529bbb7f711cb66fe25dd66",
+      "bytes": 93390
+    },
+    "results/stage3/subjects/xerces-j/declaration_method_body/formal/seed_26/run_metadata.json": {
+      "sha256": "98d3d3ce051514a7d875a721404257143135c5fe9d2f2baf9738c44b32b0f176",
+      "bytes": 5950
+    },
+    "results/stage3/subjects/xerces-j/declaration_method_body/formal/seed_26/selected_solution.json": {
+      "sha256": "0a2368cc5cf452b1cc31c7080717beadc4db82e182218c3234808403768174e3",
+      "bytes": 874061
+    },
+    "results/stage3/subjects/xerces-j/declaration_method_body/formal/seed_27/pareto_front_4d.csv": {
+      "sha256": "99ef9c6fd343c7ab6c1f34ed054c3e08afae9198fd66c87178aee34358bf1d24",
+      "bytes": 353680
+    },
+    "results/stage3/subjects/xerces-j/declaration_method_body/formal/seed_27/projected_front_3d.csv": {
+      "sha256": "3915f7c3bd90296ff092474b98d4c2b33670eace0bc1d88b8c6bc7d62f5cd338",
+      "bytes": 285382
+    },
+    "results/stage3/subjects/xerces-j/declaration_method_body/formal/seed_27/posthoc_metrics.csv": {
+      "sha256": "fc13bb633e5d98b552d0c58da80a3b7ac2b7d76c13ca73f1e0717f1240e1edcc",
+      "bytes": 93880
+    },
+    "results/stage3/subjects/xerces-j/declaration_method_body/formal/seed_27/run_metadata.json": {
+      "sha256": "a07d58ddb99f99e8cc51288fd014fed1ec93693f2f40b73263794a1b6428655e",
+      "bytes": 5948
+    },
+    "results/stage3/subjects/xerces-j/declaration_method_body/formal/seed_27/selected_solution.json": {
+      "sha256": "616e2264d3bdf05c682942f4f0c29e0a2e371fa1475d3bd6f29be4da3bbc1c32",
+      "bytes": 874006
+    },
+    "results/stage3/subjects/xerces-j/declaration_method_body/formal/seed_28/pareto_front_4d.csv": {
+      "sha256": "bf32bd35db6a2ed166881a1e390b4ff9da06bf73c5db76fad6baeeabb9245809",
+      "bytes": 346446
+    },
+    "results/stage3/subjects/xerces-j/declaration_method_body/formal/seed_28/projected_front_3d.csv": {
+      "sha256": "a017b3ce3b1cf2b82d9b63d6fbe11eed444fe3ad009a07c47aadf0beaa23dfe6",
+      "bytes": 294262
+    },
+    "results/stage3/subjects/xerces-j/declaration_method_body/formal/seed_28/posthoc_metrics.csv": {
+      "sha256": "e8b2c94f0bac10b7bc68bb0aee80e929e7c7db68ba85dc2671f10c3e93ce5e34",
+      "bytes": 92586
+    },
+    "results/stage3/subjects/xerces-j/declaration_method_body/formal/seed_28/run_metadata.json": {
+      "sha256": "f7c39c0add2a286796587c51cc74a4bc41a01783ff29712b06472d76ecea0bda",
+      "bytes": 5949
+    },
+    "results/stage3/subjects/xerces-j/declaration_method_body/formal/seed_28/selected_solution.json": {
+      "sha256": "8341edaa3a82261e669e4d25304571aadc6975bbc9c255f23b82939617783a1f",
+      "bytes": 874056
+    },
+    "results/stage3/subjects/xerces-j/declaration_method_body/formal/seed_29/pareto_front_4d.csv": {
+      "sha256": "844e11362ebaeb035259474c4a8155795afb6596f08a0c0eb807b10ea7513bfe",
+      "bytes": 352044
+    },
+    "results/stage3/subjects/xerces-j/declaration_method_body/formal/seed_29/projected_front_3d.csv": {
+      "sha256": "c382219a11ae66ebd5750a012c099bac11f8805d986dd2b228ba7f3b7f93bddc",
+      "bytes": 305641
+    },
+    "results/stage3/subjects/xerces-j/declaration_method_body/formal/seed_29/posthoc_metrics.csv": {
+      "sha256": "5bbf123e3c865c432fd1db48953fa96453d7895581ab39f44a01700b8ff0681f",
+      "bytes": 94623
+    },
+    "results/stage3/subjects/xerces-j/declaration_method_body/formal/seed_29/run_metadata.json": {
+      "sha256": "e28d854c6a9c7a34daa148ef230091baf2716dfe962a0c0db7121675d8cfd924",
+      "bytes": 5951
+    },
+    "results/stage3/subjects/xerces-j/declaration_method_body/formal/seed_29/selected_solution.json": {
+      "sha256": "365609b63c9a00f09b25a02cecf8a4ca09477d8e9822a8b2b9a3afb66340784f",
+      "bytes": 874049
+    },
+    "results/nsga3_semantic_30seeds/xerces/seed_00/pareto_front_4d.csv": {
+      "sha256": "39850bf78884beaa1746430414c4caf5d8948d67525171fab44d8b3ebe4a022f",
+      "bytes": 299720
+    },
+    "results/nsga3_semantic_30seeds/xerces/seed_00/projected_front_3d.csv": {
+      "sha256": "9d67eb1a4300131b698d3c2d3b0417a84f45f1f8961de24170be08fa0e6e33ae",
+      "bytes": 236153
+    },
+    "results/nsga3_semantic_30seeds/xerces/seed_00/posthoc_metrics.csv": {
+      "sha256": "52e6ab8dcf860136bc5dd08d03a7657617ac9f71d969fc35980807747fc4fce2",
+      "bytes": 40690
+    },
+    "results/nsga3_semantic_30seeds/xerces/seed_00/run_metadata.json": {
+      "sha256": "044ed7fc3ddcf66650ee290804e01da4d332911d7074551167e2b042c2bdde2e",
+      "bytes": 1578
+    },
+    "results/nsga3_semantic_30seeds/xerces/seed_00/selected_solution.json": {
+      "sha256": "e63c1ce884928a1d87008c95dd24c87e36f78a3b618a5209a4a62ef3aa382341",
+      "bytes": 149467
+    },
+    "results/nsga3_semantic_30seeds/xerces/seed_01/pareto_front_4d.csv": {
+      "sha256": "ed355075f2f910fa3118c791d439c6b964a69712b46d27b6e481cf49e8076bd1",
+      "bytes": 298853
+    },
+    "results/nsga3_semantic_30seeds/xerces/seed_01/projected_front_3d.csv": {
+      "sha256": "1cb956c88bd2c89b5e3b91a696784be3f0b4292b68606ae555ba1a7a9c6fb128",
+      "bytes": 225608
+    },
+    "results/nsga3_semantic_30seeds/xerces/seed_01/posthoc_metrics.csv": {
+      "sha256": "0c9eb0bf955b2ca2d6120ee9d7b5c5280703e03f56f5ec613f07deab8ad84009",
+      "bytes": 41258
+    },
+    "results/nsga3_semantic_30seeds/xerces/seed_01/run_metadata.json": {
+      "sha256": "238ef95b1e8c24ccd1e58dfd26c9ba88885762ddbde245b9ae0c6337e6b389bb",
+      "bytes": 1576
+    },
+    "results/nsga3_semantic_30seeds/xerces/seed_01/selected_solution.json": {
+      "sha256": "57115eaf4698d09d4b72f5294a3a762c2e936f08447f974d35e57f6821b7b28e",
+      "bytes": 149362
+    },
+    "results/nsga3_semantic_30seeds/xerces/seed_02/pareto_front_4d.csv": {
+      "sha256": "aeecbd8a489c97713a57f95eb79c6a9c9f7b4b0660ae30113723700dac2fbe31",
+      "bytes": 295053
+    },
+    "results/nsga3_semantic_30seeds/xerces/seed_02/projected_front_3d.csv": {
+      "sha256": "fd6ee7de5e5007c9039122d563b718fd4134b4ba2523094c4256296b17bff203",
+      "bytes": 228865
+    },
+    "results/nsga3_semantic_30seeds/xerces/seed_02/posthoc_metrics.csv": {
+      "sha256": "78fd49972556a1c9bbbecf82d98ce0d3696d7ee1639a85ba9974ec8fb0c559cf",
+      "bytes": 39542
+    },
+    "results/nsga3_semantic_30seeds/xerces/seed_02/run_metadata.json": {
+      "sha256": "d64214c17a727041b932fac1e4bd1a8aebe2730ef1f4d729d6d1d93ba74441a8",
+      "bytes": 1577
+    },
+    "results/nsga3_semantic_30seeds/xerces/seed_02/selected_solution.json": {
+      "sha256": "6051e3e3570529884ebd32d5de60435d3cb5b99887ec8e2278db02b4fc9810f6",
+      "bytes": 149410
+    },
+    "results/nsga3_semantic_30seeds/xerces/seed_03/pareto_front_4d.csv": {
+      "sha256": "687f15d4461a279d74bff1f323c39819882ef87c6dd1aafadd705156e36df91e",
+      "bytes": 299603
+    },
+    "results/nsga3_semantic_30seeds/xerces/seed_03/projected_front_3d.csv": {
+      "sha256": "59fa98d84de9da4b26c31a0a00febfcc68f23b48254928c410acc3e4dfc29b89",
+      "bytes": 251266
+    },
+    "results/nsga3_semantic_30seeds/xerces/seed_03/posthoc_metrics.csv": {
+      "sha256": "122cd244b11ab1cc85f6808d1b3c4acb2b8a4b18644ea8155fdfc5f007a9cea2",
+      "bytes": 41212
+    },
+    "results/nsga3_semantic_30seeds/xerces/seed_03/run_metadata.json": {
+      "sha256": "ee3b410d740c4dd21d082e47bf45e60b218766ba7e58d4972c0abba0e4125541",
+      "bytes": 1578
+    },
+    "results/nsga3_semantic_30seeds/xerces/seed_03/selected_solution.json": {
+      "sha256": "7bab484d1befbae9a0fbcd3e19b58396e274f29a0459c14a66ef0edb164bf14b",
+      "bytes": 149468
+    },
+    "results/nsga3_semantic_30seeds/xerces/seed_04/pareto_front_4d.csv": {
+      "sha256": "4f00e38f03f98fd92b15b51d09e864f779fe6504d158a2e4d15008a35365e047",
+      "bytes": 297865
+    },
+    "results/nsga3_semantic_30seeds/xerces/seed_04/projected_front_3d.csv": {
+      "sha256": "31c3c0513138a9cbe121745819c82e24177b185420224d67c6c65344c3d1b91b",
+      "bytes": 192449
+    },
+    "results/nsga3_semantic_30seeds/xerces/seed_04/posthoc_metrics.csv": {
+      "sha256": "4b82de4ac2806e1690ff2519277cfb569041d721ab8fc7bd64c747a03ab470df",
+      "bytes": 40986
+    },
+    "results/nsga3_semantic_30seeds/xerces/seed_04/run_metadata.json": {
+      "sha256": "a34672dbefd54244ca82ded8c28d63bb4d301fa353fa5469a66b5f0af9e232f6",
+      "bytes": 1578
+    },
+    "results/nsga3_semantic_30seeds/xerces/seed_04/selected_solution.json": {
+      "sha256": "1040580a0e1c54a8cecb3d8d73056c1c6b36d59481ac9c4950af2febb379854b",
+      "bytes": 149489
+    },
+    "results/nsga3_semantic_30seeds/xerces/seed_05/pareto_front_4d.csv": {
+      "sha256": "bd1c3b7668ef238cac0279547f5b460f57a69f40598e1f5904f706a029ed4fdf",
+      "bytes": 296470
+    },
+    "results/nsga3_semantic_30seeds/xerces/seed_05/projected_front_3d.csv": {
+      "sha256": "9ae2e9c9e94723119bfdf22d099acb255772b7a1c49bd99882f8abe77b67d147",
+      "bytes": 227136
+    },
+    "results/nsga3_semantic_30seeds/xerces/seed_05/posthoc_metrics.csv": {
+      "sha256": "418921b97710b255c2a83851a5f4f965fda89acfad8843d001b597ea7219f71b",
+      "bytes": 40370
+    },
+    "results/nsga3_semantic_30seeds/xerces/seed_05/run_metadata.json": {
+      "sha256": "384602c8d165d24b17fabf902fb695ca38ee2f3be9bc58a09ac7b6468fad4d3b",
+      "bytes": 1581
+    },
+    "results/nsga3_semantic_30seeds/xerces/seed_05/selected_solution.json": {
+      "sha256": "5fcf46af81d597271ca7bd0a1fbb7ea3fe6be3e746224dda18044420acd4f0d5",
+      "bytes": 149416
+    },
+    "results/nsga3_semantic_30seeds/xerces/seed_06/pareto_front_4d.csv": {
+      "sha256": "986e9c4cf51f45b408cdf84d9717e18eaab93269c05585a40c9017d51bde6231",
+      "bytes": 297353
+    },
+    "results/nsga3_semantic_30seeds/xerces/seed_06/projected_front_3d.csv": {
+      "sha256": "c966a49bf27fc2143e583d68b7ccebfbdd201007d844dc33b1fd5aaf1b20c638",
+      "bytes": 241170
+    },
+    "results/nsga3_semantic_30seeds/xerces/seed_06/posthoc_metrics.csv": {
+      "sha256": "3aea1e2301cdafc52a92932d0cff2a81dc864b31795e098b49d9372033ab9007",
+      "bytes": 40832
+    },
+    "results/nsga3_semantic_30seeds/xerces/seed_06/run_metadata.json": {
+      "sha256": "1dc92f47b643a0de856e01c12f95ac76dcd61e926602e84a85ce10c839bdd4d3",
+      "bytes": 1580
+    },
+    "results/nsga3_semantic_30seeds/xerces/seed_06/selected_solution.json": {
+      "sha256": "986ac06af2b5f99b9a105e33c3562656b5f4d7986bb9e49268e2823f97a461b2",
+      "bytes": 149412
+    },
+    "results/nsga3_semantic_30seeds/xerces/seed_07/pareto_front_4d.csv": {
+      "sha256": "5e15e6cdf6d0018ce989a4b2399020396a4556205146ca5f81d0906f003ee25a",
+      "bytes": 292937
+    },
+    "results/nsga3_semantic_30seeds/xerces/seed_07/projected_front_3d.csv": {
+      "sha256": "e27052298f3c0a9573c0b60601fa1ac8b58dc3fb839b27a01c8cdb1fcd5daff1",
+      "bytes": 220798
+    },
+    "results/nsga3_semantic_30seeds/xerces/seed_07/posthoc_metrics.csv": {
+      "sha256": "3998e32ea6a0653df6228a3263e7b3824b419e7e1cdb6fa4d52e4bb10c9336e8",
+      "bytes": 39575
+    },
+    "results/nsga3_semantic_30seeds/xerces/seed_07/run_metadata.json": {
+      "sha256": "324e60022424cddcb1d65d2af8104f72d1db3f22b1159e54c4ee5cfeee297a29",
+      "bytes": 1579
+    },
+    "results/nsga3_semantic_30seeds/xerces/seed_07/selected_solution.json": {
+      "sha256": "926f64957a173db3b0e8c51b29f4f1168914246152381895d2cc1fc842d6d5d2",
+      "bytes": 149437
+    },
+    "results/nsga3_semantic_30seeds/xerces/seed_08/pareto_front_4d.csv": {
+      "sha256": "b12c7287ac2ad8cefe8391319033856fc10d9f26ffe72ad870590bd77facfe4a",
+      "bytes": 300675
+    },
+    "results/nsga3_semantic_30seeds/xerces/seed_08/projected_front_3d.csv": {
+      "sha256": "a89f27e7a4f3a6a70b356b460bafe1714cbaf51b5c5785b98291eaaa4ca52f2c",
+      "bytes": 227723
+    },
+    "results/nsga3_semantic_30seeds/xerces/seed_08/posthoc_metrics.csv": {
+      "sha256": "8b06df084b4ea70c89a4778d4d6950a675585e7cc72e2c606d4d7b4b76ef4a5c",
+      "bytes": 41347
+    },
+    "results/nsga3_semantic_30seeds/xerces/seed_08/run_metadata.json": {
+      "sha256": "b04c10471b42a6fe282b4e0596588e6b4019d447ea78e50cb13738640c45766a",
+      "bytes": 1580
+    },
+    "results/nsga3_semantic_30seeds/xerces/seed_08/selected_solution.json": {
+      "sha256": "6c79ef1f3b6d68a25cfaaf2443720173f0978339ef7662c4d9fe65c0d4bfb4b2",
+      "bytes": 149421
+    },
+    "results/nsga3_semantic_30seeds/xerces/seed_09/pareto_front_4d.csv": {
+      "sha256": "a14afa6ac588ed647ceb485a202b3afce55dac52fa6762148ef8ad053f7fe916",
+      "bytes": 300256
+    },
+    "results/nsga3_semantic_30seeds/xerces/seed_09/projected_front_3d.csv": {
+      "sha256": "fe43d5431a75cf3208b6557a92afb798da293de267f47ca011432eb2a3b92eff",
+      "bytes": 212523
+    },
+    "results/nsga3_semantic_30seeds/xerces/seed_09/posthoc_metrics.csv": {
+      "sha256": "0714ee6fb894208adec3aa5a96ccbb193857be2e8434eea5f1e960ff6179942b",
+      "bytes": 41438
+    },
+    "results/nsga3_semantic_30seeds/xerces/seed_09/run_metadata.json": {
+      "sha256": "28e0e53b4f8f2338da87ed8770050c8fe2f8f09fb9dd62a37d205f36ea28232f",
+      "bytes": 1579
+    },
+    "results/nsga3_semantic_30seeds/xerces/seed_09/selected_solution.json": {
+      "sha256": "e35a94d240829a70804499da074d2f0d9ac38bb4b6ba1ae3c7b19dc9bd12022d",
+      "bytes": 149492
+    },
+    "results/nsga3_semantic_30seeds/xerces/seed_10/pareto_front_4d.csv": {
+      "sha256": "e07a122cde471ebeacc1488ccc9cafaa2556e31b033584defec063ec2fd2ddad",
+      "bytes": 299704
+    },
+    "results/nsga3_semantic_30seeds/xerces/seed_10/projected_front_3d.csv": {
+      "sha256": "f043a56c77154b038a03d8654860e6435045ff782ad32179e2dc3ec1be85b9a9",
+      "bytes": 241761
+    },
+    "results/nsga3_semantic_30seeds/xerces/seed_10/posthoc_metrics.csv": {
+      "sha256": "e92e32b41a07e43f635ceefe487542177e6dfe478739d9584a771104f5cde845",
+      "bytes": 41014
+    },
+    "results/nsga3_semantic_30seeds/xerces/seed_10/run_metadata.json": {
+      "sha256": "0724ade339a80e49b3002b730ecf45187a30a98806cb70a623c570dcf99cc5a4",
+      "bytes": 1573
+    },
+    "results/nsga3_semantic_30seeds/xerces/seed_10/selected_solution.json": {
+      "sha256": "89d74cb271ed62ac286464a5b5ae236fe6b3484c17ef3f10e7854bbbff95b7c3",
+      "bytes": 149398
+    },
+    "results/nsga3_semantic_30seeds/xerces/seed_11/pareto_front_4d.csv": {
+      "sha256": "fa0488fd3c37863b6afe10da7a937466e3fe031b741d280368caeda77007ebb9",
+      "bytes": 298074
+    },
+    "results/nsga3_semantic_30seeds/xerces/seed_11/projected_front_3d.csv": {
+      "sha256": "cf9399de4667252dc9b754d2e13c0acf60a1c51492071b8cc7f6c36a5ed6ff7f",
+      "bytes": 234454
+    },
+    "results/nsga3_semantic_30seeds/xerces/seed_11/posthoc_metrics.csv": {
+      "sha256": "aecfd1e1da4e9101177037129d856c97b0453f9216bb4559dfebf33d5e9c9479",
+      "bytes": 40899
+    },
+    "results/nsga3_semantic_30seeds/xerces/seed_11/run_metadata.json": {
+      "sha256": "e33edbb831e69ee275e3a5b02df257df16f78171290304203b2e1ddfe2467847",
+      "bytes": 1570
+    },
+    "results/nsga3_semantic_30seeds/xerces/seed_11/selected_solution.json": {
+      "sha256": "b23fb033c3ee99ebdf8dcab657dafc90c7bfea4a9332f17a2d85008704035c2b",
+      "bytes": 149414
+    },
+    "results/nsga3_semantic_30seeds/xerces/seed_12/pareto_front_4d.csv": {
+      "sha256": "b61c1d6f311edff9eeb07fb99ce8e70a546f5853f8c4cc92af97e7d5002e5562",
+      "bytes": 294133
+    },
+    "results/nsga3_semantic_30seeds/xerces/seed_12/projected_front_3d.csv": {
+      "sha256": "1437b386f0f11216abddc7efd19cbaa8054d8f0f559c4c2e97b30daaab9f039b",
+      "bytes": 240982
+    },
+    "results/nsga3_semantic_30seeds/xerces/seed_12/posthoc_metrics.csv": {
+      "sha256": "8519aabfaaf9b4ff16e21dfe1a317c3382da38cfc562ad9e56df4b0f22525104",
+      "bytes": 39649
+    },
+    "results/nsga3_semantic_30seeds/xerces/seed_12/run_metadata.json": {
+      "sha256": "19aa0fa3fbd14c2a363cb7cdeac8f2d2f5013b85b326a21aa1e2c6b869bf8a15",
+      "bytes": 1575
+    },
+    "results/nsga3_semantic_30seeds/xerces/seed_12/selected_solution.json": {
+      "sha256": "a6d5da8e8f7d9310380c230cc3d395cbc41ac18c53c7c6be213e1e62291b27ae",
+      "bytes": 149441
+    },
+    "results/nsga3_semantic_30seeds/xerces/seed_13/pareto_front_4d.csv": {
+      "sha256": "2a48a54128a75c4519e857aa578e4d4917b3c66fcf470161da468034490cc5c0",
+      "bytes": 293101
+    },
+    "results/nsga3_semantic_30seeds/xerces/seed_13/projected_front_3d.csv": {
+      "sha256": "ee026cd054303738ab47923b8955b850d4b134df1f53f1b91a3dbc902e1f16c7",
+      "bytes": 201170
+    },
+    "results/nsga3_semantic_30seeds/xerces/seed_13/posthoc_metrics.csv": {
+      "sha256": "ccac035e6468f5417808b4b5440296d25deef742664c15f2f6ca0ad46674c065",
+      "bytes": 40155
+    },
+    "results/nsga3_semantic_30seeds/xerces/seed_13/run_metadata.json": {
+      "sha256": "2dfe082943835ce447d2201c5d586ca793e053c5b46be4d3a9fa5d9523303cb6",
+      "bytes": 1572
+    },
+    "results/nsga3_semantic_30seeds/xerces/seed_13/selected_solution.json": {
+      "sha256": "6d3fd96bfb1980c3312a347059efdfcfae1ea946df8bac42bf1a5b6321c9a143",
+      "bytes": 149460
+    },
+    "results/nsga3_semantic_30seeds/xerces/seed_14/pareto_front_4d.csv": {
+      "sha256": "7cdfb7fa4a577dc83a32956a277584e112133d31580d772f3b6923ef444b6866",
+      "bytes": 297919
+    },
+    "results/nsga3_semantic_30seeds/xerces/seed_14/projected_front_3d.csv": {
+      "sha256": "ef73d33d11ae4d029564ddb52d63ebd0ceee153f610b810bdc728081dc85fb37",
+      "bytes": 248969
+    },
+    "results/nsga3_semantic_30seeds/xerces/seed_14/posthoc_metrics.csv": {
+      "sha256": "d1a91856e6cde9acf6b8c9877b809596b839d718f96a9085d42cad3ccd2b1142",
+      "bytes": 40733
+    },
+    "results/nsga3_semantic_30seeds/xerces/seed_14/run_metadata.json": {
+      "sha256": "45b8e0efc3eda2691065268deee9b6116a260d8f5de0c0957d902cc82a5ac05a",
+      "bytes": 1574
+    },
+    "results/nsga3_semantic_30seeds/xerces/seed_14/selected_solution.json": {
+      "sha256": "17b1fdf7f2308ef82ef80a6d2a69ef57cfa03fcbe6698df5ab870cc3a9d5240d",
+      "bytes": 149462
+    },
+    "results/nsga3_semantic_30seeds/xerces/seed_15/pareto_front_4d.csv": {
+      "sha256": "dc5288236c85769db4fb31b220af7000526a03f4f9863bd76f6fbfc01ce404ed",
+      "bytes": 296260
+    },
+    "results/nsga3_semantic_30seeds/xerces/seed_15/projected_front_3d.csv": {
+      "sha256": "0f4a92e1d4d7c58eb2f63a9e108266dfc665859c34dbb6308ac9ab99b7f2343d",
+      "bytes": 251216
+    },
+    "results/nsga3_semantic_30seeds/xerces/seed_15/posthoc_metrics.csv": {
+      "sha256": "b4771b17501c1755e1389fe9b02d0940a6210987935135ebf870f7112cea1b85",
+      "bytes": 40719
+    },
+    "results/nsga3_semantic_30seeds/xerces/seed_15/run_metadata.json": {
+      "sha256": "40b72a957d8480a44653d7da6861edba3ef074639f10dd052a4cd2aefe2ea7bb",
+      "bytes": 1572
+    },
+    "results/nsga3_semantic_30seeds/xerces/seed_15/selected_solution.json": {
+      "sha256": "1aa8c06331c466a0dc7d455b16517715618c11d576703e88d0ba1dfb3f256b14",
+      "bytes": 149489
+    },
+    "results/nsga3_semantic_30seeds/xerces/seed_16/pareto_front_4d.csv": {
+      "sha256": "aff38c08887351ebb683237f84350cfcbb30c297188e640241bb96a585241bad",
+      "bytes": 300590
+    },
+    "results/nsga3_semantic_30seeds/xerces/seed_16/projected_front_3d.csv": {
+      "sha256": "4e9c586f3ee3c1619c42270208bddfa5e5ce621919c4f3eda0159786f0ad45ac",
+      "bytes": 215994
+    },
+    "results/nsga3_semantic_30seeds/xerces/seed_16/posthoc_metrics.csv": {
+      "sha256": "7bfd6a1f0b6ceafc8e25ee881e71df97aa1549f4935cd97cfe5d9cdb9dfee51c",
+      "bytes": 41714
+    },
+    "results/nsga3_semantic_30seeds/xerces/seed_16/run_metadata.json": {
+      "sha256": "f8c6cc7b3d46ce54f067a6800e8a1c2f31a11994b33c437b502f8b138f7673f7",
+      "bytes": 1573
+    },
+    "results/nsga3_semantic_30seeds/xerces/seed_16/selected_solution.json": {
+      "sha256": "35369a1a08175180111d1d3922cb19e9af779f1ad3ea25638db6c83e0e22d7fe",
+      "bytes": 149414
+    },
+    "results/nsga3_semantic_30seeds/xerces/seed_17/pareto_front_4d.csv": {
+      "sha256": "ab49fd35df9aa6d1e6726fb9ebbc483e966363b8e3c71e367ee5dff2ebc0e9da",
+      "bytes": 298952
+    },
+    "results/nsga3_semantic_30seeds/xerces/seed_17/projected_front_3d.csv": {
+      "sha256": "ad5029470d6701f0d0bc1c7c6021b03442033376532b11382cfcb1cc4c445a53",
+      "bytes": 235515
+    },
+    "results/nsga3_semantic_30seeds/xerces/seed_17/posthoc_metrics.csv": {
+      "sha256": "4208d23fe1885d512ec32ee61e2f5f052d3a36633085bb4b61792a25575afc71",
+      "bytes": 41492
+    },
+    "results/nsga3_semantic_30seeds/xerces/seed_17/run_metadata.json": {
+      "sha256": "d00a66b49883fb551fafb0c661747100fdbe7a6c92401080855eaa13ab038c28",
+      "bytes": 1571
+    },
+    "results/nsga3_semantic_30seeds/xerces/seed_17/selected_solution.json": {
+      "sha256": "bb169d85fe0dc5040732f5918ac08a128498dd3c8bbc5292934c424bfbc047b1",
+      "bytes": 149457
+    },
+    "results/nsga3_semantic_30seeds/xerces/seed_18/pareto_front_4d.csv": {
+      "sha256": "d5cd41c9ae0ee4b0ed129122eff9898da0b993d44e1b15d66df8f8c443591941",
+      "bytes": 299345
+    },
+    "results/nsga3_semantic_30seeds/xerces/seed_18/projected_front_3d.csv": {
+      "sha256": "55f8e6bc39fd34a3b56819370db20dd002e91bc7b787dc634cb29fb6fa896b6d",
+      "bytes": 232572
+    },
+    "results/nsga3_semantic_30seeds/xerces/seed_18/posthoc_metrics.csv": {
+      "sha256": "32e20ae92484f6bede3b70ac89ab776b895e688a5bbb26bd5a8ab294da38c77f",
+      "bytes": 41527
+    },
+    "results/nsga3_semantic_30seeds/xerces/seed_18/run_metadata.json": {
+      "sha256": "b9672344e327ac6be18539e9c27a380ad89dc5acf8c565c6eaf0b24c6f54bfd3",
+      "bytes": 1573
+    },
+    "results/nsga3_semantic_30seeds/xerces/seed_18/selected_solution.json": {
+      "sha256": "271f7af4a00ea1571776d72625db971fff390b3f79f8e169320a08720de7027d",
+      "bytes": 149430
+    },
+    "results/nsga3_semantic_30seeds/xerces/seed_19/pareto_front_4d.csv": {
+      "sha256": "6046e9d31f069490e1bdb22ab193d16a87c332645811ced5e2062327505362a0",
+      "bytes": 300698
+    },
+    "results/nsga3_semantic_30seeds/xerces/seed_19/projected_front_3d.csv": {
+      "sha256": "4aa1ee0898d2cdb708adc1400a6df957744e1ae357bf3e07b362db5e4b7f3ba1",
+      "bytes": 212456
+    },
+    "results/nsga3_semantic_30seeds/xerces/seed_19/posthoc_metrics.csv": {
+      "sha256": "57ef694bf4f40d29ef6a4fcd1b64326d26071443aa1acb7b60c1874fbef4a64a",
+      "bytes": 40980
+    },
+    "results/nsga3_semantic_30seeds/xerces/seed_19/run_metadata.json": {
+      "sha256": "ec18ebe78f2ef63cc6b8e4f8b520f061a53affa179829750b7afe3e092095825",
+      "bytes": 1570
+    },
+    "results/nsga3_semantic_30seeds/xerces/seed_19/selected_solution.json": {
+      "sha256": "81743e976667d21e3cfb1dbd3bd447f98e7714909171d59760386f8d98b1399d",
+      "bytes": 149426
+    },
+    "results/nsga3_semantic_30seeds/xerces/seed_20/pareto_front_4d.csv": {
+      "sha256": "e4028562ab1c3243fd21aadd0bfa5e4369d34cd0b6159a493c65ff666dbf2ee6",
+      "bytes": 295960
+    },
+    "results/nsga3_semantic_30seeds/xerces/seed_20/projected_front_3d.csv": {
+      "sha256": "b5fb41ffe13e8975b723447f53b29e2f31cc68219d30cb4f2384a27382706b79",
+      "bytes": 235312
+    },
+    "results/nsga3_semantic_30seeds/xerces/seed_20/posthoc_metrics.csv": {
+      "sha256": "bdb4679ed04a015e26bbbfb1ab1915de418b3f49ba8de22a340721db9c5dfa45",
+      "bytes": 40685
+    },
+    "results/nsga3_semantic_30seeds/xerces/seed_20/run_metadata.json": {
+      "sha256": "d8a7e12e8bd69f5f7f9ff8b26c760f7f8f8f638d38bd9790c47e2cb12459c90a",
+      "bytes": 1575
+    },
+    "results/nsga3_semantic_30seeds/xerces/seed_20/selected_solution.json": {
+      "sha256": "86a969842115b0c9b7d7c9b57a9e3132395b1c8e00ad0e0297a9436a90195504",
+      "bytes": 149400
+    },
+    "results/nsga3_semantic_30seeds/xerces/seed_21/pareto_front_4d.csv": {
+      "sha256": "bb162135f881df41e892a6e60d3cdc9b1987af0a2fba318783a5e81757e23ebf",
+      "bytes": 299102
+    },
+    "results/nsga3_semantic_30seeds/xerces/seed_21/projected_front_3d.csv": {
+      "sha256": "835d8de848d0b4bc0f8122e872bb38cb0d2c1b0bfc8eab5a53703bbe0408926a",
+      "bytes": 229609
+    },
+    "results/nsga3_semantic_30seeds/xerces/seed_21/posthoc_metrics.csv": {
+      "sha256": "58bbac11084c0fef786cbe01bb41905fb0317802fe443417d5abe120f209fcfa",
+      "bytes": 41118
+    },
+    "results/nsga3_semantic_30seeds/xerces/seed_21/run_metadata.json": {
+      "sha256": "60c92e4be72352d4164ae419547f628b5ae830ed4ac282444e436fabebdfbbe6",
+      "bytes": 1572
+    },
+    "results/nsga3_semantic_30seeds/xerces/seed_21/selected_solution.json": {
+      "sha256": "79be5da680aa901f613b1224058a322108c7d16312e1f46335c02600a5a9cc54",
+      "bytes": 149419
+    },
+    "results/nsga3_semantic_30seeds/xerces/seed_22/pareto_front_4d.csv": {
+      "sha256": "e85c86db0ee116275ab490c01e2c865108794cb5188d0889486d554c583dfbf4",
+      "bytes": 301558
+    },
+    "results/nsga3_semantic_30seeds/xerces/seed_22/projected_front_3d.csv": {
+      "sha256": "909226ff7c76613473c88256fdce0482c0d0cf5298fb4401b803002b31aed597",
+      "bytes": 225854
+    },
+    "results/nsga3_semantic_30seeds/xerces/seed_22/posthoc_metrics.csv": {
+      "sha256": "374f50b914a77868c7745af73e9d26d0c12688a521d3d99c6ae457099a90686e",
+      "bytes": 41932
+    },
+    "results/nsga3_semantic_30seeds/xerces/seed_22/run_metadata.json": {
+      "sha256": "1741db609371bb2796173c7f648da7e14b51754f690e382558cb7d346c14e161",
+      "bytes": 1573
+    },
+    "results/nsga3_semantic_30seeds/xerces/seed_22/selected_solution.json": {
+      "sha256": "11af141739bed6a3a1d304474508411dcb2914eff88274be20265fce1e027a37",
+      "bytes": 149401
+    },
+    "results/nsga3_semantic_30seeds/xerces/seed_23/pareto_front_4d.csv": {
+      "sha256": "c7a262799cb29401fb423a4ae1b8ffe01c92831034641b298c8212f379584393",
+      "bytes": 294692
+    },
+    "results/nsga3_semantic_30seeds/xerces/seed_23/projected_front_3d.csv": {
+      "sha256": "9a1ded887793c7fa4e5b155cbcbc2e477fa983f6159cd5e5e3c3f877a41dced3",
+      "bytes": 244274
+    },
+    "results/nsga3_semantic_30seeds/xerces/seed_23/posthoc_metrics.csv": {
+      "sha256": "3453654f05133ef08cb25ef1d1f6550cb1facf94422efe9bab16aa8dc83bd4a4",
+      "bytes": 40888
+    },
+    "results/nsga3_semantic_30seeds/xerces/seed_23/run_metadata.json": {
+      "sha256": "adfc4bd44e1b3b2dbf9fde0191aaff5837f60c6791a8493f3af1e5965ea14581",
+      "bytes": 1574
+    },
+    "results/nsga3_semantic_30seeds/xerces/seed_23/selected_solution.json": {
+      "sha256": "9d0bb7def63c27c0dcc963afb81376130f44a263f6b8662dd6c30ac02093f5d8",
+      "bytes": 149390
+    },
+    "results/nsga3_semantic_30seeds/xerces/seed_24/pareto_front_4d.csv": {
+      "sha256": "bdc9038273c0aa382a2d1d09f3de7c415da7b6a6a842114c3fd10dbf4b1eb13c",
+      "bytes": 299790
+    },
+    "results/nsga3_semantic_30seeds/xerces/seed_24/projected_front_3d.csv": {
+      "sha256": "0abf440820e06a6c8887f7ae1d8b9b8cc479f6cd0e1062ce9078df3c12fa9403",
+      "bytes": 211771
+    },
+    "results/nsga3_semantic_30seeds/xerces/seed_24/posthoc_metrics.csv": {
+      "sha256": "ca25742b2ab90b05964b78538685d6023d1b63f2af5dc49d6b8177aa231af4ed",
+      "bytes": 41387
+    },
+    "results/nsga3_semantic_30seeds/xerces/seed_24/run_metadata.json": {
+      "sha256": "6052403af0c0601d9fe8f5dd9fe88821ab43906065cffec8f060b1cf9fd21640",
+      "bytes": 1575
+    },
+    "results/nsga3_semantic_30seeds/xerces/seed_24/selected_solution.json": {
+      "sha256": "2867780142911baab70dc415c4073d1ec0cef7525b86024645c91063ca14891c",
+      "bytes": 149452
+    },
+    "results/nsga3_semantic_30seeds/xerces/seed_25/pareto_front_4d.csv": {
+      "sha256": "d1eddc12986f4659536abcb9659288c2717e5ee3fa22ee73927aaabe7fc8af6a",
+      "bytes": 297277
+    },
+    "results/nsga3_semantic_30seeds/xerces/seed_25/projected_front_3d.csv": {
+      "sha256": "30e366543a93e62f0775736b05f1aa7d025bb18e5ae055638ce4085a53eae284",
+      "bytes": 235911
+    },
+    "results/nsga3_semantic_30seeds/xerces/seed_25/posthoc_metrics.csv": {
+      "sha256": "ebcce85093e04bf1659de9eb32d9ae24bab6251ac73d7a883b3ed064df9d44c5",
+      "bytes": 40684
+    },
+    "results/nsga3_semantic_30seeds/xerces/seed_25/run_metadata.json": {
+      "sha256": "53bce6a39639ad9f220c94adb46e805202bc47e62460ae3be091d4606cbe833e",
+      "bytes": 1576
+    },
+    "results/nsga3_semantic_30seeds/xerces/seed_25/selected_solution.json": {
+      "sha256": "ff055e9a527a286f3b242456ab69cb9b3b4c93e5d9293c33d57d24bd2236bc77",
+      "bytes": 149094
+    },
+    "results/nsga3_semantic_30seeds/xerces/seed_26/pareto_front_4d.csv": {
+      "sha256": "22fac85ca0942beb189caa628d09e943f98a130e600ffeacb76008a4c104dd01",
+      "bytes": 292303
+    },
+    "results/nsga3_semantic_30seeds/xerces/seed_26/projected_front_3d.csv": {
+      "sha256": "5d35f6c9c86b9e409052b316dd682b738aa3054e79da27a347d4d88e21f3390a",
+      "bytes": 234958
+    },
+    "results/nsga3_semantic_30seeds/xerces/seed_26/posthoc_metrics.csv": {
+      "sha256": "eddc87b2a18a761e33046c582b0ddac64efce1f3ce2644e211ee92916a4df4b8",
+      "bytes": 38314
+    },
+    "results/nsga3_semantic_30seeds/xerces/seed_26/run_metadata.json": {
+      "sha256": "a31fff4d5577ea49b45b277391089620d7a49bc37adffccf74c183d61c67785f",
+      "bytes": 1574
+    },
+    "results/nsga3_semantic_30seeds/xerces/seed_26/selected_solution.json": {
+      "sha256": "ba863bd7a9d2d2f8861538848a6166cd4f35ba6d4533ee9265db3f3528ce65bb",
+      "bytes": 149497
+    },
+    "results/nsga3_semantic_30seeds/xerces/seed_27/pareto_front_4d.csv": {
+      "sha256": "7775339800fa50122ec8fe9ac8d398be285d7375d0eca3f9ebb6b8501c6b29bc",
+      "bytes": 299117
+    },
+    "results/nsga3_semantic_30seeds/xerces/seed_27/projected_front_3d.csv": {
+      "sha256": "7e567c4157c8ad1f350e415e8a432296c742b2f7324576d45dcc8eb177a28ece",
+      "bytes": 247475
+    },
+    "results/nsga3_semantic_30seeds/xerces/seed_27/posthoc_metrics.csv": {
+      "sha256": "948c42c1698caf91c3ce3b60a08512e99172e513ad24321af994d7484a0b5126",
+      "bytes": 41446
+    },
+    "results/nsga3_semantic_30seeds/xerces/seed_27/run_metadata.json": {
+      "sha256": "a728d133d7c697c4fa2067233265275c78dac7a6bb8f85bcac43a3344573460e",
+      "bytes": 1575
+    },
+    "results/nsga3_semantic_30seeds/xerces/seed_27/selected_solution.json": {
+      "sha256": "b52d67433f33e921db1e79b09b88a59069768a2b159a6c6aecd48eb61e0db376",
+      "bytes": 149434
+    },
+    "results/nsga3_semantic_30seeds/xerces/seed_28/pareto_front_4d.csv": {
+      "sha256": "d3c6c9642bf42b651d16759a551251fcfc5c1caaad7e5f339bde9ecbc0c8d398",
+      "bytes": 298882
+    },
+    "results/nsga3_semantic_30seeds/xerces/seed_28/projected_front_3d.csv": {
+      "sha256": "0d43c792437c86e42c764dc4cb712cdb53c8c1d75725cdeb6df3612464b0caf3",
+      "bytes": 235439
+    },
+    "results/nsga3_semantic_30seeds/xerces/seed_28/posthoc_metrics.csv": {
+      "sha256": "9940db84526b5bb8235b6f137fe8051e3c43d6bb7b77be5b5aa63cba306b9019",
+      "bytes": 40921
+    },
+    "results/nsga3_semantic_30seeds/xerces/seed_28/run_metadata.json": {
+      "sha256": "1e0f6a1087b7192f342122a14d73769e53b2b4e3f0566ed226bd4bd1a92ab2fd",
+      "bytes": 1570
+    },
+    "results/nsga3_semantic_30seeds/xerces/seed_28/selected_solution.json": {
+      "sha256": "888f6988faaedf7ea52f7e3aec414257049b043cb9a609a54fe35c7a5db96eb7",
+      "bytes": 149512
+    },
+    "results/nsga3_semantic_30seeds/xerces/seed_29/pareto_front_4d.csv": {
+      "sha256": "5c8de910b09b8ce41552dc17da05cf29c241b5a8ab3b8c92262f3e4599fb0eef",
+      "bytes": 300015
+    },
+    "results/nsga3_semantic_30seeds/xerces/seed_29/projected_front_3d.csv": {
+      "sha256": "d38a8b4026c774b7ae6b858ddd0b0ff28243c409ece1c7bcc3b640c3d0b54538",
+      "bytes": 239218
+    },
+    "results/nsga3_semantic_30seeds/xerces/seed_29/posthoc_metrics.csv": {
+      "sha256": "3ab0048a660aada6d27ede6e79f2439ccd30fceb56d62d244a36ad3f1dfbd366",
+      "bytes": 41638
+    },
+    "results/nsga3_semantic_30seeds/xerces/seed_29/run_metadata.json": {
+      "sha256": "c6a56dfbffe377490328db035d7f1da63a6bc9f3d973d515fa0d5454780d5c7c",
+      "bytes": 1573
+    },
+    "results/nsga3_semantic_30seeds/xerces/seed_29/selected_solution.json": {
+      "sha256": "c904b43a4f1aba927c29503fc6128b0714d5bdcff972d5fb843ac4b8c5428f00",
+      "bytes": 149434
+    },
+    "results/stage3/cross_subject/stage2_comparison/paired_per_seed.csv": {
+      "sha256": "9dc9c7fbfb7c496d29c83061d62a3c3680194108ddefb2697b4fc2538d6c05a9",
+      "bytes": 106934
+    },
+    "results/stage2/cross_subject/formal_statistics/paired_selected_vs_leiden_wilcoxon.csv": {
+      "sha256": "ba6b2d8f5c391f1ac3fe08971ea3170eda62a82309fc184f6ec5152feceeed8b",
+      "bytes": 6368
+    },
+    "results/stage3/cross_subject/operating_preference_analysis/09_balance_primary_statistics.csv": {
+      "sha256": "340de49e34f95c04b4b193c9dab46348fcec4c1cc9a841048dd4fbc1d9a09d9e",
+      "bytes": 4322
+    },
+    "experiments/06_nsga3_semantic_pilot/analyze.py": {
+      "sha256": "b2ca5213d8ed83164a56edd822d8526c2dbbc237e3a70f368e85bf1bada56ea1",
+      "bytes": 12412
+    },
+    "configs/experiments/07_nsga3_semantic_30seeds.yml": {
+      "sha256": "25a773d3fc82e04f828f0eb04f880083e5df4257bc08c7af866ef0514ac31c22",
+      "bytes": 925
+    },
+    "results/stage3/cross_subject/operating_preference_analysis/01_selector_definitions.json": {
+      "sha256": "2ca753eabf7741c3d8dcc971cffe02107cd105defab484bbc70ec5721c9c187e",
+      "bytes": 2883
+    }
+  },
+  "analysis_script_sha256": "ec584ad7967ce59fcf7956e4f669260d39fbbd366eb967f0194be759b2b430ab",
+  "analysis_plan_sha256": "15964273886b0217070867b9c8849b67ad7921e822e0ef113a81d96111931a84",
+  "C4_family_size": 24,
+  "no_optimization": true,
+  "historical_data_modified": false
+}

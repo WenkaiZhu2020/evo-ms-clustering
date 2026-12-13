@@ -63,6 +63,8 @@ def run_seed_robustness(
     subjects: Sequence[str] | None = None,
     seeds: Sequence[int] | None = None,
     write_reports: bool = True,
+    *,
+    output_root: Path | None = None,
 ) -> dict[str, dict[str, object]]:
     """Run the multi-seed control for each subject and write outputs."""
     logger = get_logger(__name__)
@@ -81,6 +83,7 @@ def run_seed_robustness(
             git_state,
             logger,
             write_reports=write_reports,
+            output_dir=output_root / subject if output_root else None,
         )
     return summaries
 
@@ -92,6 +95,7 @@ def _run_subject(
     git_state: dict[str, object],
     logger,
     write_reports: bool,
+    output_dir: Path | None = None,
 ) -> dict[str, object]:
     subject_config = _load_subject_config(root, subject)
     extracted_dir = root / subject_config.get(
@@ -211,9 +215,12 @@ def _run_subject(
         "verdict": verdict,
     }
 
-    output_dir = stage1_seed_robustness_root(subject, root)
+    staged = output_dir is not None
+    output_dir = output_dir or stage1_seed_robustness_root(subject, root)
     output_dir.mkdir(parents=True, exist_ok=True)
     _write_raw_seed_partitions(output_dir, raw_clusters)
+    if staged:
+        _write_raw_seed_partitions(output_dir / "ssa", ssa_clusters)
     if write_reports:
         pd.DataFrame(ssa_effect).to_csv(output_dir / "ssa_effect_ari.csv", index=False)
         pd.DataFrame(seed_noise).to_csv(output_dir / "seed_noise_ari.csv", index=False)

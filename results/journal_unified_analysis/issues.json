@@ -1,0 +1,26 @@
+[
+  {
+    "id": "C1_noise_nonindependence",
+    "detail": "435 raw-seed pairs share partitions; historical Mann-Whitney p-values not reused as independent confirmatory evidence. Overlapping distances do not prove equivalence."
+  },
+  {
+    "id": "C1_scope",
+    "detail": "Retained 30-seed artifacts provide matched ARI and raw labels; no full SSA per-seed labels found in this robustness directory. Fixed seed42 raw/SSA metrics cannot stand in for 30 paired structural runs. Native raw/SSA modularities use different graphs."
+  },
+  {
+    "id": "C2_unit",
+    "detail": "Fixed Leiden seed42 reference is repeated for one-sample differences, not 30 independent Leiden runs; retain dissertation Bonferroni families."
+  },
+  {
+    "id": "selection_lineage",
+    "detail": "Runtime MAX-Q is not final BALANCE authority. Dissertation MODULARITY_ANCHOR tie-break differs from historical runtime prose; all90 historical chosen IDs crosschecked."
+  },
+  {
+    "id": "reporting_legacy",
+    "detail": "Stage3 stage2_comparison paired_per_seed retains old MAX-Q selected fields; use only its selector-independent HV provenance, not its selected metrics."
+  },
+  {
+    "id": "runtime",
+    "detail": "NSGA3 seeds0-9 serial,10-29 max2 processes; runtime is descriptive, not controlled algorithm speed inference."
+  }
+]

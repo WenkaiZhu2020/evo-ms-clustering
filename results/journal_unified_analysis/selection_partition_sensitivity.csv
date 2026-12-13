@@ -1,0 +1,7 @@
+subject,algorithm,n,same_partitions
+jpetstore,NSGA2,30,6
+jpetstore,NSGA3,30,0
+daytrader,NSGA2,30,17
+daytrader,NSGA3,30,25
+xerces,NSGA2,30,0
+xerces,NSGA3,30,0

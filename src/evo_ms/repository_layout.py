@@ -56,13 +56,17 @@ def canonical_subject(subject: str) -> str:
         return normalized
     if normalized in SEMANTIC_TO_CANONICAL_SUBJECT:
         return SEMANTIC_TO_CANONICAL_SUBJECT[normalized]
+    if normalized.isascii() and normalized.replace("-", "").isalnum():
+        if (REPOSITORY_ROOT / "configs/subjects" / f"{normalized}.yml").is_file():
+            return normalized
     raise ValueError(f"unknown subject: {subject}")
 
 
 def semantic_subject(subject: str) -> str:
     """Return the final semantic-artifact identifier for a subject."""
 
-    return SEMANTIC_SUBJECT[canonical_subject(subject)]
+    canonical = canonical_subject(subject)
+    return SEMANTIC_SUBJECT.get(canonical, canonical)
 
 
 def pre_experiment_subject_root(subject: str, root: Path = REPOSITORY_ROOT) -> Path:

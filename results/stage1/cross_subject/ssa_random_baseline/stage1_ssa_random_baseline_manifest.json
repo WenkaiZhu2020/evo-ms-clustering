@@ -1,0 +1,57 @@
+{
+  "config_path": "configs/experiments/01_stage1_ssa_random_baseline.yml",
+  "config_sha256": "55cd4138a2fe4a83ccf68b876691eed2efa1ab7b5352660d25535b3eef8a0a10",
+  "description": "Descriptive Stage 1 input-level validation of the observed overlap between all distinct undirected SSA-supported class pairs and the frozen raw structural graph. This does not run Leiden or modify any formal profile.",
+  "experiment_name": "01_stage1_ssa_random_baseline",
+  "input_definition": {
+    "novelty": "|E_a minus E_s| / |E_a|",
+    "overlap": "|E_a intersection E_s| / |E_a|",
+    "raw_pairs": "distinct non-self-loop undirected pairs rebuilt from structural dependencies",
+    "ssa_pairs": "all distinct non-self-loop undirected pairs from both SSA flow channels"
+  },
+  "numpy_version": "2.4.4",
+  "random_baseline": {
+    "do_not_preserve": [
+      "raw_graph_degree_distribution",
+      "raw_graph_connectivity",
+      "SSA_channel_composition",
+      "SSA_edge_weights"
+    ],
+    "generator": "numpy.random.default_rng",
+    "graph_model": "simple_undirected_gnm",
+    "master_seed": 20260811,
+    "preserve": [
+      "exact_retained_class_universe",
+      "exact_ssa_pair_count"
+    ],
+    "samples_per_subject": 1000,
+    "sampling": "uniform_without_replacement_from_all_unordered_distinct_class_pairs",
+    "subject_seed_policy": "master_seed_plus_subject_position_in_subjects_list"
+  },
+  "subject_input_sha256": [
+    {
+      "class_nodes_sha256": "69b59fef4e0cf7feb7402d14beac895b1790db0906b2b6dc11c54743f431e7e0",
+      "ssa_flow_edges_sha256": "56c2f1e9852a05d14fa6aa4ab1f3bf9738789be0b7a5430601eff7d5bc216fb1",
+      "structural_dependencies_sha256": "b3a22590d19437abaef838eb05f7e4801f2f243cea18f52ab3e592e1f3d765c0",
+      "subject": "jpetstore"
+    },
+    {
+      "class_nodes_sha256": "52539293e994a4fadfcb8874a04fbf176dc86a7ef71439d885f5a025d44ad2fd",
+      "ssa_flow_edges_sha256": "d36e22b81da0e7b1c8a14fd42ef85e96f5d7705e487923065713535c337f1a95",
+      "structural_dependencies_sha256": "95309d9ae0c21574768ad56eee0710e60f5ffcf66b1a9ddf466095bad0e8b2a0",
+      "subject": "daytrader"
+    },
+    {
+      "class_nodes_sha256": "05f132edcc6b9b1ceaa36e63abcd0707d9b4d000b5e168111a036fea315927f2",
+      "ssa_flow_edges_sha256": "a66b3c7c7592d5dab18a1ddd6eb090ef3974c1d2d547d16f26125d1131ab794d",
+      "structural_dependencies_sha256": "5e9a30af0b89d61a4aa4d639d9f379f7a50408706b6efad07c9fa028976dd09c",
+      "subject": "xerces-j"
+    }
+  ],
+  "validation": {
+    "does_not_run_leiden": true,
+    "input_identity_gate": "passed",
+    "random_simple_graph_gate": "passed for every retained draw",
+    "reproducibility_check_required": "run this command again with --check"
+  }
+}

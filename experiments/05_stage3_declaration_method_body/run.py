@@ -193,8 +193,10 @@ def current_graph_compatibility_contract(
     return normalized_graph_compatibility_contract(values)
 
 
-def validate_graph_compatibility(subject: str, graph_metadata: dict[str, Any]) -> dict[str, Any]:
-    document = json.loads(COMPATIBILITY_CONTRACT_PATH.read_text(encoding="utf-8"))
+def validate_graph_compatibility(
+    subject: str, graph_metadata: dict[str, Any], contract_path: Path | None = None,
+) -> dict[str, Any]:
+    document = json.loads((contract_path or COMPATIBILITY_CONTRACT_PATH).read_text(encoding="utf-8"))
     expected = document["subjects"][subject]
     contract = current_graph_compatibility_contract(subject, graph_metadata)
     digest = graph_compatibility_digest(contract)
@@ -206,7 +208,7 @@ def validate_graph_compatibility(subject: str, graph_metadata: dict[str, Any]) -
 
 
 def subject_paths(subject: str) -> dict[str, Path]:
-    storage = STORAGE_SUBJECT[subject]
+    storage = STORAGE_SUBJECT.get(subject, subject)
     graph = ROOT / "data/semantic_graphs/declaration_method_body" / subject
     return {
         "graph_edges": graph / "semantic_edges.csv",
@@ -258,9 +260,9 @@ def canonical_graph_hash_file(path: Path) -> str:
     return hashlib.sha256(payload).hexdigest()
 
 
-def load_stage2_bounds(subject: str) -> dict[str, Any]:
-    bounds_document = yaml.safe_load(BOUNDS_PATH.read_text(encoding="utf-8"))
-    bounds = bounds_document["subjects"][STORAGE_SUBJECT[subject]]
+def load_stage2_bounds(subject: str, bounds_path: Path | None = None) -> dict[str, Any]:
+    bounds_document = yaml.safe_load((bounds_path or BOUNDS_PATH).read_text(encoding="utf-8"))
+    bounds = bounds_document["subjects"][STORAGE_SUBJECT.get(subject, subject)]
     if bounds.get("bounds_source") != "theoretical" or bounds.get("calibration_status") != "not_required":
         raise ValueError(f"{subject}: Stage 2 bounds are not frozen theoretical bounds")
     if bounds.get("objective_order") != ["coupling", "negative_cohesion", "imbalance"]:
@@ -270,19 +272,23 @@ def load_stage2_bounds(subject: str) -> dict[str, Any]:
     return bounds
 
 
-def load_context(subject: str) -> dict[str, Any]:
-    if subject not in SEMANTIC_SUBJECTS:
+def load_context(
+    subject: str, *, contract_path: Path | None = None, bounds_path: Path | None = None,
+    stage2_hv: dict[str, Any] | None = None,
+) -> dict[str, Any]:
+    if subject not in SEMANTIC_SUBJECTS and contract_path is None:
         raise ValueError(f"subject must be one of {SEMANTIC_SUBJECTS}")
     config = yaml.safe_load(STAGE2_CONFIG_PATH.read_text(encoding="utf-8"))
     _reject_obsolete_config(config)
-    storage_subject = STORAGE_SUBJECT[subject]
+    storage_subject = STORAGE_SUBJECT.get(subject, subject)
     subject_config = _load_subject_config(storage_subject)
     extracted_dir, extracted, raw_edges = _raw_graph_inputs(storage_subject, subject_config)
     class_nodes = extracted["class_nodes"]
     class_ids = set(class_nodes["class_id"].astype(str))
     paths = subject_paths(subject)
     graph_metadata = json.loads(paths["graph_metadata"].read_text(encoding="utf-8"))
-    compatibility = validate_graph_compatibility(subject, graph_metadata)
+    compatibility = (validate_graph_compatibility(subject, graph_metadata, contract_path)
+                     if contract_path else validate_graph_compatibility(subject, graph_metadata))
     graph_manifest = {"aggregate_sha256": graph_metadata["semantic_graph_sha256"], "source": "final_graph_metadata"}
     semantic_edges = load_semantic_edges(paths["graph_edges"], expected_class_ids=class_ids)
     graph_metadata["total_edge_weight"] = resolve_semantic_total_weight(
@@ -297,7 +303,7 @@ def load_context(subject: str) -> dict[str, Any]:
     if graph_metadata["total_edge_weight"] <= 0 or graph_metadata["negative_edge_count"] != 0:
         raise ValueError(f"{subject}: semantic graph violates non-negative positive-weight contract")
     stage1 = _frozen_raw_leiden_baseline(storage_subject, class_nodes)
-    bounds = load_stage2_bounds(subject)
+    bounds = load_stage2_bounds(subject, bounds_path) if bounds_path else load_stage2_bounds(subject)
     graph_provenance = {
         "embedding_source": {
             "embedding_aggregate_sha256": graph_metadata["embedding_aggregate_sha256"],
@@ -332,7 +338,8 @@ def load_context(subject: str) -> dict[str, Any]:
         "generations": int(config["nsga"]["generations"]),
         "initialization_config": config["initialization"],
         "max_cluster_ratio": resolve_max_cluster_ratio(config),
-        "stage2_hv": stage2_hypervolume_lookup(subject),
+        "stage2_hv": stage2_hv if stage2_hv is not None else stage2_hypervolume_lookup(subject),
+        "bounds_path": bounds_path or BOUNDS_PATH,
     }
 
 
@@ -632,10 +639,15 @@ def run_seed(
     output_dir: Path,
     run_type: str = "validation",
     allow_formal: bool = False,
+    *,
+    context: dict[str, Any] | None = None,
+    algorithm_factory=None,
+    retain_population: bool = False,
 ) -> Path:
     if run_type == "formal" and not allow_formal:
         raise ValueError("formal execution requires the formal experiment entry point")
-    context = load_context(subject)
+    if context is None:
+        context = load_context(subject)
     if output_dir.exists() and any(output_dir.iterdir()):
         raise FileExistsError(f"refusing to overwrite existing Stage 3 output: {output_dir}")
     output_dir.mkdir(parents=True, exist_ok=True)
@@ -652,7 +664,8 @@ def run_seed(
         context["class_nodes"], context["raw_edges"], context["semantic_edges"], "raw_weight",
         seed=seed, max_cluster_ratio=context["max_cluster_ratio"],
     )
-    algorithm = build_nsga2_algorithm(
+    build_algorithm = algorithm_factory or build_nsga2_algorithm
+    algorithm = build_algorithm(
         population_size=context["population_size"],
         seed_labels=[record["labels"] for record in seed_records],
         max_cluster_ratio=context["max_cluster_ratio"],
@@ -672,6 +685,7 @@ def run_seed(
     selected = selected_list[0]
     selected_original = next(row for row in pareto_rows if row["solution_id"] == selected["solution_id"])
     selected_posthoc = next(row for row in posthoc_rows if row["solution_id"] == selected["solution_id"])
+    bounds_source = relative(context.get("bounds_path", BOUNDS_PATH))
     projected_path = output_dir / "projected_front_3d.csv"
     _write_stage3_csv(pd.DataFrame(projected_rows), projected_path)
     matrix = pd.DataFrame(projected_rows)[["pymoo_f0_coupling", "pymoo_f1_negative_cohesion", "pymoo_f2_imbalance"]].to_numpy(dtype=float)
@@ -697,7 +711,7 @@ def run_seed(
     (output_dir / "selected_solution.json").write_text(json.dumps(selected_json, indent=2) + "\n", encoding="utf-8")
     (output_dir / "projected_hypervolume.json").write_text(json.dumps({
         "implementation": "evo_ms.optimization.fronts.calculate_hypervolume",
-        "bounds_source": relative(BOUNDS_PATH), "reference_point": [1.1, 1.1, 1.1],
+        "bounds_source": bounds_source, "reference_point": [1.1, 1.1, 1.1],
         "stored_value": stored_hv, "recomputed_value": recomputed_hv,
         "absolute_difference": abs(stored_hv - recomputed_hv), "tolerance": HV_TOLERANCE,
         "pass": bool(np.isclose(stored_hv, recomputed_hv, rtol=0.0, atol=HV_TOLERANCE)),
@@ -726,7 +740,7 @@ def run_seed(
         "warm_start_source": "evo_ms.optimization.initialization.build_structure_aware_seed_records",
         "projected_front_rule": "final 4D front -> exact 3D nondominance -> exact projected objective tuple deduplication; stable solution_id survivor",
         "projected_hv_implementation": "evo_ms.optimization.fronts.calculate_hypervolume",
-        "projected_hv_bounds_source": relative(BOUNDS_PATH), "projected_hv_reference_point": [1.1, 1.1, 1.1],
+        "projected_hv_bounds_source": bounds_source, "projected_hv_reference_point": [1.1, 1.1, 1.1],
         "representative_selection_implementation": "evo_ms.optimization.selection.select_solution",
         "start_timestamp_utc": start_timestamp, "end_timestamp_utc": utc_now(), "runtime_seconds": elapsed,
         "completion_status": "completed", "validation": validation,
@@ -734,6 +748,11 @@ def run_seed(
         "structural_objective_invariance": structural_invariance_checks(context),
         "no_model_inference": True, "no_graph_fusion": True, "semantic_input_source": "semantic_edges.csv only",
     }
+    if retain_population:
+        np.savez_compressed(output_dir / "final_population.npz",
+                            X=result.pop.get("X"), F=result.pop.get("F"), G=result.pop.get("G"))
+        metadata["evaluations"] = int(result.algorithm.evaluator.n_eval)
+        metadata["algorithm"] = type(result.algorithm).__name__
     (output_dir / "run_metadata.json").write_text(json.dumps(metadata, indent=2) + "\n", encoding="utf-8")
     logs.extend([f"completed runtime_seconds={elapsed:.6f}", f"four_objective_front_size={len(pareto_rows)}", f"projected_front_size={len(projected_rows)}"])
     (output_dir / "run.log").write_text("\n".join(logs) + "\n", encoding="utf-8")

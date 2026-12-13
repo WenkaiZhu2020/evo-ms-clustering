@@ -45,11 +45,12 @@ def test_stage3_script_directory_contains_only_shell_launchers():
     assert all(path.suffix == ".sh" for path in SCRIPT_ROOT.iterdir())
 
 
-def test_final_experiment_directory_has_four_entrypoints_and_one_maintenance_utility():
+def test_final_experiment_directory_has_registered_entrypoints_and_maintenance_utility():
     paths = sorted(path.name for path in EXPERIMENT_ROOT.iterdir() if path.is_file())
     assert paths == [
         "README.md",
         "analyze.py",
+        "build_operating_preference_analysis.py",
         "prepare_semantic.py",
         "run.py",
         "run_robustness.py",

@@ -33,7 +33,7 @@ if str(SRC) not in sys.path:
 
 from evo_ms.optimization import encoding
 from evo_ms.optimization.objectives import evaluate_structural_objectives
-from evo_ms.repository_layout import stage2_subject_root
+from evo_ms.repository_layout import canonical_subject, stage2_subject_root
 from evo_ms.utils.config_loader import load_yaml
 
 
@@ -648,8 +648,7 @@ def _load_context(
     config_path: Path,
     max_cluster_ratio: float | None = None,
 ) -> dict[str, Any]:
-    if subject not in SUBJECTS:
-        raise ValueError(f"subject must be one of: {', '.join(SUBJECTS)}")
+    subject = canonical_subject(subject)
     config = load_yaml(config_path)
     stage2._reject_obsolete_config(config)
     nsga_config = config.get("nsga", {})
