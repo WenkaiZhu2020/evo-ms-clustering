@@ -83,7 +83,7 @@ that tagged evidence with the final primary-subject working tree.
 | `experiments/` | Stage-specific Python experiment and deterministic post-processing entry points. |
 | `configs/` | Subject scopes, experiment definitions, reproducibility records, and visualisation configuration. |
 | `data/` | Retained extracted inputs plus semantic text, embeddings, semantic graphs, and reference evidence. |
-| `results/` | Frozen Stage 1–3 runs, fronts, selected candidates, cross-subject analyses, statistics, and provenance. |
+| `results/` | Frozen Stage 1–3 and NSGA-III runs, fronts, selected candidates, cross-subject analyses, statistics, and provenance. |
 | `reports/` | Derived reporting artefacts, figure data, render sources, PDF/SVG outputs, provenance, and the figure manifest. |
 | `tests/` | Unit, integration, architecture, provenance, reporting, and reproducibility checks. |
 | `scripts/` | User-facing extraction, experiment, verification, and visualisation launchers. |
@@ -95,6 +95,17 @@ The main experiment implementations are under
 `experiments/01_stage1_leiden_baseline/`,
 `experiments/02_stage2_nsga_structure_only/`, and
 `experiments/05_stage3_declaration_method_body/`.
+
+`main` contains the shared project and the C1–C4 synthesis in
+`results/journal_unified_analysis/`. The dissertation submission is preserved
+at `msc-dissertation`. The experimental branches are:
+
+- `stage1-baseline` (including pre-experiments, calibration, and retained design
+  diagnostics), `stage2-nsga`, and `stage3-Declaration+Method-Body`.
+- `validation/stage1-additional-subjects`, `validation/stage2-additional-subjects`,
+  and `validation/stage3-additional-subjects`.
+- `experiment/nsga3-semantic-10seeds`, which now carries the 30-seed NSGA-III
+  extension. Its frozen runs are in `results/nsga3_semantic_30seeds/`.
 
 ## Experimental evidence and frozen outputs
 
